@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: chemie-stoffe, first version
@@ -263,7 +263,7 @@ Skizzen der eigenen Bilder und Abläufe: `.vibe/sketches/seiten.md`; Komponenten
 
 ### Tasks
 
-- [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
+- [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.

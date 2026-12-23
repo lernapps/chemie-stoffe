@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: &id001
+  de: Gase nachweisen
+  en: Testing for gases
+description: *id001
+competencies:
+  - gasnachweise
+blocks:
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: platzhalter
+        text:
+          de: Diese Seite ist im Aufbau. Was stimmt?
+          en: This page is under construction. What is true?
+        explanation:
+          de: Platzhalter, wird ersetzt.
+          en: Placeholder, will be replaced.
+        options:
+          - text:
+              de: Die Seite ist im Aufbau.
+              en: The page is under construction.
+            correct: true
+            info:
+              de: Richtig, der Inhalt folgt.
+              en: Right, the content follows.
+          - text:
+              de: Die Seite ist fertig.
+              en: The page is finished.
+            correct: false
+            info:
+              de: Nein, hier fehlt noch der Inhalt.
+              en: No, the content is still missing.

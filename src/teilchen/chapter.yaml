@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Alles besteht aus Teilchen
+  en: Everything is made of particles
+summary:
+  de: Du erklärst Beobachtungen mit dem Teilchenmodell.
+  en: You explain observations with the particle model.
+pages:
+  - teilchenmodell
+  - aggregatzustaende-teilchen
+  - modelle

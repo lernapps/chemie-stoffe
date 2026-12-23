@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: "Sicher im Labor: Eigenschaften untersuchen"
+  en: "Safe in the lab: testing properties"
+summary:
+  de: Du arbeitest sicher und untersuchst Stoffe.
+  en: You work safely and test substances.
+pages:
+  - sicherheit
+  - stoffeigenschaften
+  - leitfaehigkeit
+  - loeslichkeit
+  - gasnachweise

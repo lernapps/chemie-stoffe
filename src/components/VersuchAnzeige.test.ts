@@ -50,7 +50,11 @@ test("the column stands within the scale and rises with the temperature", () => 
 test("the scale names 0 and 100 and stays readable for wide ranges", () => {
   const zahlen = skalenstriche().flatMap((s) => (s.zahl === undefined ? [] : [s.zahl]));
   expect(zahlen).toEqual(["−20", "0", "20", "40", "60", "80", "100", "120"]);
-  for (const skala of [{ von: -20, bis: 40 }, { von: 0, bis: 250 }, { von: -200, bis: 900 }]) {
+  for (const skala of [
+    { von: -20, bis: 40 },
+    { von: 0, bis: 250 },
+    { von: -200, bis: 900 },
+  ]) {
     expect(skalenstriche(skala).length).toBeLessThanOrEqual(40);
   }
 });
@@ -62,9 +66,9 @@ test("steps stay within their range and are counted from 1", () => {
 });
 
 test("a screen reader reads each device that is there, and no other", () => {
-  expect(ablesungen(["brenner", "thermometer"], schritt({ brenner: true, thermometer: -10, lampe: true }), texte)).toEqual(
-    ["Thermometer: −10 °C", "Brenner an"],
-  );
+  expect(
+    ablesungen(["brenner", "thermometer"], schritt({ brenner: true, thermometer: -10, lampe: true }), texte),
+  ).toEqual(["Thermometer: −10 °C", "Brenner an"]);
   expect(ablesungen(["leitfaehigkeit"], schritt({}), texte)).toEqual(["Lampe aus"]);
   expect(ablesungen(["glimmspan"], schritt({ span: "flammt" }), texte)).toEqual(["Der Span flammt"]);
   expect(ablesungen(["kalkwasser"], schritt({}, { trueb: true }), texte)).toEqual(["trüb"]);
@@ -75,7 +79,10 @@ test("a screen reader reads each device that is there, and no other", () => {
 });
 
 test("a screen reader reads the gas from the delivery tube, in German and English", () => {
-  for (const [gas, klar] of [["Gas", "klar"], ["Gas", "clear"]] as const) {
+  for (const [gas, klar] of [
+    ["Gas", "klar"],
+    ["Gas", "clear"],
+  ] as const) {
     expect(ablesungen(["kalkwasser"], schritt({ gas: true }), { ...texte, gas, klar })).toEqual([gas, klar]);
     expect(ablesungen(["kalkwasser"], schritt({ gas: false }), { ...texte, gas, klar })).toEqual([klar]);
   }

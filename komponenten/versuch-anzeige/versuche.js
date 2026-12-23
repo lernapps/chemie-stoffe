@@ -2,7 +2,10 @@
 const t = (de, en) => ({ de, en });
 
 export const texte = {
-  bild: t("Aufbau des Versuchs. Was man sieht, steht im Satz darunter.", "Set-up of the experiment. The sentence below says what you see."),
+  bild: t(
+    "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+    "Set-up of the experiment. The sentence below says what you see.",
+  ),
   ebene: t("Stoff", "Substance"),
   schritt: t("Schritt {n} von {m}:", "Step {n} of {m}:"),
   zurueck: t("Zurück", "Back"),
@@ -37,31 +40,140 @@ const v = (id, de, en, gefaess, geraete, sicherheit, schritte) => ({
   titel: t(de, en),
   props: { gefaess, geraete, sicherheit, schritte, texte },
 });
-const eis = (inhalt, th, brenner) => [{ fluessig: 0.7, farbe: "wasser", ...inhalt }, { thermometer: th, brenner }];
+const eis = (inhalt, th, brenner) => [
+  { fluessig: 0.7, farbe: "wasser", ...inhalt },
+  { thermometer: th, brenner },
+];
 
 export const versuche = [
-  v("erhitzen", "Wasser erhitzen", "Heating water", "becherglas", ["brenner", "thermometer"], ["schutzbrille"], [
-    s("Im Becherglas ist Eis. Das Thermometer zeigt −10 °C.", "There is ice in the beaker. The thermometer shows −10 °C.", ...eis({ fluessig: 0.75, farbe: "farblos", eis: "viel" }, -10, false)),
-    s("Der Brenner ist an. Das Eis schmilzt. Das Thermometer bleibt bei 0 °C stehen.", "The burner is on. The ice melts. The thermometer stays at 0 °C.", ...eis({ eis: "wenig" }, 0, true)),
-    s("Alles ist flüssig. Das Thermometer steigt auf 50 °C.", "Everything is liquid. The thermometer rises to 50 °C.", ...eis({}, 50, true)),
-    s("Im Wasser steigen große Blasen auf. Das Thermometer bleibt bei 100 °C stehen.", "Large bubbles rise in the water. The thermometer stays at 100 °C.", ...eis({ fluessig: 0.6, blasen: true }, 100, true)),
-  ]),
-  v("leitet", "Leitet Salzwasser Strom?", "Does salt water conduct electricity?", "becherglas", ["leitfaehigkeit"], ["schutzbrille"], [
-    s("Beide Stäbe stecken in trockenem Salz. Die Lampe bleibt aus.", "Both rods are in dry salt. The lamp stays off.", { feststoff: "weiss" }, { lampe: false }),
-    s("Beide Stäbe stecken in reinem Wasser. Die Lampe bleibt aus.", "Both rods are in pure water. The lamp stays off.", { fluessig: 0.8, farbe: "wasser" }, { lampe: false }),
-    s("Das Salz ist nicht mehr zu sehen. Die Lampe leuchtet.", "You can no longer see the salt. The lamp lights up.", { fluessig: 0.82, farbe: "wasser" }, { lampe: true }),
-  ]),
-  v("glimmspan", "Glimmspanprobe", "Glowing splint test", "reagenzglas", ["glimmspan"], ["schutzbrille"], [
-    s("Der Holzspan glimmt. Er hängt über dem Reagenzglas.", "The wooden splint glows. It is above the test tube.", {}, { span: "glimmt", spanOben: true }),
-    s("Der Span ist im Reagenzglas. Er flammt hell auf.", "The splint is in the test tube. It bursts into flame.", {}, { span: "flammt" }),
-  ]),
-  v("kalkwasser", "Kalkwasserprobe", "Limewater test", "reagenzglas", ["kalkwasser"], ["schutzbrille", "handschuhe", "ghs05"], [
-    s("Im Reagenzglas ist klares Kalkwasser.", "There is clear limewater in the test tube.", { fluessig: 0.6 }, { gas: false }),
-    s("Gas strömt durch das Rohr. Blasen steigen auf. Das Kalkwasser wird trüb.", "Gas flows through the tube. Bubbles rise. The limewater turns cloudy.", { fluessig: 0.6, trueb: true }, { gas: true }),
-    s("Weißer Stoff liegt am Boden des Reagenzglases.", "A white substance lies at the bottom of the test tube.", { fluessig: 0.6, feststoff: "weiss" }, { gas: false }),
-  ]),
-  v("knallgas", "Knallgasprobe", "Squeaky pop test", "reagenzglas", ["brenner", "knallgas"], ["schutzbrille", "ghs02"], [
-    s("Das Reagenzglas mit dem Gas zeigt mit der Öffnung nach unten.", "The test tube with the gas points its mouth downwards.", {}, { brenner: false }),
-    s("Die Öffnung ist an der Flamme. Du hörst einen Knall.", "The mouth is at the flame. You hear a bang.", {}, { brenner: true, knall: true }),
-  ]),
+  v(
+    "erhitzen",
+    "Wasser erhitzen",
+    "Heating water",
+    "becherglas",
+    ["brenner", "thermometer"],
+    ["schutzbrille"],
+    [
+      s(
+        "Im Becherglas ist Eis. Das Thermometer zeigt −10 °C.",
+        "There is ice in the beaker. The thermometer shows −10 °C.",
+        ...eis({ fluessig: 0.75, farbe: "farblos", eis: "viel" }, -10, false),
+      ),
+      s(
+        "Der Brenner ist an. Das Eis schmilzt. Das Thermometer bleibt bei 0 °C stehen.",
+        "The burner is on. The ice melts. The thermometer stays at 0 °C.",
+        ...eis({ eis: "wenig" }, 0, true),
+      ),
+      s(
+        "Alles ist flüssig. Das Thermometer steigt auf 50 °C.",
+        "Everything is liquid. The thermometer rises to 50 °C.",
+        ...eis({}, 50, true),
+      ),
+      s(
+        "Im Wasser steigen große Blasen auf. Das Thermometer bleibt bei 100 °C stehen.",
+        "Large bubbles rise in the water. The thermometer stays at 100 °C.",
+        ...eis({ fluessig: 0.6, blasen: true }, 100, true),
+      ),
+    ],
+  ),
+  v(
+    "leitet",
+    "Leitet Salzwasser Strom?",
+    "Does salt water conduct electricity?",
+    "becherglas",
+    ["leitfaehigkeit"],
+    ["schutzbrille"],
+    [
+      s(
+        "Beide Stäbe stecken in trockenem Salz. Die Lampe bleibt aus.",
+        "Both rods are in dry salt. The lamp stays off.",
+        { feststoff: "weiss" },
+        { lampe: false },
+      ),
+      s(
+        "Beide Stäbe stecken in reinem Wasser. Die Lampe bleibt aus.",
+        "Both rods are in pure water. The lamp stays off.",
+        { fluessig: 0.8, farbe: "wasser" },
+        { lampe: false },
+      ),
+      s(
+        "Das Salz ist nicht mehr zu sehen. Die Lampe leuchtet.",
+        "You can no longer see the salt. The lamp lights up.",
+        { fluessig: 0.82, farbe: "wasser" },
+        { lampe: true },
+      ),
+    ],
+  ),
+  v(
+    "glimmspan",
+    "Glimmspanprobe",
+    "Glowing splint test",
+    "reagenzglas",
+    ["glimmspan"],
+    ["schutzbrille"],
+    [
+      s(
+        "Der Holzspan glimmt. Er hängt über dem Reagenzglas.",
+        "The wooden splint glows. It is above the test tube.",
+        {},
+        { span: "glimmt", spanOben: true },
+      ),
+      s(
+        "Der Span ist im Reagenzglas. Er flammt hell auf.",
+        "The splint is in the test tube. It bursts into flame.",
+        {},
+        { span: "flammt" },
+      ),
+    ],
+  ),
+  v(
+    "kalkwasser",
+    "Kalkwasserprobe",
+    "Limewater test",
+    "reagenzglas",
+    ["kalkwasser"],
+    ["schutzbrille", "handschuhe", "ghs05"],
+    [
+      s(
+        "Im Reagenzglas ist klares Kalkwasser.",
+        "There is clear limewater in the test tube.",
+        { fluessig: 0.6 },
+        { gas: false },
+      ),
+      s(
+        "Gas strömt durch das Rohr. Blasen steigen auf. Das Kalkwasser wird trüb.",
+        "Gas flows through the tube. Bubbles rise. The limewater turns cloudy.",
+        { fluessig: 0.6, trueb: true },
+        { gas: true },
+      ),
+      s(
+        "Weißer Stoff liegt am Boden des Reagenzglases.",
+        "A white substance lies at the bottom of the test tube.",
+        { fluessig: 0.6, feststoff: "weiss" },
+        { gas: false },
+      ),
+    ],
+  ),
+  v(
+    "knallgas",
+    "Knallgasprobe",
+    "Squeaky pop test",
+    "reagenzglas",
+    ["brenner", "knallgas"],
+    ["schutzbrille", "ghs02"],
+    [
+      s(
+        "Das Reagenzglas mit dem Gas zeigt mit der Öffnung nach unten.",
+        "The test tube with the gas points its mouth downwards.",
+        {},
+        { brenner: false },
+      ),
+      s(
+        "Die Öffnung ist an der Flamme. Du hörst einen Knall.",
+        "The mouth is at the flame. You hear a bang.",
+        {},
+        { brenner: true, knall: true },
+      ),
+    ],
+  ),
 ];

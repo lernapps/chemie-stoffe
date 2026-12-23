@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: chemie/stoffe-und-teilchen
+title:
+  de: Stoffe und Teilchen
+  en: Substances and particles
+intro:
+  de: Du untersuchst Stoffe im virtuellen Labor und erklärst mit Teilchen, was du siehst.
+  en: You test substances in a virtual lab and use particles to explain what you see.
+languages:
+  - de
+  - en
+chapters:
+  - stoffe
+  - zustaende
+  - ordnen
+  - teilchen

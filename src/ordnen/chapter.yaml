@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Stoffe erkennen, trennen und ordnen
+  en: Identifying, separating and sorting substances
+summary:
+  de: Du erkennst Stoffe, trennst Gemische und ordnest Reinstoffe.
+  en: You identify substances, separate mixtures and sort pure substances.
+pages:
+  - stoffe-erkennen
+  - reinstoffe-gemische
+  - trennverfahren
+  - elemente-verbindungen

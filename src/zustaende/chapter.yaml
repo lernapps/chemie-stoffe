@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Fest, flüssig, gasförmig
+  en: Solid, liquid, gas
+summary:
+  de: Du sagst vorher, in welchem Zustand ein Stoff ist.
+  en: You predict the state of a substance.
+pages:
+  - aggregatzustaende
+  - schmelzen-sieden
+  - zustand-vorhersagen

@@ -1,0 +1,89 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: &id001
+  de: Das Teilchenmodell
+  en: The particle model
+description: *id001
+competencies:
+  - teilchenmodell
+blocks:
+  - type: section
+    id: warum
+    title:
+      de: Versuch
+      en: Experiment
+    blocks:
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: kugel
+          texte:
+            ebene:
+              de: Teilchen
+              en: Particles
+            wahl:
+              de: Zustand
+              en: State
+            pause:
+              de: Pause
+              en: Pause
+            weiter:
+              de: Bewegen
+              en: Move
+          arten:
+            - id: wasser
+              name:
+                de: Wasser-Teilchen
+                en: water particles
+          szenen:
+            - id: fest
+              name:
+                de: fest
+                en: solid
+              anordnung: fest
+              satz:
+                de: Die Teilchen liegen eng und geordnet.
+                en: The particles are close together and in order.
+              teilchen: &id002
+                - art: wasser
+                  anzahl: 24
+            - id: fluessig
+              name:
+                de: flüssig
+                en: liquid
+              anordnung: fluessig
+              satz:
+                de: Die Teilchen liegen eng, aber ungeordnet.
+                en: The particles are close together but not in order.
+              teilchen: *id002
+        nojs:
+          de: "Teilchenbild: fest eng und geordnet, flüssig eng und ungeordnet."
+          en: "Particle picture: solid is close and ordered, liquid is close and disordered."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: platzhalter
+        text:
+          de: Diese Seite ist im Aufbau. Was stimmt?
+          en: This page is under construction. What is true?
+        explanation:
+          de: Platzhalter, wird ersetzt.
+          en: Placeholder, will be replaced.
+        options:
+          - text:
+              de: Die Seite ist im Aufbau.
+              en: The page is under construction.
+            correct: true
+            info:
+              de: Richtig, der Inhalt folgt.
+              en: Right, the content follows.
+          - text:
+              de: Die Seite ist fertig.
+              en: The page is finished.
+            correct: false
+            info:
+              de: Nein, hier fehlt noch der Inhalt.
+              en: No, the content is still missing.

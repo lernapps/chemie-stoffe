@@ -95,7 +95,12 @@ const FARBEN: Record<Farbe, string> = {
   violett: "#c084fc",
   gruen: "#4ade80",
 };
-const FESTSTOFFE: Record<Feststoff, string> = { weiss: "#f8fafc", grau: "#9ca3af", schwarz: "#1f2937", braun: "#92400e" };
+const FESTSTOFFE: Record<Feststoff, string> = {
+  weiss: "#f8fafc",
+  grau: "#9ca3af",
+  schwarz: "#1f2937",
+  braun: "#92400e",
+};
 
 // inside of the vessel
 const gefaessMasse = computed(() =>
@@ -174,7 +179,11 @@ const eiswuerfel = computed(() => {
       <g v-if="hat('brenner')">
         <path class="v-strich" d="M154 246V224H166V246M142 246H178" />
         <path v-if="stand.brenner" class="v-flamme" d="M160 188Q174 210 160 223Q146 210 160 188Z" />
-        <text v-if="stand.brenner ? texte.brennerAn : texte.brennerAus" :x="gefaess === 'becherglas' ? 232 : 182" :y="gefaess === 'becherglas' ? 222 : 234">
+        <text
+          v-if="stand.brenner ? texte.brennerAn : texte.brennerAus"
+          :x="gefaess === 'becherglas' ? 232 : 182"
+          :y="gefaess === 'becherglas' ? 222 : 234"
+        >
           {{ stand.brenner ? texte.brennerAn : texte.brennerAus }}
         </text>
       </g>
@@ -208,23 +217,24 @@ const eiswuerfel = computed(() => {
       </g>
 
       <!-- vessel -->
-      <path
-        v-if="gefaess === 'becherglas'"
-        class="v-glas"
-        d="M104 84L110 90V182H210V90L216 84"
-      />
-      <path
-        v-else-if="!kopfueber"
-        class="v-glas"
-        d="M136 56H140V164A20 20 0 0 0 180 164V56H184"
-      />
+      <path v-if="gefaess === 'becherglas'" class="v-glas" d="M104 84L110 90V182H210V90L216 84" />
+      <path v-else-if="!kopfueber" class="v-glas" d="M136 56H140V164A20 20 0 0 0 180 164V56H184" />
       <path v-else class="v-glas" d="M136 172H140V64A20 20 0 0 1 180 64V172H184" />
 
       <!-- thermometer -->
       <g v-if="hat('thermometer') && stand.thermometer !== undefined">
-        <path class="v-kabel" :d="gefaess === 'becherglas' ? 'M43 196H70C100 196 80 60 126 72V168' : 'M43 196H70C110 196 90 30 152 40V164'" />
+        <path
+          class="v-kabel"
+          :d="gefaess === 'becherglas' ? 'M43 196H70C100 196 80 60 126 72V168' : 'M43 196H70C110 196 90 30 152 40V164'"
+        />
         <rect x="26" y="20" width="12" height="166" rx="6" class="v-rohr" />
-        <rect x="29" :y="skalaY(stand.thermometer, skala)" width="6" :height="190 - skalaY(stand.thermometer, skala)" class="v-saeule" />
+        <rect
+          x="29"
+          :y="skalaY(stand.thermometer, skala)"
+          width="6"
+          :height="190 - skalaY(stand.thermometer, skala)"
+          class="v-saeule"
+        />
         <circle cx="32" cy="196" r="11" class="v-saeule v-kugel" />
         <text x="24" y="14">°C</text>
         <g v-for="s in skalenstriche(skala)" :key="s.wert">
