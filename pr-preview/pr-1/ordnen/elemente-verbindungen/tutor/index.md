@@ -43,9 +43,11 @@ Zucker erhitzen, Strom durch Wasser leiten und Reinstoffe in Elemente und Verbin
 
 ### Was bleibt übrig?
 
+Zucker kennst du aus der Küche. Was wird aus ihm, wenn er im Labor sehr heiß wird?
+
 *Danach kannst du Gemische, Verbindungen und Elemente an Beobachtungen unterscheiden.*
 
-Zucker ist ein Reinstoff. Was wird aus ihm in großer Hitze?
+Zucker ist ein **Reinstoff**, also kein Gemisch aus mehreren Stoffen.
 
 - Aufgabe `vermuten-zucker` (unten)
 

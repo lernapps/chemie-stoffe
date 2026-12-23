@@ -43,9 +43,9 @@ Was macht Farbe in stillem Wasser, und wohin geht gelöstes Salz? Das erklärst 
 
 ### Ohne Rühren
 
-*Danach kannst du Mischen und Lösen mit Teilchen erklären.*
+Du legst im Labor ein Körnchen Farbstoff in stilles Wasser. Du rührst nicht um. Was passiert mit der Zeit?
 
-Ein Steckbrief sagt, **wie** ein Stoff ist. Er sagt nicht, **warum**. Ein Fall dazu: Ein Körnchen Farbstoff liegt in stillem Wasser. Niemand rührt.
+*Danach kannst du Mischen und Lösen mit Teilchen erklären.*
 
 - Aufgabe `vermuten-farbe` (unten)
 
@@ -60,11 +60,13 @@ Ergebnisse: Was sieht man viel später?:
 
 ### So erklärst du es
 
+Ein Steckbrief sagt nur, **wie** ein Stoff ist. Das **Warum** erklärt ein Modell.
+
 - **Teilchenmodell**: Im Teilchenmodell besteht jeder Stoff aus sehr kleinen Teilchen, die man sich als Kugeln vorstellt. Sie bewegen sich ständig.
 
 Jeder **Reinstoff** hat **eine Sorte Teilchen**: Wasser hat Wasser-Teilchen, Kochsalz hat Salz-Teilchen. Ein Gemisch hat mehrere Sorten. **Zwischen den Teilchen ist nichts**, auch keine Luft.
 
-Stell dir eine **Teilchen-Lupe** vor, die so stark vergrößert, dass du Teilchen siehst. Tippe auf **viel später** und vergleiche, wo die orangen Kugeln sind. Mit **gerade dazugegeben** kommst du zurück. **Pause** hält die Bewegung an, **Bewegen** startet sie wieder.
+Eine **Teilchen-Lupe** ist eine gedachte Lupe. Sie vergrößert so stark, dass du Teilchen siehst. Tippe auf **viel später** und vergleiche, wo die orangen Kugeln sind. Mit **gerade dazugegeben** kommst du zurück. **Pause** hält die Bewegung an, **Bewegen** startet sie wieder.
 
 Die Teilchen sind viel zu klein zum Sehen. Das Bild ist **kein Maßstab**: Echt sind es unvorstellbar viele.
 

@@ -43,11 +43,13 @@ Glimmspan-, Kalkwasser- und Knallgasprobe: So unterscheidest du drei farblose Ga
 
 ### Was steckt im Glas?
 
+Drei Gläser sehen leer aus, doch in jedem ist ein anderes Gas. Wie findest du im Labor heraus, welches Gas wo ist?
+
 *Danach kannst du drei farblose Gase nachweisen und Befunde richtig deuten.*
 
-Drei Gase stehen in drei Gläsern. Alle sind farblos. Du kannst sie nicht am Aussehen unterscheiden, aber du kannst prüfen, was sie tun. So eine Prüfung heißt **Nachweis**.
+Am Aussehen kannst du die drei nicht unterscheiden. Du kannst aber prüfen, was sie tun. So eine Prüfung heißt **Nachweis**.
 
-**Gas A:** Glimmspanprobe. Ein **Glimmspan** ist ein dünner Holzstab, der nicht mehr mit einer Flamme brennt, sondern nur noch glimmt.
+**Gas A:** Glimmspanprobe. Ein **Glimmspan** ist ein dünner Holzstab. Er brennt nicht mehr mit Flamme, er glimmt nur noch.
 
 Am Versuch steht „brandfördernd“: Gas A lässt Feuer stärker brennen. Schau, was das bei einem Span heißt, der nur noch glimmt.
 

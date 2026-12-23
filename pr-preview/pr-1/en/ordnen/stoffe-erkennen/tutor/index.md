@@ -43,9 +43,11 @@ Identify an unknown powder by its properties and see what substances are good fo
 
 ### The case: a jar without a label
 
+A jar of white powder stands in the lab cupboard. It has no label. How can you find out what is inside?
+
 *After this page you can identify substances by their properties and use them suitably.*
 
-A jar with white powder has no label. It holds **table salt**, **sugar** or **gypsum**. Nothing is tasted.
+It is **table salt**, **sugar** or **gypsum**. Nothing is tasted. But you have a **tester**. It has two rods and a lamp. The lamp lights up when current flows.
 
 - Exercise `vermuten-pulver` (below)
 

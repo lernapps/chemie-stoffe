@@ -43,9 +43,11 @@ Mit zwei Stäben und einer Lampe prüfen, welche Stoffe Strom leiten: fest und i
 
 ### Zwei weiße Stoffe
 
+Zwei Gläser, kein Etikett: In einem ist Kochsalz, im anderen Zucker. Kann Strom dir im Labor beim Unterscheiden helfen?
+
 *Danach kannst du mit einem Versuch prüfen, ob etwas Strom leitet.*
 
-Zwei Gläser ohne Etikett, beide mit weißen Kristallen (kleinen Körnern mit glatten Flächen): In einem ist Kochsalz (Natriumchlorid), im anderen Zucker. Im Labor wird **nichts probiert**. Vielleicht hilft Strom: Lässt ein Stoff Strom durch, ist er **elektrisch leitfähig**.
+Beide sind weiße Kristalle. Das sind kleine Körner mit glatten Flächen. Kochsalz heißt auch Natriumchlorid. Im Labor wird **nichts probiert**. Lässt ein Stoff Strom durch, ist er **elektrisch leitfähig**.
 
 Du prüfst trocken und in Wasser gelöst. **Gelöst** heißt: Der Stoff ist noch da, aber so fein verteilt, dass die Flüssigkeit klar bleibt. Du nimmst **destilliertes Wasser**. Es ist gereinigt: Darin ist fast nichts gelöst.
 

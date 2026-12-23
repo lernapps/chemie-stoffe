@@ -43,9 +43,11 @@ Fest, flüssig, gasförmig: Du erklärst die Zustände und ihre Übergänge mit 
 
 ### Eis, Wasser, Dampf
 
+Eis schmilzt, und Wasser siedet: Das hast du sicher gesehen. Wasser besteht aus winzigen Teilchen. Was tun sie dabei?
+
 *Danach kannst du Zustände und Übergänge mit Teilchen erklären.*
 
-Du hast gesehen: Eis schmilzt, Wasser siedet. Was tun dabei die Teilchen? Die **Teilchen-Lupe** zeigt es: eine gedachte Lupe, die so stark vergrößert, dass du Teilchen als Kugeln siehst.
+Das zeigt dir die **Teilchen-Lupe**. Sie ist eine gedachte Lupe. Sie vergrößert so stark, dass du Teilchen als Kugeln siehst.
 
 - Aufgabe `vermuten-schmelzen` (unten)
 

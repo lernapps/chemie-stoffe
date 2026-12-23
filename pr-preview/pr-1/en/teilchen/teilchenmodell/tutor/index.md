@@ -43,9 +43,9 @@ What does dye do in still water, and where does dissolved salt go? Explain it wi
 
 ### Without stirring
 
-*After this page you can explain mixing and dissolving with particles.*
+In the lab you put a grain of dye into still water. You do not stir. What happens over time?
 
-A fact file says **what** a substance is like. It does not say **why**. Here is a case: a grain of dye lies in still water. Nobody stirs.
+*After this page you can explain mixing and dissolving with particles.*
 
 - Exercise `vermuten-farbe` (below)
 
@@ -60,11 +60,13 @@ Results: what do you see much later?:
 
 ### How to explain it
 
+A fact file only says **what** a substance is like. A model explains **why**.
+
 - **Particle model**: In the particle model every substance consists of very small particles, which you imagine as balls. They move all the time.
 
 Every **pure substance** has **one kind of particle**: water has water particles, table salt has salt particles. A mixture has several kinds. **There is nothing between the particles**, not even air.
 
-Imagine a **particle magnifier** so strong that you see particles. Tap **much later** and compare where the orange balls are. **just added** takes you back. **Pause** stops the movement, **Move** starts it again.
+A **particle magnifier** is an imagined magnifier. It is so strong that you see particles. Tap **much later** and compare where the orange balls are. **just added** takes you back. **Pause** stops the movement, **Move** starts it again.
 
 Particles are far too small to see. The picture is **not to scale**: in reality there are unimaginably many.
 

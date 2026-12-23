@@ -43,11 +43,13 @@ Glowing splint, limewater and squeaky pop: how to tell three colourless gases ap
 
 ### What is in the jar?
 
+Three jars look empty, but each holds a different gas. How can you find out in the lab which gas is where?
+
 *After this page you can test for three colourless gases and read the findings correctly.*
 
-Three gases stand in three jars. All are colourless. You cannot tell them apart by looking, but you can try out what they do. Such a check is called a **chemical test**.
+You cannot tell the three apart by looking. But you can try out what they do. Such a check is called a **chemical test**.
 
-**Gas A:** glowing splint test. A **splint** is a thin strip of wood. A **glowing splint** no longer burns with a flame, it only glows.
+**Gas A:** glowing splint test. A **splint** is a thin strip of wood. A **glowing splint** has no flame any more. It only glows.
 
 The experiment is marked “oxidising”: gas A makes fires burn harder. Watch what that means for a splint that only glows.
 

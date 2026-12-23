@@ -41,11 +41,13 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Tell physical models from mental models and say what a model shows and what it does not.
 
-### Is the ball a photo?
+### Is that a photo?
+
+A picture in the lab shows salt water. You see blue and orange balls in it. Is that a photo?
 
 *After this page you can say what a model shows, what it leaves out and which kind it is.*
 
-The **particle magnifier** shows salt water as blue and orange balls. But nobody has ever taken a photo like that. So what does it show?
+Nobody has ever taken a photo like that. It shows what you would see in a **particle magnifier**, an imagined magnifier.
 
 The picture is a **model**: it shows only what is needed for explaining and leaves everything else out.
 

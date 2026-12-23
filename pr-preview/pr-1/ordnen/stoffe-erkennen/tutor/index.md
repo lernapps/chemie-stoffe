@@ -43,9 +43,11 @@ Ein unbekanntes Pulver an seinen Eigenschaften erkennen und sehen, wofür Stoffe
 
 ### Der Fall: ein Glas ohne Etikett
 
+Im Laborschrank steht ein Glas mit weißem Pulver. Ein Schild fehlt. Wie bekommst du heraus, was darin ist?
+
 *Danach kannst du Stoffe an ihren Eigenschaften erkennen und passend verwenden.*
 
-Im Schrank steht ein Glas mit weißem Pulver ohne Etikett. Darin ist **Kochsalz**, **Zucker** oder **Gips**. Probiert wird nichts.
+Es ist **Kochsalz**, **Zucker** oder **Gips**. Probiert wird nichts. Du hast aber einen **Prüfer**. Er hat zwei Stäbe und eine Lampe. Die Lampe leuchtet, wenn Strom fließt.
 
 - Aufgabe `vermuten-pulver` (unten)
 

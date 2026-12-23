@@ -41,11 +41,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Eine Erwärmungskurve aufnehmen und deuten: Was die Temperatur beim Schmelzen und Sieden tut.
 
-### Das Messprotokoll
+### Eis über dem Brenner
+
+Ein Glas mit Eis steht in deinem Labor über dem Brenner. Ein Thermometer steckt darin. Was zeigt es beim Heizen?
 
 *Danach kannst du Schmelz- und Siedetemperatur aus Messungen ablesen und deuten.*
 
-Du erhitzt Eis und liest dabei immer wieder ein Thermometer ab. So entsteht eine **Messreihe**. Was zeigt es nach und nach, solange der Brenner an ist?
+Der Brenner bleibt an. Du liest immer wieder die Temperatur ab. Alle Werte zusammen heißen **Messreihe**.
 
 - Aufgabe `vermuten-schmelzen` (unten)
 

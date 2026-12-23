@@ -43,9 +43,9 @@ Farbe, Geruch, Härte und Dichte: Daran unterscheidest du Stoffe.
 
 ### Pulver ohne Etikett
 
-*Danach kannst du Stoffe mit ihren Eigenschaften beschreiben und unterscheiden.*
+Kochsalz, Zucker und Gips stehen im Labor. Woran erkennst du sie, wenn die Etiketten fehlen?
 
-Kochsalz, Zucker und Gips stehen ohne Etikett da. Woran kannst du sie unterscheiden? Wenn du weißt, was an einem Stoff anders ist, findest du ihn wieder.
+*Danach kannst du Stoffe mit ihren Eigenschaften beschreiben und unterscheiden.*
 
 - Aufgabe `vermuten-farbe` (unten)
 

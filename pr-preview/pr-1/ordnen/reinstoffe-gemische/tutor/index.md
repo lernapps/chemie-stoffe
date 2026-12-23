@@ -43,9 +43,11 @@ Reinstoffe und Gemische unterscheiden: mit den Augen und mit dem Thermometer.
 
 ### Zwei klare Flüssigkeiten
 
+Auf deinem Labortisch stehen zwei klare Flüssigkeiten. Ist in beiden nur Wasser?
+
 *Danach kannst du Reinstoffe und Gemische unterscheiden.*
 
-Zwei Proben aus dem Fall sehen gleich aus: klar und farblos. Ist in beiden nur Wasser?
+Beide Flüssigkeiten sind farblos und sehen gleich aus. Sie heißen hier Probe A und Probe B.
 
 - Aufgabe `vermuten-sieden` (unten)
 

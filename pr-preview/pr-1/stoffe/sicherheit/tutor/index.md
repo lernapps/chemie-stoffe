@@ -43,9 +43,9 @@ Laborregeln mit Grund und Gefahrenzeichen: an einem Versuch und einer Laborszene
 
 ### Erster Tag im Labor
 
-*Danach kannst du Regeln und Gefahrenzeichen anwenden und sagen, wovor sie schützen.*
+Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort mit. Du nutzt Flammen und verschiedene Stoffe. Regeln schützen dich dabei. Was kann passieren, wenn du etwas erhitzt?
 
-Im Labor arbeitest du mit Flammen und Stoffen. Deshalb gibt es Regeln. Schau dir zuerst an, was beim Erhitzen passiert.
+*Danach kannst du Regeln und Gefahrenzeichen anwenden und sagen, wovor sie schützen.*
 
 - Aufgabe `vermuten-erhitzen` (unten)
 

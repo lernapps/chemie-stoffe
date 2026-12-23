@@ -43,9 +43,11 @@ Aus Temperatur und Druck vorhersagen, ob ein Stoff fest, flüssig oder gasförmi
 
 ### Nudeln am Berg
 
+Du willst auf einem hohen Berg Nudeln kochen. Klappt das dort genauso wie zu Hause?
+
 *Danach kannst du aus Temperatur und Druck den Zustand vorhersagen.*
 
-Auf der **Zugspitze**, fast 3000 m hoch, will jemand Nudeln kochen. Die Luft ist dort dünner als zu Hause. Ist beim Kochen alles wie sonst?
+Der Berg ist die **Zugspitze**, fast 3000 m hoch. Die Luft ist dort dünner als zu Hause.
 
 - Aufgabe `vermuten-berg` (unten)
 

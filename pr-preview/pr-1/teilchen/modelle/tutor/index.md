@@ -41,11 +41,13 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Du unterscheidest Sachmodelle und Denkmodelle und sagst, was ein Modell zeigt und was nicht.
 
-### Ist die Kugel ein Foto?
+### Ist das ein Foto?
+
+Ein Bild im Labor zeigt Salzwasser. Du siehst darauf blaue und orange Kugeln. Ist das ein Foto?
 
 *Danach kannst du sagen, was ein Modell zeigt, was es weglässt und welcher Art es ist.*
 
-Die **Teilchen-Lupe** zeigt Salzwasser als blaue und orange Kugeln. Aber niemand hat je so ein Bild fotografiert. Was zeigt es dann?
+Niemand hat je so ein Bild fotografiert. Es zeigt, was man in einer **Teilchen-Lupe** sähe, einer gedachten Lupe.
 
 Das Bild ist ein **Modell**: Es zeigt nur das, was man zum Erklären braucht, und lässt alles andere weg.
 

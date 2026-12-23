@@ -43,9 +43,9 @@ Colour, smell, hardness and density: how you tell substances apart.
 
 ### Powders without labels
 
-*After this page you can describe substances by their properties and tell them apart.*
+Table salt, sugar and gypsum are in the lab. How can you tell which is which without labels?
 
-Table salt, sugar and gypsum stand there without labels. How can you tell them apart? If you know what is different about a substance, you can find it again.
+*After this page you can describe substances by their properties and tell them apart.*
 
 - Exercise `vermuten-farbe` (below)
 

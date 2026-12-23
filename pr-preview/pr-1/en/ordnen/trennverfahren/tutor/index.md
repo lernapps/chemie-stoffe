@@ -43,9 +43,11 @@ Cleaning rock salt: settling, filtering, boiling down and distilling.
 
 ### Salt from the mine
 
+Grey salt from a mine arrives in your lab. How do you get the table salt out?
+
 *After this page you can choose the right separation method for a mixture.*
 
-**Rock salt** comes from the mine. It is often grey because clay and other minerals are mixed with the salt. How do you get the salt out?
+Such salt is called **rock salt**. It is often grey because clay and other minerals are in it too.
 
 - Exercise `vermuten-filter` (below)
 

@@ -43,9 +43,11 @@ Tell pure substances from mixtures: with your eyes and with a thermometer.
 
 ### Two clear liquids
 
+Two clear liquids stand on your lab bench. Is there only water in both?
+
 *After this page you can tell pure substances from mixtures.*
 
-Two samples from the case look the same: clear and colourless. Is there only water in both?
+Both liquids are colourless and look the same. Here they are called sample A and sample B.
 
 - Exercise `vermuten-sieden` (below)
 

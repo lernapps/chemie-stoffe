@@ -43,9 +43,9 @@ Fest, flüssig und gasförmig: Eis erhitzen und die sechs Übergänge benennen.
 
 ### Ein Wintertag
 
-*Danach kannst du die drei Zustände und die sechs Übergänge benennen.*
+Auf der Pfütze liegt heute Eis. Du holst ein Stück ins Labor und erhitzt es: Was wirst du sehen?
 
-Draußen liegt Eis auf der Pfütze. Du holst ein Stück herein und erhitzt es. Was wirst du sehen?
+*Danach kannst du die drei Zustände und die sechs Übergänge benennen.*
 
 - Aufgabe `vermuten-erhitzen` (unten)
 

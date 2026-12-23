@@ -43,9 +43,11 @@ Heat sugar, pass current through water and sort pure substances into elements an
 
 ### What is left?
 
+You know sugar from the kitchen. What becomes of it when it gets very hot in the lab?
+
 *After this page you can tell mixtures, compounds and elements apart from observations.*
 
-Sugar is a pure substance. What becomes of it in strong heat?
+Sugar is a **pure substance**, so it is not a mixture of several substances.
 
 - Exercise `vermuten-zucker` (below)
 

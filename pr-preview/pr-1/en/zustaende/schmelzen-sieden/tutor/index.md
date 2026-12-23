@@ -41,11 +41,13 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 Record and read a heating curve: what the temperature does during melting and boiling.
 
-### The measurement log
+### Ice over the burner
+
+A beaker of ice stands over the burner in your lab. A thermometer is in it. What does it show while heating?
 
 *After this page you can read and interpret melting and boiling temperatures from measurements.*
 
-You heat ice and keep reading a thermometer. This gives you a **series of measurements**. What does it show bit by bit while the burner is on?
+The burner stays on. You read the temperature again and again. All the readings are called a **series of measurements**.
 
 - Exercise `vermuten-schmelzen` (below)
 

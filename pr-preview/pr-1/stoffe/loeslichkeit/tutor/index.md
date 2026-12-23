@@ -43,9 +43,11 @@ Wie viel Stoff sich in Wasser löst und was beim Verdampfen passiert.
 
 ### Wie viel Salz passt ins Wasser?
 
+Eine Prise Salz rührst du leicht in die Suppe. Wie viel Salz passt wohl in Wasser hinein?
+
 *Danach kannst du sagen, wie viel von einem Stoff sich löst, und was beim Verdampfen passiert.*
 
-Du rührst Kochsalz (Natriumchlorid) in Wasser. Dann rührst du immer mehr dazu.
+Im Labor nimmst du ein Glas mit Wasser. Du rührst nach und nach immer mehr Kochsalz hinein. Kochsalz heißt auch Natriumchlorid.
 
 - Aufgabe `vermuten-eindampfen` (unten)
 

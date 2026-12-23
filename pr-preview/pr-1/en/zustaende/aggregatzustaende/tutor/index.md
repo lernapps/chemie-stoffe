@@ -43,9 +43,9 @@ Solid, liquid and gas: heat ice and name the six changes of state.
 
 ### A winter day
 
-*After this page you can name the three states and the six changes.*
+There is ice on the puddle today. You take a piece into the lab and heat it: what will you see?
 
-There is ice on the puddle outside. You bring a piece in and heat it. What will you see?
+*After this page you can name the three states and the six changes.*
 
 - Exercise `vermuten-erhitzen` (below)
 

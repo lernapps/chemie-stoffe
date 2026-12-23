@@ -43,9 +43,11 @@ Steinsalz reinigen: Absetzen, Filtrieren, Eindampfen und Destillieren.
 
 ### Salz aus dem Bergwerk
 
+Aus einem Bergwerk kommt graues Salz zu dir ins Labor. Wie holst du das Kochsalz heraus?
+
 *Danach kannst du zu einem Gemisch das passende Trennverfahren wählen.*
 
-**Steinsalz** kommt aus dem Bergwerk. Oft ist es grau, weil zwischen dem Kochsalz auch Ton und andere Mineralien stecken. Wie holst du das Salz heraus?
+Solches Salz heißt **Steinsalz**. Oft ist es grau, weil auch Ton und andere Mineralien darin stecken.
 
 - Aufgabe `vermuten-filter` (unten)
 

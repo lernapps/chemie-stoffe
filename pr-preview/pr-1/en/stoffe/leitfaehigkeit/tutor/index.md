@@ -43,9 +43,11 @@ Use two rods and a lamp to test which substances conduct electricity: as solids 
 
 ### Two white substances
 
+Two jars, no labels: one holds table salt, the other sugar. Can electricity help you tell them apart in the lab?
+
 *After this page you can test with an experiment whether something conducts electricity.*
 
-Two jars without labels, both with white crystals (small grains with flat faces): one holds table salt (sodium chloride), the other sugar. Nothing is **ever tasted** in the lab. Maybe electricity helps: if a substance lets current through, it is **electrically conductive**.
+Both are white crystals. These are small grains with flat faces. Table salt is also called sodium chloride. Nothing is **ever tasted** in the lab. If a substance lets current through, it is **electrically conductive**.
 
 You test dry and dissolved in water. **Dissolved** means: the substance is still there, spread so finely that the liquid stays clear. You use **distilled water**. It has been cleaned: almost nothing is dissolved in it.
 

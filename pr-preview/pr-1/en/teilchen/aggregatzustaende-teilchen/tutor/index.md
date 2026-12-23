@@ -43,9 +43,11 @@ Solid, liquid, gas: explain the states and the changes between them with particl
 
 ### Ice, water, water vapour
 
+Ice melts and water boils: you have surely seen that. Water is made of tiny particles. What do they do meanwhile?
+
 *After this page you can explain states and changes of state with particles.*
 
-You have seen it: ice melts, water boils. What do the particles do meanwhile? The **particle magnifier** shows it: an imagined magnifier so strong that you see particles as balls.
+The **particle magnifier** shows you. It is an imagined magnifier. It is so strong that you see particles as balls.
 
 - Exercise `vermuten-schmelzen` (below)
 

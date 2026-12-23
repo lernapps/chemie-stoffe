@@ -43,9 +43,11 @@ Predict from temperature and pressure whether a substance is solid, liquid or ga
 
 ### Pasta on a mountain
 
+You want to cook pasta on a high mountain. Does it work there just as at home?
+
 *After this page you can predict the state from temperature and pressure.*
 
-On the **Zugspitze**, almost 3000 m high, someone wants to cook pasta. The air is thinner there than at home. Is cooking the same as usual?
+The mountain is the **Zugspitze**, almost 3000 m high. The air there is thinner than at home.
 
 - Exercise `vermuten-berg` (below)
 

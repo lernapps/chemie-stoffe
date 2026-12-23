@@ -43,9 +43,9 @@ Lab rules with reasons and hazard signs: with an experiment and a lab scene.
 
 ### First day in the lab
 
-*After this page you can apply lab rules and hazard signs and say what they protect you from.*
+Chemistry often happens in a laboratory. Imagine you work there. You use flames and different substances. Rules protect you while you do. What can happen when you heat something?
 
-In the lab you work with flames and substances. That is why there are rules. First watch what happens when something is heated.
+*After this page you can apply lab rules and hazard signs and say what they protect you from.*
 
 - Exercise `vermuten-erhitzen` (below)
 

@@ -43,9 +43,11 @@ How much of a substance dissolves in water and what happens when you boil it dow
 
 ### How much salt fits into water?
 
+You can easily stir a pinch of salt into soup. How much salt might fit into water?
+
 *After this page you can say how much of a substance dissolves and what happens when you boil it down.*
 
-You stir table salt (sodium chloride) into water. Then you keep stirring in more.
+In the lab you take a beaker of water. Bit by bit, you stir in more and more table salt. Table salt is also called sodium chloride.
 
 - Exercise `vermuten-eindampfen` (below)
 
