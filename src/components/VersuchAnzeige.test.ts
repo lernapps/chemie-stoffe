@@ -4,6 +4,7 @@ import {
   begrenzt,
   bildMasse,
   eisPositionen,
+  ROHRE,
   FUSS_UNTEN,
   masse,
   lampenText,
@@ -173,4 +174,22 @@ test("a screen reader reads whether the current of the electrolysis is on", () =
   const worte = { ...texte, stromAn: "Strom an", stromAus: "Strom aus" };
   expect(ablesungen(["elektrolyse"], schritt({ strom: true }), worte)).toEqual(["Strom an"]);
   expect(ablesungen(["elektrolyse"], schritt({ strom: false }), worte)).toEqual(["Strom aus"]);
+});
+
+test("no ice cube hangs in the air: it touches the water or rests on the bottom or on another cube", () => {
+  for (const menge of ["viel", "wenig"] as const) {
+    for (const spiegel of [120, 140, 156, 170, 180]) {
+      const cubes = eisPositionen(menge, spiegel, 180);
+      for (const e of cubes) {
+        const rests = e.y + 21 === 180 || cubes.some((f) => f.y === e.y + 20 && Math.abs(f.x - e.x) < 22);
+        expect(rests || e.y + 20 > spiegel).toBe(true);
+      }
+    }
+  }
+});
+
+test("the tube with twice the gas (hydrogen) is at the minus pole, the other at the plus pole", () => {
+  const [a, b] = ROHRE;
+  expect(a.anteil).toBe(2 * b.anteil);
+  expect([a.pol, b.pol]).toEqual(["−", "+"]);
 });

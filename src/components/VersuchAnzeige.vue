@@ -9,6 +9,7 @@ import {
   eisPositionen,
   masse,
   lampenText,
+  ROHRE,
   schrittText,
   skalaY,
   skalenstriche,
@@ -368,12 +369,13 @@ const rest = computed(() => (typeof stand.value.filter === "string" ? FESTSTOFFE
         <path class="v-kabel" d="M135 184V214H150M185 184V214H170" />
         <rect x="150" y="204" width="20" height="20" class="v-kasten" />
         <text x="160" y="219" text-anchor="middle">=</text>
-        <g v-for="(r, i) in [1, 0.5]" :key="i">
+        <g v-for="(r, i) in ROHRE" :key="r.name">
           <rect :x="123 + i * 50" y="62" width="24" height="104" class="v-wasser" />
-          <rect :x="123 + i * 50" y="62" width="24" :height="(inhalt.rohre ?? 0) * r * 80" class="v-gas" />
+          <rect :x="123 + i * 50" y="62" width="24" :height="(inhalt.rohre ?? 0) * r.anteil * 80" class="v-gas" />
           <path class="v-glas" :d="`M${123 + i * 50} 166V62H${147 + i * 50}V166`" />
           <path class="v-stab" :d="`M${133 + i * 50} 180v-30h4v30z`" />
-          <text :x="135 + i * 50" y="54" text-anchor="middle">{{ "AB"[i] }}</text>
+          <text :x="135 + i * 50" y="54" text-anchor="middle">{{ r.name }}</text>
+          <text :x="120 + i * 80" y="206" text-anchor="middle" class="v-laut">{{ r.pol }}</text>
         </g>
         <text v-if="stand.strom ? texte.stromAn : texte.stromAus" x="232" y="222">
           {{ stand.strom ? texte.stromAn : texte.stromAus }}

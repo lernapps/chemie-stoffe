@@ -123,6 +123,11 @@ Ergänzt, rückwärtskompatibel (alles optional): Gerät `elektrolyse` (zwei Roh
 Becherglas), `inhalt.rohre` (Gas in Rohr A, 0–1; in B die Hälfte), `stand.strom`, `texte.stromAn` und `stromAus`.
 Wer die Komponente kopiert hat, übernimmt `VersuchAnzeige.vue`, `.ts` und `.test.ts` neu.
 
+Geändert, rückwärtskompatibel (Props gleich, nur das Bild): Beim Gerät `elektrolyse` steht „−“ unter Rohr A (doppelt
+so viel Gas: Wasserstoff) und „+“ unter Rohr B (Sauerstoff); die Werte stehen als `ROHRE` in `VersuchAnzeige.ts`. Nenne die
+Pole auch im Satz (Screenreader). Eiswürfel (`eisPositionen`) liegen in zwei Lagen, die sich berühren: keiner hängt mehr in
+der Luft. Wer die Komponente kopiert hat, übernimmt `VersuchAnzeige.vue`, `.ts` und `.test.ts` neu.
+
 ## Props
 
 | Prop | Werte |

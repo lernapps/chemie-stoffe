@@ -191,10 +191,10 @@ blocks:
         rows:
           - - de: Mount Everest
               en: Mount Everest
-            - de: etwa 312 hPa
-              en: about 312 hPa
-            - de: etwa 70 °C
-              en: about 70 °C
+            - de: etwa 335 hPa
+              en: about 335 hPa
+            - de: etwa 72 °C
+              en: about 72 °C
           - - de: Zugspitze
               en: Zugspitze
             - de: etwa 700 hPa
@@ -323,32 +323,39 @@ blocks:
         task:
           text:
             de:
-              "Normaler Druck, {{f.tt}} °C. Welcher Stoff ist bei dieser Temperatur flüssig? In Klammern stehen Schmelz- und
-              Siedetemperatur: {{f.a}} ({{f.as}} °C / {{f.av}} °C) · {{f.b}} ({{f.bs}} °C / {{f.bv}} °C) · {{f.c}}
+              "Normaler Druck, {{f.tt}} °C. Welcher Stoff ist bei dieser Temperatur {{f.frage}}? In Klammern stehen Schmelz-
+              und Siedetemperatur: {{f.a}} ({{f.as}} °C / {{f.av}} °C) · {{f.b}} ({{f.bs}} °C / {{f.bv}} °C) · {{f.c}}
               ({{f.cs}} °C / {{f.cv}} °C) · {{f.d}} ({{f.ds}} °C / {{f.dv}} °C)"
             en:
-              "Normal pressure, {{f.tt}} °C. Which substance is liquid at this temperature? In brackets: melting and boiling
-              temperature. {{f.a}} ({{f.as}} °C / {{f.av}} °C) · {{f.b}} ({{f.bs}} °C / {{f.bv}} °C) · {{f.c}} ({{f.cs}}
-              °C / {{f.cv}} °C) · {{f.d}} ({{f.ds}} °C / {{f.dv}} °C)"
+              "Normal pressure, {{f.tt}} °C. Which substance is {{f.frage}} at this temperature? In brackets: melting and
+              boiling temperature. {{f.a}} ({{f.as}} °C / {{f.av}} °C) · {{f.b}} ({{f.bs}} °C / {{f.bv}} °C) · {{f.c}}
+              ({{f.cs}} °C / {{f.cv}} °C) · {{f.d}} ({{f.ds}} °C / {{f.dv}} °C)"
         answer:
           value: f.richtig
           compare:
             choice: "[f.a, f.b, f.c, f.d]"
         mistakes:
-          - value: f.fest
+          - value: f.x1
             message:
-              de: Bei diesem Stoff liegt die Temperatur noch unter der Schmelztemperatur. Vergleiche mit beiden Werten.
-              en: For this substance the temperature is still below the melting temperature. Compare with both values.
-          - value: f.gas
+              de: "{{f.m1}}"
+              en: "{{f.m1}}"
+          - value: f.x2
             message:
-              de: Bei diesem Stoff liegt die Temperatur schon über der Siedetemperatur. Vergleiche mit beiden Werten.
-              en: For this substance the temperature is already above the boiling temperature. Compare with both values.
+              de: "{{f.m2}}"
+              en: "{{f.m2}}"
+          - value: f.x3
+            message:
+              de: "{{f.m3}}"
+              en: "{{f.m3}}"
         hint:
-          de: Flüssig ist ein Stoff nur, wenn die Temperatur zwischen seinen beiden Werten liegt. Vorsicht bei Minuszahlen.
-          en: A substance is liquid only if the temperature lies between its two values. Take care with negative numbers.
+          de:
+            Vergleiche bei jedem Stoff die Temperatur mit beiden Werten. Unter der Schmelztemperatur ist er fest, dazwischen
+            flüssig, über der Siedetemperatur gasförmig. Vorsicht bei Minuszahlen.
+          en: For each substance compare the temperature with both values. Below the melting temperature it is solid, in
+            between liquid, above the boiling temperature a gas. Take care with negative numbers.
         steps:
-          - de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < {{f.tt}} °C < Siedetemperatur."
-            en: "Find the substance with: melting temperature < {{f.tt}} °C < boiling temperature."
+          - de: "{{f.regel}}"
+            en: "{{f.regel}}"
           - de: Das ist {{answer}}.
             en: That is {{answer}}.
       - type: single-choice

@@ -11,16 +11,8 @@
       de: "Hier werden Stoffe nur getrennt, die schon darin waren.",
       en: "Here substances are only separated that were already in it.",
     }
-  x2:
-    {
-      de: "Auch nach Schmelzen, Sieden und Strom: kein neuer Stoff.",
-      en: "Even after melting, boiling and current: no new substance.",
-    }
-  m2:
-    {
-      de: "Hier entsteht nie etwas Neues: Lässt sich der Stoff zerlegen?",
-      en: "Nothing new ever forms here: can the substance be split?",
-    }
+  x2: { de: "Schmelzen, Sieden und Strom zerlegen ihn nicht.", en: "Melting, boiling and current do not split it." }
+  m2: { de: "Hier wird nichts zerlegt. Passt das zur Frage?", en: "Nothing is split here. Does that fit the question?" }
   x3:
     {
       de: "Sieht überall gleich aus; mehr wurde nicht geprüft.",
@@ -37,11 +29,7 @@
       de: "Beim Sieden steigt die Temperatur, ein Rest bleibt.",
       en: "While boiling the temperature rises, some is left.",
     }
-  o3:
-    {
-      de: "Auch nach Schmelzen, Sieden und Strom: kein neuer Stoff.",
-      en: "Even after melting, boiling and current: no new substance.",
-    }
+  o3: { de: "Schmelzen, Sieden und Strom zerlegen ihn nicht.", en: "Melting, boiling and current do not split it." }
   o4:
     {
       de: "Sieht überall gleich aus; mehr wurde nicht geprüft.",
@@ -59,13 +47,8 @@
       de: "Hier werden Stoffe nur getrennt, die schon darin waren.",
       en: "Here substances are only separated that were already in it.",
     }
-  x2:
-    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
-  m2:
-    {
-      de: "Hier entsteht nie etwas Neues: Lässt sich der Stoff zerlegen?",
-      en: "Nothing new ever forms here: can the substance be split?",
-    }
+  x2: { de: "Kein Verfahren zerlegt ihn in andere Stoffe.", en: "No method splits it into other substances." }
+  m2: { de: "Hier wird nichts zerlegt. Passt das zur Frage?", en: "Nothing is split here. Does that fit the question?" }
   x3:
     {
       de: "Siedet bei gleicher Temperatur; mehr weiß man noch nicht.",
@@ -82,8 +65,7 @@
       de: "Ein Stoff wird beim Erhitzen zu Metall und Sauerstoff.",
       en: "A substance turns into a metal and oxygen when heated.",
     }
-  o3:
-    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
+  o3: { de: "Kein Verfahren zerlegt ihn in andere Stoffe.", en: "No method splits it into other substances." }
   o4:
     {
       de: "Siedet bei gleicher Temperatur; mehr weiß man noch nicht.",
@@ -105,16 +87,8 @@
       de: "Hier werden Stoffe nur getrennt, die schon darin waren.",
       en: "Here substances are only separated that were already in it.",
     }
-  x2:
-    {
-      de: "Hitze und Strom machen daraus nie einen anderen Stoff.",
-      en: "Heat and current never make another substance of it.",
-    }
-  m2:
-    {
-      de: "Hier entsteht nie etwas Neues: Lässt sich der Stoff zerlegen?",
-      en: "Nothing new ever forms here: can the substance be split?",
-    }
+  x2: { de: "Er lässt sich nicht in andere Stoffe zerlegen.", en: "It cannot be split into other substances." }
+  m2: { de: "Hier wird nichts zerlegt. Passt das zur Frage?", en: "Nothing is split here. Does that fit the question?" }
   x3: { de: "Ist klar und farblos; mehr wurde nicht geprüft.", en: "Is clear and colourless; nothing more was tested." }
   m3:
     {
@@ -126,11 +100,7 @@
       de: "Destillieren liefert Wasser und Feststoff wie vorher.",
       en: "Distilling gives water and the solid just as before.",
     }
-  o2:
-    {
-      de: "Hitze und Strom machen daraus nie einen anderen Stoff.",
-      en: "Heat and current never make another substance of it.",
-    }
+  o2: { de: "Er lässt sich nicht in andere Stoffe zerlegen.", en: "It cannot be split into other substances." }
   o3:
     {
       de: "Strom zerlegt die Schmelze in ein Metall und Chlor.",
@@ -149,13 +119,8 @@
       en: "A substance turns into a metal and oxygen when heated.",
     }
   m1: { de: "Hier entstehen neue Stoffe: Das ist Zerlegen.", en: "New substances form here: that is splitting." }
-  x2:
-    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
-  m2:
-    {
-      de: "Hier entsteht nie etwas Neues: Lässt sich der Stoff zerlegen?",
-      en: "Nothing new ever forms here: can the substance be split?",
-    }
+  x2: { de: "Kein Verfahren zerlegt ihn in andere Stoffe.", en: "No method splits it into other substances." }
+  m2: { de: "Hier wird nichts zerlegt. Passt das zur Frage?", en: "Nothing is split here. Does that fit the question?" }
   x3:
     {
       de: "Siedet bei gleicher Temperatur; mehr weiß man noch nicht.",
@@ -171,8 +136,7 @@
       de: "Ein Stoff wird beim Erhitzen zu Metall und Sauerstoff.",
       en: "A substance turns into a metal and oxygen when heated.",
     }
-  o2:
-    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
+  o2: { de: "Kein Verfahren zerlegt ihn in andere Stoffe.", en: "No method splits it into other substances." }
   o3:
     {
       de: "Siedet bei gleicher Temperatur; mehr weiß man noch nicht.",
@@ -191,16 +155,8 @@
       en: "Current splits the melt into a metal and chlorine.",
     }
   m1: { de: "Hier entstehen neue Stoffe: Das ist Zerlegen.", en: "New substances form here: that is splitting." }
-  x2:
-    {
-      de: "Hitze und Strom machen daraus nie einen anderen Stoff.",
-      en: "Heat and current never make another substance of it.",
-    }
-  m2:
-    {
-      de: "Hier entsteht nie etwas Neues: Lässt sich der Stoff zerlegen?",
-      en: "Nothing new ever forms here: can the substance be split?",
-    }
+  x2: { de: "Er lässt sich nicht in andere Stoffe zerlegen.", en: "It cannot be split into other substances." }
+  m2: { de: "Hier wird nichts zerlegt. Passt das zur Frage?", en: "Nothing is split here. Does that fit the question?" }
   x3: { de: "Ist klar und farblos; mehr wurde nicht geprüft.", en: "Is clear and colourless; nothing more was tested." }
   m3:
     {
@@ -213,11 +169,7 @@
       de: "Strom zerlegt die Schmelze in ein Metall und Chlor.",
       en: "Current splits the melt into a metal and chlorine.",
     }
-  o3:
-    {
-      de: "Hitze und Strom machen daraus nie einen anderen Stoff.",
-      en: "Heat and current never make another substance of it.",
-    }
+  o3: { de: "Er lässt sich nicht in andere Stoffe zerlegen.", en: "It cannot be split into other substances." }
   o4: { de: "Ist klar und farblos; mehr wurde nicht geprüft.", en: "Is clear and colourless; nothing more was tested." }
 - frage: { de: "Welche zeigt sicher ein Gemisch?", en: "Which one surely shows a mixture?" }
   r:
@@ -227,16 +179,8 @@
     }
   x1: { de: "Strom macht aus dem Stoff zwei neue Stoffe.", en: "Current turns the substance into two new substances." }
   m1: { de: "Hier entstehen neue Stoffe: Das ist Zerlegen.", en: "New substances form here: that is splitting." }
-  x2:
-    {
-      de: "Auch nach Schmelzen, Sieden und Strom: kein neuer Stoff.",
-      en: "Even after melting, boiling and current: no new substance.",
-    }
-  m2:
-    {
-      de: "Hier entsteht nie etwas Neues: Lässt sich der Stoff zerlegen?",
-      en: "Nothing new ever forms here: can the substance be split?",
-    }
+  x2: { de: "Schmelzen, Sieden und Strom zerlegen ihn nicht.", en: "Melting, boiling and current do not split it." }
+  m2: { de: "Hier wird nichts zerlegt. Passt das zur Frage?", en: "Nothing is split here. Does that fit the question?" }
   x3:
     {
       de: "Sieht überall gleich aus; mehr wurde nicht geprüft.",
@@ -253,22 +197,14 @@
       de: "Destillieren liefert Wasser und Feststoff wie vorher.",
       en: "Distilling gives water and the solid just as before.",
     }
-  o3:
-    {
-      de: "Auch nach Schmelzen, Sieden und Strom: kein neuer Stoff.",
-      en: "Even after melting, boiling and current: no new substance.",
-    }
+  o3: { de: "Schmelzen, Sieden und Strom zerlegen ihn nicht.", en: "Melting, boiling and current do not split it." }
   o4:
     {
       de: "Sieht überall gleich aus; mehr wurde nicht geprüft.",
       en: "Looks the same everywhere; nothing more was tested.",
     }
 - frage: { de: "Welche passt zu einem Element?", en: "Which one fits an element?" }
-  r:
-    {
-      de: "Hitze und Strom machen daraus nie einen anderen Stoff.",
-      en: "Heat and current never make another substance of it.",
-    }
+  r: { de: "Er lässt sich nicht in andere Stoffe zerlegen.", en: "It cannot be split into other substances." }
   x1:
     {
       de: "Strom zerlegt die Schmelze in ein Metall und Chlor.",
@@ -301,18 +237,10 @@
       de: "Beim Sieden steigt die Temperatur, ein Rest bleibt.",
       en: "While boiling the temperature rises, some is left.",
     }
-  o3:
-    {
-      de: "Hitze und Strom machen daraus nie einen anderen Stoff.",
-      en: "Heat and current never make another substance of it.",
-    }
+  o3: { de: "Er lässt sich nicht in andere Stoffe zerlegen.", en: "It cannot be split into other substances." }
   o4: { de: "Ist klar und farblos; mehr wurde nicht geprüft.", en: "Is clear and colourless; nothing more was tested." }
 - frage: { de: "Welche passt zu einem Element?", en: "Which one fits an element?" }
-  r:
-    {
-      de: "Auch nach Schmelzen, Sieden und Strom: kein neuer Stoff.",
-      en: "Even after melting, boiling and current: no new substance.",
-    }
+  r: { de: "Schmelzen, Sieden und Strom zerlegen ihn nicht.", en: "Melting, boiling and current do not split it." }
   x1: { de: "Strom macht aus dem Stoff zwei neue Stoffe.", en: "Current turns the substance into two new substances." }
   m1: { de: "Hier entstehen neue Stoffe: Das ist Zerlegen.", en: "New substances form here: that is splitting." }
   x2: { de: "Im Filter bleiben Körner, Klares läuft durch.", en: "Grains stay in the filter, clear liquid runs out." }
@@ -338,14 +266,9 @@
       de: "Sieht überall gleich aus; mehr wurde nicht geprüft.",
       en: "Looks the same everywhere; nothing more was tested.",
     }
-  o4:
-    {
-      de: "Auch nach Schmelzen, Sieden und Strom: kein neuer Stoff.",
-      en: "Even after melting, boiling and current: no new substance.",
-    }
+  o4: { de: "Schmelzen, Sieden und Strom zerlegen ihn nicht.", en: "Melting, boiling and current do not split it." }
 - frage: { de: "Welche passt zu einem Element?", en: "Which one fits an element?" }
-  r:
-    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
+  r: { de: "Kein Verfahren zerlegt ihn in andere Stoffe.", en: "No method splits it into other substances." }
   x1:
     {
       de: "Ein Stoff wird beim Erhitzen zu Metall und Sauerstoff.",
@@ -372,8 +295,7 @@
       de: "Damit weiß man noch nicht, ob man den Stoff zerlegen kann.",
       en: "That does not yet tell whether the substance can be split.",
     }
-  o1:
-    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
+  o1: { de: "Kein Verfahren zerlegt ihn in andere Stoffe.", en: "No method splits it into other substances." }
   o2:
     {
       de: "Ein Stoff wird beim Erhitzen zu Metall und Sauerstoff.",

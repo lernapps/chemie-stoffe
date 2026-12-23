@@ -72,6 +72,7 @@ blocks:
             - glimmspan
           sicherheit:
             - schutzbrille
+            - ghs03
           schritte:
             - satz:
                 de: Ein Holzspan glimmt. Er hängt über einem Glas mit farblosem Gas.
@@ -112,6 +113,9 @@ blocks:
               schutzbrille:
                 de: Schutzbrille tragen
                 en: Wear safety goggles
+              ghs03:
+                de: brandfördernd
+                en: oxidising
             spanGlimmt:
               de: Span glimmt
               en: Splint glows
@@ -514,11 +518,12 @@ blocks:
       - type: single-choice
         id: drei-glaeser
         text:
-          de: Drei Gläser mit Sauerstoff, Wasserstoff und Kohlenstoffdioxid, keines beschriftet. Deine Lehrkraft hat nur
-            Glimmspan und Kalkwasser. Was stimmt?
+          de:
+            Drei Gläser mit Sauerstoff, Wasserstoff und Kohlenstoffdioxid, keines beschriftet. Es gibt nur Glimmspan und
+            Kalkwasser. Prüfen darf nur die Lehrkraft, denn ein Glimmspan kann Wasserstoff entzünden. Was stimmt?
           en:
-            Three jars with oxygen, hydrogen and carbon dioxide, none labelled. Your teacher only has a splint and limewater. What
-            is true?
+            Three jars with oxygen, hydrogen and carbon dioxide, none labelled. There is only a splint and limewater. Only the
+            teacher may test, because a glowing splint can ignite hydrogen. What is true?
         options:
           - text:
               de: Kalkwasser allein genügt, um alle drei Gläser zu erkennen.

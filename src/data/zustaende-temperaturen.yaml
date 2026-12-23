@@ -1,502 +1,904 @@
-- t: -190
-  richtig:
-    de: Sauerstoff
-    en: Oxygen
-  fest:
-    de: Kochsalz
-    en: Table salt
-  gas:
-    de: Stickstoff
-    en: Nitrogen
-  a:
-    de: Stickstoff
-    en: Nitrogen
-  as: −210
-  av: −196
-  b:
-    de: Kochsalz
-    en: Table salt
-  bs: "801"
-  bv: "1461"
-  c:
-    de: Sauerstoff
-    en: Oxygen
-  cs: −218
-  cv: −183
-  d:
-    de: Wasser
-    en: Water
-  ds: "0"
-  dv: "100"
-  tt: −190
-- t: -160
-  richtig:
+# Je Fall: gefragter Zustand, richtiger Stoff, x1..x3 die anderen mit Meldung m1..m3, a..d die Auswahl mit Werten aus
+# zustaende-stoffe.yaml, tt die Temperatur in °C.
+- frage:
+    de: fest
+    en: solid
+  richtig: &id001
+    de: Aluminium
+    en: Aluminium
+  x1: &id002
     de: Propan
     en: Propane
-  fest:
-    de: Eisen
-    en: Iron
-  gas:
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x2: &id003
+    de: Stickstoff
+    en: Nitrogen
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: &id004
     de: Sauerstoff
     en: Oxygen
-  a:
-    de: Propan
-    en: Propane
-  as: −188
-  av: −42
-  b:
-    de: Eisen
-    en: Iron
-  bs: "1539"
-  bv: "3070"
-  c:
-    de: Wasser
-    en: Water
-  cs: "0"
-  cv: "100"
-  d:
-    de: Sauerstoff
-    en: Oxygen
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  a: *id001
+  as: "660"
+  av: "2470"
+  b: *id002
+  bs: −188
+  bv: −42
+  c: *id003
+  cs: −210
+  cv: −196
+  d: *id004
   ds: −218
   dv: −183
-  tt: −160
-- t: -100
-  richtig:
-    de: Butan
-    en: Butane
-  fest:
-    de: Essigsäure
-    en: Acetic acid
-  gas:
-    de: Stickstoff
-    en: Nitrogen
-  a:
-    de: Stickstoff
-    en: Nitrogen
-  as: −210
-  av: −196
-  b:
-    de: Essigsäure
-    en: Acetic acid
-  bs: "17"
-  bv: "118"
-  c:
-    de: Butan
-    en: Butane
-  cs: −138
-  cv: −1
-  d:
+  tt: -160
+  regel:
+    de: Gesucht ist der Stoff, dessen Schmelztemperatur über −160 °C liegt.
+    en: Find the substance whose melting temperature is above −160 °C.
+- frage:
+    de: fest
+    en: solid
+  richtig: &id005
     de: Wasser
     en: Water
-  ds: "0"
-  dv: "100"
-  tt: −100
-- t: -60
-  richtig:
-    de: Aceton
-    en: Acetone
-  fest:
-    de: Kochsalz
-    en: Table salt
-  gas:
-    de: Sauerstoff
-    en: Oxygen
-  a:
-    de: Sauerstoff
-    en: Oxygen
+  x1: &id006
+    de: Butan
+    en: Butane
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x2: *id004
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id002
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  a: *id004
   as: −218
   av: −183
-  b:
-    de: Kochsalz
-    en: Table salt
-  bs: "801"
-  bv: "1461"
-  c:
-    de: Wasser
-    en: Water
-  cs: "0"
-  cv: "100"
-  d:
-    de: Aceton
-    en: Acetone
-  ds: −95
-  dv: "56"
-  tt: −60
-- t: -20
-  richtig:
-    de: Ethanol
-    en: Ethanol
-  fest:
-    de: Wasser
-    en: Water
-  gas:
-    de: Propan
-    en: Propane
-  a:
-    de: Propan
-    en: Propane
-  as: −188
-  av: −42
-  b:
-    de: Wasser
-    en: Water
+  b: *id005
   bs: "0"
   bv: "100"
-  c:
-    de: Ethanol
-    en: Ethanol
-  cs:
-    de: −114,5
-    en: −114.5
-  cv: "78"
-  d:
-    de: Stickstoff
-    en: Nitrogen
-  ds: −210
-  dv: −196
-  tt: −20
-- t: 10
-  richtig:
-    de: Quecksilber
-    en: Mercury
-  fest:
-    de: Eisen
-    en: Iron
-  gas:
-    de: Stickstoff
-    en: Nitrogen
-  a:
-    de: Eisen
-    en: Iron
-  as: "1539"
-  av: "3070"
-  b:
-    de: Quecksilber
-    en: Mercury
-  bs: −39
-  bv: "357"
-  c:
-    de: Stickstoff
-    en: Nitrogen
+  c: *id002
+  cs: −188
+  cv: −42
+  d: *id006
+  ds: −138
+  dv: −1
+  tt: -130
+  regel:
+    de: Gesucht ist der Stoff, dessen Schmelztemperatur über −130 °C liegt.
+    en: Find the substance whose melting temperature is above −130 °C.
+- frage:
+    de: fest
+    en: solid
+  richtig: &id007
+    de: Essigsäure
+    en: Acetic acid
+  x1: *id006
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x2: *id004
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id003
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  a: *id006
+  as: −138
+  av: −1
+  b: *id007
+  bs: "17"
+  bv: "118"
+  c: *id003
   cs: −210
   cv: −196
-  d:
-    de: Sauerstoff
-    en: Oxygen
+  d: *id004
   ds: −218
   dv: −183
-  tt: "10"
-- t: 30
-  richtig:
-    de: Essigsäure
-    en: Acetic acid
-  fest:
-    de: Eisen
-    en: Iron
-  gas:
-    de: Stickstoff
-    en: Nitrogen
-  a:
-    de: Eisen
-    en: Iron
-  as: "1539"
-  av: "3070"
-  b:
+  tt: -120
+  regel:
+    de: Gesucht ist der Stoff, dessen Schmelztemperatur über −120 °C liegt.
+    en: Find the substance whose melting temperature is above −120 °C.
+- frage:
+    de: fest
+    en: solid
+  richtig: &id009
     de: Kupfer
     en: Copper
+  x1: &id008
+    de: Kochsalz
+    en: Table salt
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x2: *id003
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id001
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  a: *id008
+  as: "801"
+  av: "1461"
+  b: *id009
   bs: "1085"
   bv: "2595"
-  c:
-    de: Stickstoff
-    en: Nitrogen
+  c: *id003
   cs: −210
   cv: −196
-  d:
-    de: Essigsäure
-    en: Acetic acid
-  ds: "17"
-  dv: "118"
-  tt: "30"
-- t: 60
-  richtig:
-    de: Quecksilber
-    en: Mercury
-  fest:
-    de: Kochsalz
-    en: Table salt
-  gas:
-    de: Sauerstoff
-    en: Oxygen
-  a:
-    de: Quecksilber
-    en: Mercury
-  as: −39
-  av: "357"
-  b:
-    de: Sauerstoff
-    en: Oxygen
-  bs: −218
-  bv: −183
-  c:
-    de: Kochsalz
-    en: Table salt
-  cs: "801"
-  cv: "1461"
-  d:
-    de: Eisen
-    en: Iron
-  ds: "1539"
-  dv: "3070"
-  tt: "60"
-- t: 70
-  richtig:
-    de: Ethanol
-    en: Ethanol
-  fest:
-    de: Kochsalz
-    en: Table salt
-  gas:
-    de: Aceton
-    en: Acetone
-  a:
-    de: Aceton
-    en: Acetone
-  as: −95
-  av: "56"
-  b:
-    de: Kochsalz
-    en: Table salt
-  bs: "801"
-  bv: "1461"
-  c:
-    de: Eisen
-    en: Iron
-  cs: "1539"
-  cv: "3070"
-  d:
-    de: Ethanol
-    en: Ethanol
-  ds:
-    de: −114,5
-    en: −114.5
-  dv: "78"
-  tt: "70"
-- t: 90
-  richtig:
-    de: Essigsäure
-    en: Acetic acid
-  fest:
-    de: Eisen
-    en: Iron
-  gas:
-    de: Propan
-    en: Propane
-  a:
-    de: Essigsäure
-    en: Acetic acid
-  as: "17"
-  av: "118"
-  b:
-    de: Propan
-    en: Propane
-  bs: −188
-  bv: −42
-  c:
-    de: Eisen
-    en: Iron
-  cs: "1539"
-  cv: "3070"
-  d:
-    de: Sauerstoff
-    en: Oxygen
-  ds: −218
-  dv: −183
-  tt: "90"
-- t: 110
-  richtig:
-    de: Essigsäure
-    en: Acetic acid
-  fest:
-    de: Kochsalz
-    en: Table salt
-  gas:
-    de: Wasser
-    en: Water
-  a:
-    de: Kochsalz
-    en: Table salt
-  as: "801"
-  av: "1461"
-  b:
-    de: Wasser
-    en: Water
-  bs: "0"
-  bv: "100"
-  c:
-    de: Essigsäure
-    en: Acetic acid
-  cs: "17"
-  cv: "118"
-  d:
-    de: Eisen
-    en: Iron
-  ds: "1539"
-  dv: "3070"
-  tt: "110"
-- t: 200
-  richtig:
-    de: Quecksilber
-    en: Mercury
-  fest:
-    de: Eisen
-    en: Iron
-  gas:
-    de: Propan
-    en: Propane
-  a:
-    de: Eisen
-    en: Iron
-  as: "1539"
-  av: "3070"
-  b:
-    de: Propan
-    en: Propane
-  bs: −188
-  bv: −42
-  c:
-    de: Wasser
-    en: Water
-  cs: "0"
-  cv: "100"
-  d:
-    de: Quecksilber
-    en: Mercury
-  ds: −39
-  dv: "357"
-  tt: "200"
-- t: 700
-  richtig:
-    de: Aluminium
-    en: Aluminium
-  fest:
-    de: Eisen
-    en: Iron
-  gas:
-    de: Wasser
-    en: Water
-  a:
-    de: Wasser
-    en: Water
-  as: "0"
-  av: "100"
-  b:
-    de: Aceton
-    en: Acetone
-  bs: −95
-  bv: "56"
-  c:
-    de: Aluminium
-    en: Aluminium
-  cs: "660"
-  cv: "2470"
-  d:
-    de: Eisen
-    en: Iron
-  ds: "1539"
-  dv: "3070"
-  tt: "700"
-- t: 900
-  richtig:
-    de: Kochsalz
-    en: Table salt
-  fest:
-    de: Eisen
-    en: Iron
-  gas:
-    de: Aceton
-    en: Acetone
-  a:
-    de: Kochsalz
-    en: Table salt
-  as: "801"
-  av: "1461"
-  b:
-    de: Aceton
-    en: Acetone
-  bs: −95
-  bv: "56"
-  c:
-    de: Wasser
-    en: Water
-  cs: "0"
-  cv: "100"
-  d:
-    de: Eisen
-    en: Iron
-  ds: "1539"
-  dv: "3070"
-  tt: "900"
-- t: 1200
-  richtig:
-    de: Kupfer
-    en: Copper
-  fest:
-    de: Eisen
-    en: Iron
-  gas:
-    de: Wasser
-    en: Water
-  a:
-    de: Eisen
-    en: Iron
-  as: "1539"
-  av: "3070"
-  b:
-    de: Kupfer
-    en: Copper
-  bs: "1085"
-  bv: "2595"
-  c:
-    de: Wasser
-    en: Water
-  cs: "0"
-  cv: "100"
-  d:
-    de: Propan
-    en: Propane
-  ds: −188
-  dv: −42
-  tt: "1200"
-- t: 1300
-  richtig:
-    de: Aluminium
-    en: Aluminium
-  fest:
-    de: Eisen
-    en: Iron
-  gas:
-    de: Wasser
-    en: Water
-  a:
-    de: Wasser
-    en: Water
-  as: "0"
-  av: "100"
-  b:
-    de: Eisen
-    en: Iron
-  bs: "1539"
-  bv: "3070"
-  c:
-    de: Ethanol
-    en: Ethanol
-  cs:
-    de: −114,5
-    en: −114.5
-  cv: "78"
-  d:
-    de: Aluminium
-    en: Aluminium
+  d: *id001
   ds: "660"
   dv: "2470"
-  tt: "1300"
+  tt: 900
+  regel:
+    de: Gesucht ist der Stoff, dessen Schmelztemperatur über 900 °C liegt.
+    en: Find the substance whose melting temperature is above 900 °C.
+- frage:
+    de: fest
+    en: solid
+  richtig: &id010
+    de: Aceton
+    en: Acetone
+  x1: *id006
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x2: *id003
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id002
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  a: *id003
+  as: −210
+  av: −196
+  b: *id002
+  bs: −188
+  bv: −42
+  c: *id010
+  cs: −95
+  cv: "56"
+  d: *id006
+  ds: −138
+  dv: −1
+  tt: -100
+  regel:
+    de: Gesucht ist der Stoff, dessen Schmelztemperatur über −100 °C liegt.
+    en: Find the substance whose melting temperature is above −100 °C.
+- frage:
+    de: fest
+    en: solid
+  richtig: *id007
+  x1: &id011
+    de: Queck­silber
+    en: Mercury
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x2: *id002
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id006
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  a: *id011
+  as: −39
+  av: "357"
+  b: *id002
+  bs: −188
+  bv: −42
+  c: *id006
+  cs: −138
+  cv: −1
+  d: *id007
+  ds: "17"
+  dv: "118"
+  tt: 8
+  regel:
+    de: Gesucht ist der Stoff, dessen Schmelztemperatur über 8 °C liegt.
+    en: Find the substance whose melting temperature is above 8 °C.
+- frage:
+    de: fest
+    en: solid
+  richtig: *id005
+  x1: *id011
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x2: *id004
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id006
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  a: *id006
+  as: −138
+  av: −1
+  b: *id004
+  bs: −218
+  bv: −183
+  c: *id005
+  cs: "0"
+  cv: "100"
+  d: *id011
+  ds: −39
+  dv: "357"
+  tt: -20
+  regel:
+    de: Gesucht ist der Stoff, dessen Schmelztemperatur über −20 °C liegt.
+    en: Find the substance whose melting temperature is above −20 °C.
+- frage:
+    de: fest
+    en: solid
+  richtig: *id007
+  x1: *id002
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x2: *id004
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id006
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  a: *id006
+  as: −138
+  av: −1
+  b: *id007
+  bs: "17"
+  bv: "118"
+  c: *id002
+  cs: −188
+  cv: −42
+  d: *id004
+  ds: −218
+  dv: −183
+  tt: -60
+  regel:
+    de: Gesucht ist der Stoff, dessen Schmelztemperatur über −60 °C liegt.
+    en: Find the substance whose melting temperature is above −60 °C.
+- frage:
+    de: flüssig
+    en: liquid
+  richtig: *id010
+  x1: *id009
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id004
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id007
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  a: *id009
+  as: "1085"
+  av: "2595"
+  b: *id007
+  bs: "17"
+  bv: "118"
+  c: *id010
+  cs: −95
+  cv: "56"
+  d: *id004
+  ds: −218
+  dv: −183
+  tt: -70
+  regel:
+    de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < −70 °C < Siedetemperatur."
+    en: "Find the substance with: melting temperature < −70 °C < boiling temperature."
+- frage:
+    de: flüssig
+    en: liquid
+  richtig: &id012
+    de: Ethanol
+    en: Ethanol
+  x1: *id007
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id003
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id005
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  a: *id005
+  as: "0"
+  av: "100"
+  b: *id012
+  bs: &id014
+    de: −114,5
+    en: −114.5
+  bv: "78"
+  c: *id003
+  cs: −210
+  cv: −196
+  d: *id007
+  ds: "17"
+  dv: "118"
+  tt: -20
+  regel:
+    de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < −20 °C < Siedetemperatur."
+    en: "Find the substance with: melting temperature < −20 °C < boiling temperature."
+- frage:
+    de: flüssig
+    en: liquid
+  richtig: *id009
+  x1: &id013
+    de: Eisen
+    en: Iron
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id006
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id005
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  a: *id005
+  as: "0"
+  av: "100"
+  b: *id006
+  bs: −138
+  bv: −1
+  c: *id013
+  cs: "1539"
+  cv: "3070"
+  d: *id009
+  ds: "1085"
+  dv: "2595"
+  tt: 1200
+  regel:
+    de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < 1200 °C < Siedetemperatur."
+    en: "Find the substance with: melting temperature < 1200 °C < boiling temperature."
+- frage:
+    de: flüssig
+    en: liquid
+  richtig: *id006
+  x1: *id010
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id003
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id011
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  a: *id006
+  as: −138
+  av: −1
+  b: *id011
+  bs: −39
+  bv: "357"
+  c: *id003
+  cs: −210
+  cv: −196
+  d: *id010
+  ds: −95
+  dv: "56"
+  tt: -130
+  regel:
+    de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < −130 °C < Siedetemperatur."
+    en: "Find the substance with: melting temperature < −130 °C < boiling temperature."
+- frage:
+    de: flüssig
+    en: liquid
+  richtig: *id002
+  x1: *id012
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id004
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id011
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  a: *id002
+  as: −188
+  av: −42
+  b: *id011
+  bs: −39
+  bv: "357"
+  c: *id004
+  cs: −218
+  cv: −183
+  d: *id012
+  ds: *id014
+  dv: "78"
+  tt: -160
+  regel:
+    de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < −160 °C < Siedetemperatur."
+    en: "Find the substance with: melting temperature < −160 °C < boiling temperature."
+- frage:
+    de: flüssig
+    en: liquid
+  richtig: *id001
+  x1: *id008
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id007
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id010
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  a: *id010
+  as: −95
+  av: "56"
+  b: *id008
+  bs: "801"
+  bv: "1461"
+  c: *id007
+  cs: "17"
+  cv: "118"
+  d: *id001
+  ds: "660"
+  dv: "2470"
+  tt: 700
+  regel:
+    de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < 700 °C < Siedetemperatur."
+    en: "Find the substance with: melting temperature < 700 °C < boiling temperature."
+- frage:
+    de: flüssig
+    en: liquid
+  richtig: *id011
+  x1: *id013
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id006
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id012
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  a: *id012
+  as: *id014
+  av: "78"
+  b: *id011
+  bs: −39
+  bv: "357"
+  c: *id013
+  cs: "1539"
+  cv: "3070"
+  d: *id006
+  ds: −138
+  dv: −1
+  tt: 90
+  regel:
+    de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < 90 °C < Siedetemperatur."
+    en: "Find the substance with: melting temperature < 90 °C < boiling temperature."
+- frage:
+    de: flüssig
+    en: liquid
+  richtig: *id011
+  x1: *id009
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id012
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  x3: *id005
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur über der Siedetemperatur: Er ist gasförmig.
+      Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is above the boiling temperature: it is
+      a gas. Another state is asked for."
+  a: *id012
+  as: *id014
+  av: "78"
+  b: *id011
+  bs: −39
+  bv: "357"
+  c: *id009
+  cs: "1085"
+  cv: "2595"
+  d: *id005
+  ds: "0"
+  dv: "100"
+  tt: 130
+  regel:
+    de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < 130 °C < Siedetemperatur."
+    en: "Find the substance with: melting temperature < 130 °C < boiling temperature."
+- frage:
+    de: gasförmig
+    en: gas
+  richtig: *id006
+  x1: *id013
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id011
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x3: *id001
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  a: *id013
+  as: "1539"
+  av: "3070"
+  b: *id001
+  bs: "660"
+  bv: "2470"
+  c: *id011
+  cs: −39
+  cv: "357"
+  d: *id006
+  ds: −138
+  dv: −1
+  tt: 130
+  regel:
+    de: Gesucht ist der Stoff, dessen Siedetemperatur unter 130 °C liegt.
+    en: Find the substance whose boiling temperature is below 130 °C.
+- frage:
+    de: gasförmig
+    en: gas
+  richtig: *id011
+  x1: *id013
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id008
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x3: *id001
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  a: *id008
+  as: "801"
+  av: "1461"
+  b: *id013
+  bs: "1539"
+  bv: "3070"
+  c: *id001
+  cs: "660"
+  cv: "2470"
+  d: *id011
+  ds: −39
+  dv: "357"
+  tt: 900
+  regel:
+    de: Gesucht ist der Stoff, dessen Siedetemperatur unter 900 °C liegt.
+    en: Find the substance whose boiling temperature is below 900 °C.
+- frage:
+    de: gasförmig
+    en: gas
+  richtig: *id010
+  x1: *id013
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id009
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x3: *id001
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  a: *id009
+  as: "1085"
+  av: "2595"
+  b: *id013
+  bs: "1539"
+  bv: "3070"
+  c: *id001
+  cs: "660"
+  cv: "2470"
+  d: *id010
+  ds: −95
+  dv: "56"
+  tt: 1500
+  regel:
+    de: Gesucht ist der Stoff, dessen Siedetemperatur unter 1500 °C liegt.
+    en: Find the substance whose boiling temperature is below 1500 °C.
+- frage:
+    de: gasförmig
+    en: gas
+  richtig: *id012
+  x1: *id013
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id011
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x3: *id008
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  a: *id011
+  as: −39
+  av: "357"
+  b: *id012
+  bs: *id014
+  bv: "78"
+  c: *id013
+  cs: "1539"
+  cv: "3070"
+  d: *id008
+  ds: "801"
+  dv: "1461"
+  tt: 200
+  regel:
+    de: Gesucht ist der Stoff, dessen Siedetemperatur unter 200 °C liegt.
+    en: Find the substance whose boiling temperature is below 200 °C.
+- frage:
+    de: gasförmig
+    en: gas
+  richtig: *id003
+  x1: *id007
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id004
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x3: *id006
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  a: *id003
+  as: −210
+  av: −196
+  b: *id004
+  bs: −218
+  bv: −183
+  c: *id006
+  cs: −138
+  cv: −1
+  d: *id007
+  ds: "17"
+  dv: "118"
+  tt: -190
+  regel:
+    de: Gesucht ist der Stoff, dessen Siedetemperatur unter −190 °C liegt.
+    en: Find the substance whose boiling temperature is below −190 °C.
+- frage:
+    de: gasförmig
+    en: gas
+  richtig: *id012
+  x1: *id009
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id005
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x3: *id001
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  a: *id005
+  as: "0"
+  av: "100"
+  b: *id001
+  bs: "660"
+  bv: "2470"
+  c: *id012
+  cs: *id014
+  cv: "78"
+  d: *id009
+  ds: "1085"
+  dv: "2595"
+  tt: 90
+  regel:
+    de: Gesucht ist der Stoff, dessen Siedetemperatur unter 90 °C liegt.
+    en: Find the substance whose boiling temperature is below 90 °C.
+- frage:
+    de: gasförmig
+    en: gas
+  richtig: *id005
+  x1: *id013
+  m1:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  x2: *id001
+  m2:
+    de: "Bei diesem Stoff liegt die Temperatur zwischen den beiden Werten: Er ist
+      flüssig. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is between the two values: it is liquid.
+      Another state is asked for."
+  x3: *id009
+  m3:
+    de: "Bei diesem Stoff liegt die Temperatur unter der Schmelztemperatur: Er ist
+      fest. Gefragt ist ein anderer Zustand."
+    en: "For this substance the temperature is below the melting temperature: it is
+      solid. Another state is asked for."
+  a: *id013
+  as: "1539"
+  av: "3070"
+  b: *id005
+  bs: "0"
+  bv: "100"
+  c: *id001
+  cs: "660"
+  cv: "2470"
+  d: *id009
+  ds: "1085"
+  dv: "2595"
+  tt: 700
+  regel:
+    de: Gesucht ist der Stoff, dessen Siedetemperatur unter 700 °C liegt.
+    en: Find the substance whose boiling temperature is below 700 °C.

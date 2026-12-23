@@ -1,11 +1,15 @@
 /// <reference types="vite-plus/client" />
-// Jede Übung `generated` mit Auswahl hat test/naiv/<id>.ts: `naiv(optionen)` wählt ohne die Seite (Index, Texte de).
+// Jede Übung `generated` mit Auswahl hat test/naiv/<id>.ts: `naiv(optionen, frage)` wählt ohne die Seite (Index, Texte
+// de; `frage` ist das Datenfeld `frage` der Aufgabe, falls es eines hat).
 // Über 67 Seeds liegt es in mindestens 70 % falsch, und keine Antwort stimmt öfter als in 30 %.
 import { describe, expect, it } from "vite-plus/test";
 import { loadSite } from "../node_modules/@lernapps/app-templates/runtime/explainer/load.ts";
 import { generate } from "../node_modules/@lernapps/app-templates/runtime/explainer/generated/values.ts";
 
-const naive = import.meta.glob<(optionen: string[]) => number>("./naiv/*.ts", { eager: true, import: "naiv" });
+const naive = import.meta.glob<(optionen: string[], frage: string) => number>("./naiv/*.ts", {
+  eager: true,
+  import: "naiv",
+});
 const site = loadSite(new URL("..", import.meta.url).pathname, 0);
 
 interface Block {
@@ -34,11 +38,15 @@ const all = site.chapters.flatMap((chapter) =>
 describe.each(all)("generated $id", (spec) => {
   const tasks = Array.from({ length: 67 }, (_, seed) => generate(spec, seed + 1, site.data));
   const options = (task: (typeof tasks)[number]) => (task.options ?? []).map(text);
+  const frage = (task: (typeof tasks)[number]) =>
+    Object.values(task.values as Record<string, { frage?: unknown }>)
+      .map((v) => (v?.frage === undefined ? "" : text(v.frage)))
+      .join("");
 
   it("is mostly wrong for a solver that has not read the page", () => {
     const naiv = naive[`./naiv/${spec.id}.ts`];
     expect(naiv, `test/naiv/${spec.id}.ts fehlt`).toBeDefined();
-    const wrong = tasks.filter((task) => options(task)[naiv!(options(task))] !== text(task.answer));
+    const wrong = tasks.filter((task) => options(task)[naiv!(options(task), frage(task))] !== text(task.answer));
     expect(wrong.length / tasks.length).toBeGreaterThanOrEqual(0.7);
   });
 

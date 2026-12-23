@@ -1,5 +1,11 @@
-// Ohne die Seite: Was im Alltag flüssig ist, ist flüssig, egal bei welcher Temperatur.
-export const naiv = (optionen: string[]): number => {
-  const i = ["Wasser", "Ethanol", "Quecksilber", "Aceton"].map((w) => optionen.indexOf(w)).find((x) => x >= 0);
+// Ohne die Seite: Der Zustand aus dem Alltag gilt bei jeder Temperatur (Metalle fest, Wasser flüssig, Sauerstoff Gas).
+const ALLTAG: Record<string, string[]> = {
+  fest: ["Kochsalz", "Eisen", "Kupfer", "Aluminium"],
+  flüssig: ["Wasser", "Ethanol", "Queck\u00adsilber", "Aceton", "Essigsäure"],
+  gasförmig: ["Sauerstoff", "Stickstoff", "Propan", "Butan"],
+};
+
+export const naiv = (optionen: string[], frage: string): number => {
+  const i = (ALLTAG[frage] ?? []).map((stoff) => optionen.indexOf(stoff)).find((x) => x >= 0);
   return i ?? 0;
 };

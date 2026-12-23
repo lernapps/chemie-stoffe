@@ -169,21 +169,30 @@ export function bildMasse(schritte: readonly Schritt[]): { hoehe: number; nameY:
 }
 
 /**
- * The corners of the ice cubes (22 × 20). They float at the surface, but never reach below the bottom of the vessel: with
- * little or no liquid the pile stands on the bottom.
+ * The corners of the ice cubes (22 × 20). Two layers that touch: the upper one is at the surface, the lower one hangs
+ * below it. With little or no liquid the pile stands on the bottom, the upper cubes resting on the lower ones.
  */
 export function eisPositionen(eis: Inhalt["eis"], spiegel: number, boden: number): { x: number; y: number }[] {
   const alle: [number, number][] = [
     [118, 0],
-    [146, 5],
-    [177, 1],
-    [128, 24],
-    [160, 26],
+    [146, 0],
+    [177, 0],
+    [128, 20],
+    [160, 20],
   ];
   const stuecke = eis === "viel" ? alle : eis === "wenig" ? alle.slice(1, 3) : [];
   const oben = Math.min(spiegel - 6, boden - 21 - Math.max(0, ...stuecke.map(([, dy]) => dy)));
   return stuecke.map(([x, dy]) => ({ x, y: oben + dy }));
 }
+
+/**
+ * The two tubes of an electrolysis: water gives twice as much gas at the minus pole (tube A, hydrogen) as at the plus
+ * pole (tube B, oxygen). `anteil` is the share of `inhalt.rohre`.
+ */
+export const ROHRE = [
+  { name: "A", anteil: 1, pol: "−" },
+  { name: "B", anteil: 0.5, pol: "+" },
+] as const;
 
 /** The index within 0 … anzahl - 1. */
 export function begrenzt(index: number, anzahl: number): number {

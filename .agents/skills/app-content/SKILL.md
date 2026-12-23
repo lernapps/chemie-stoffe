@@ -39,7 +39,9 @@ with particles. At least four exercises a page.
 Device choice (single-choice before the experiment), observe or explain (multiple-choice), one sample of four
 (`generated`, data file, `naiv(task)` test over 67 seeds), read a value (number), match (matching, labelled figure),
 order a procedure (ordering, no numbers), misconception (true-false). Feedback names the mistake and the way, never the
-result. Predict the state from temperature and place or pressure (`src/zustaende/zustand-vorhersagen.yaml`).
+result. Predict the state from temperature and place or pressure (`src/zustaende/zustand-vorhersagen.yaml`; `zustand-bestimmen` asks
+for solid, liquid and gas, data field `frage`). An element or metal "cannot be split into other substances": never write that
+heat or current never turn it into another substance (copper turns into copper oxide).
 
 ## Figures
 
@@ -52,6 +54,12 @@ Lamp `true`, `false` or `"schwach"`: gypsum dry off, in distilled water `"schwac
 As under "Notes" of the plan. Check each substance value at its source; hazards with a manufacturer's safety data sheet, ECHA or RiSU (never
 `gestis-api.dguv.de`, no token that was not given to us); else delete them or mark them as unchecked. Squeaky pop test
 without amounts or instructions.
+
+- Electrolysis (`src/ordnen/elemente-verbindungen.yaml`): water with sodium sulfate, not classified (Carl Roth, safety
+  information 8560, 22.07.2019, https://klueverundschulz.de/media/Datenblaetter/SDB_8560_DE_DE.pdf). Hydrogen at the minus
+  pole, oxygen at the plus pole; signs GHS02 and GHS03 (oxygen: GHS04 too where a gas cylinder is shown).
+- Summit of Mount Everest: 251–253 Torr, about 335 hPa (West 1999, https://doi.org/10.1152/jappl.1999.86.3.1062); water
+  boils there at about 72 °C (computed from the vapour pressure of water, not measured).
 
 ## Adding a chapter or round
 

@@ -295,12 +295,14 @@
                 {
                   "de":
                     "Deine Lehrkraft leitet **Gleichstrom** durch Wasser, also Strom, der immer in dieselbe Richtung fließt, wie aus
-                    einer Batterie. Dem Wasser ist ein Stoff zugesetzt, damit es gut leitet. Oben in zwei Rohren
-                    wird gesammelt, was entsteht.",
+                    einer Batterie. Die Stromquelle hat einen **Minuspol (−)** und einen **Pluspol (+)**. Dem Wasser ist
+                    etwas **Natriumsulfat** zugesetzt, ein Salz, damit es gut leitet. Es ist nicht als Gefahrstoff
+                    eingestuft. Oben in zwei Rohren wird gesammelt, was entsteht.",
                   "en":
                     "Your teacher passes **direct current** through water, that is, current that always flows the same way, as from a
-                    battery. A substance is added to the water so that it conducts well. Two tubes collect at the
-                    top whatever forms.",
+                    battery. The source has a **minus pole (−)** and a **plus pole (+)**. A little **sodium sulfate**, a
+                    salt, is added to the water so that it conducts well. It is not classified as hazardous. Two tubes
+                    collect at the top whatever forms.",
                 },
             },
             {
@@ -310,14 +312,14 @@
                 {
                   gefaess: becherglas,
                   geraete: [elektrolyse],
-                  sicherheit: [schutzbrille],
+                  sicherheit: [schutzbrille, ghs02, ghs03],
                   schritte:
                     [
                       {
                         satz:
                           {
-                            de: Zwei Rohre A und B stehen voll Wasser im Becherglas. Der Strom ist aus.,
-                            en: Two tubes A and B stand full of water in the beaker. The current is off.,
+                            de: "Rohr A steht am Minuspol (−), Rohr B am Pluspol (+). Beide sind voll Wasser. Der Strom ist aus.",
+                            en: "Tube A is at the minus pole (−), tube B at the plus pole (+). Both are full of water. The current is off.",
                           },
                         inhalt: { fluessig: 0.8, farbe: wasser, rohre: 0 },
                         stand: { strom: false },
@@ -352,15 +354,20 @@
                       schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" },
                       zurueck: { de: Zurück, en: Back },
                       weiter: { de: Nächster Schritt, en: Next step },
-                      sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } },
+                      sicherheit:
+                        {
+                          schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles },
+                          ghs02: { de: entzündbar, en: flammable },
+                          ghs03: { de: brandfördernd, en: oxidising },
+                        },
                       stromAn: { de: Strom an, en: Current on },
                       stromAus: { de: Strom aus, en: Current off },
                     },
                 },
               nojs:
                 {
-                  de: "Zwei Rohre stehen in Wasser. Fließt Gleichstrom, sammelt sich in Rohr A doppelt so viel Gas wie in Rohr B.",
-                  en: "Two tubes stand in water. With direct current flowing, tube A collects twice as much gas as tube B.",
+                  de: "Zwei Rohre stehen in Wasser, A am Minuspol, B am Pluspol. Fließt Gleichstrom, sammelt sich in Rohr A doppelt so viel Gas wie in Rohr B.",
+                  en: "Two tubes stand in water, A at the minus pole, B at the plus pole. With direct current flowing, tube A collects twice as much gas as tube B.",
                 },
             },
             {
@@ -368,8 +375,8 @@
               "text":
                 {
                   "de":
-                    "Dann kommen die Gasproben: Das Gas aus Rohr A verbrennt bei der **Knallgasprobe** mit „Plopp“, es ist
-                    **Wasserstoff**. Im Gas aus Rohr B flammt der Glimmspan auf (**Glimmspanprobe**), es ist
+                    "Dann kommen die Gasproben: Das Gas aus Rohr A (Minuspol) verbrennt bei der **Knallgasprobe** mit „Plopp“, es ist
+                    **Wasserstoff**. Im Gas aus Rohr B (Pluspol) flammt der Glimmspan auf (**Glimmspanprobe**), es ist
                     **Sauerstoff**. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine
                     Verbindung. Wasserstoff und Sauerstoff sind Elemente.
 
@@ -377,8 +384,8 @@
                     Zum Zerlegen einer Verbindung braucht es also ein **chemisches** Verfahren, etwa elektrischen
                     Strom oder starkes Erhitzen. Dabei entstehen neue Stoffe mit neuen Eigenschaften.",
                   "en":
-                    "Then come the gas tests: the gas from tube A burns with a “pop” in the **squeaky pop test**, it is **hydrogen**.
-                    In the gas from tube B a glowing splint flares up (**glowing splint test**), it is **oxygen**.
+                    "Then come the gas tests: the gas from tube A (minus pole) burns with a “pop” in the **squeaky pop test**, it is **hydrogen**.
+                    In the gas from tube B (plus pole) a glowing splint flares up (**glowing splint test**), it is **oxygen**.
                     So from **one** substance **two** new ones have formed: water is a compound. Hydrogen and oxygen
                     are elements.
 
@@ -443,8 +450,8 @@
                   {
                     left:
                       {
-                        de: "Gold: Kein Verfahren macht daraus andere Stoffe",
-                        en: "Gold: no method makes other substances of it",
+                        de: "Gold: lässt sich nicht in andere Stoffe zerlegen",
+                        en: "Gold: cannot be split into other substances",
                       },
                     right: { de: Element, en: Element },
                   },
@@ -703,8 +710,8 @@
               steps:
                 [
                   {
-                    de: "Trennen ohne neue Stoffe zeigt ein Gemisch, neue Stoffe durch Hitze oder Strom zeigen eine Verbindung. Entsteht nie etwas Neues, passt das zu einem Element.",
-                    en: "Separating without new substances shows a mixture, new substances through heat or current show a compound. If nothing new ever forms, that fits an element.",
+                    de: "Trennen ohne neue Stoffe zeigt ein Gemisch, neue Stoffe durch Hitze oder Strom zeigen eine Verbindung. Lässt sich der Stoff nicht zerlegen, passt das zu einem Element.",
+                    en: "Separating without new substances shows a mixture, new substances through heat or current show a compound. If the substance cannot be split, that fits an element.",
                   },
                   { de: "Passend ist: {{s.r}}", en: "The fitting one: {{s.r}}" },
                 ],

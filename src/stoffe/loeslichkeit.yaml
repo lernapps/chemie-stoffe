@@ -11,8 +11,8 @@ blocks:
   - type: section
     id: warum
     title:
-      de: Ist das Salz weg?
-      en: Is the salt gone?
+      de: Wie viel Salz passt ins Wasser?
+      en: How much salt fits into water?
     blocks:
       - type: text
         text:
@@ -20,42 +20,42 @@ blocks:
           en: "*After this page you can say how much of a substance dissolves and what happens when you boil it down.*"
       - type: text
         text:
-          de: "Du rührst Kochsalz (Natriumchlorid) in Wasser, bis nichts mehr zu sehen ist. Ist es noch da?"
-          en: "You stir table salt (sodium chloride) into water until nothing can be seen. Is it still there?"
+          de: "Du rührst Kochsalz (Natriumchlorid) in Wasser. Dann rührst du immer mehr dazu."
+          en: "You stir table salt (sodium chloride) into water. Then you keep stirring in more."
       - type: single-choice
         id: vermuten-eindampfen
         text:
-          de: "Vermute zuerst: Was bleibt, wenn das Salzwasser ganz verdampft?"
-          en: "Guess first: what remains when the salt water is boiled down completely?"
+          de: "Vermute zuerst: Was passiert, wenn du immer mehr Salz in 100 mL Wasser rührst?"
+          en: "Guess first: what happens when you keep stirring more salt into 100 mL of water?"
         options:
           - text:
-              de: Ein weißer Stoff, denn das Salz ist noch da.
-              en: A white substance, because the salt is still there.
+              de: Es löst sich alles, egal wie viel.
+              en: All of it dissolves, however much.
+            correct: false
+            info:
+              de: "Idee: „Wasser nimmt alles auf.“ Schritt 3 prüft das."
+              en: "Idea: “water takes up anything”. Step 3 tests it."
+          - text:
+              de: Irgendwann bleibt ein Rest am Boden.
+              en: At some point some stays at the bottom.
             correct: true
             info:
-              de: Schritt 5 zeigt es.
-              en: Step 5 shows it.
+              de: Schritt 3 zeigt es.
+              en: Step 3 shows it.
           - text:
-              de: Gar nichts, denn das Salz ist vorher verschwunden.
-              en: Nothing, because the salt vanished before.
+              de: Die Flüssigkeit wird nach und nach weiß.
+              en: The liquid gradually turns white.
             correct: false
             info:
-              de: "Idee: „Unsichtbar heißt weg.“ Schritt 5 prüft das."
-              en: "Idea: “invisible means gone”. Step 5 tests it."
+              de: "Idee: „Viel Salz färbt das Wasser.“ Schritt 3 prüft das."
+              en: "Idea: “lots of salt colours the water”. Step 3 tests it."
           - text:
-              de: Gar nichts, denn das Salz verdampft mit dem Wasser.
-              en: Nothing, because the salt boils away with the water.
+              de: Das zuerst gelöste Salz fällt wieder ganz aus.
+              en: All the salt dissolved first comes out again.
             correct: false
             info:
-              de: "Idee: „Alles geht mit in die Luft.“ Schritt 5 prüft das."
-              en: "Idea: “everything goes into the air”. Step 5 tests it."
-          - text:
-              de: Eine Flüssigkeit, denn das Salz ist flüssig geworden.
-              en: A liquid, because the salt has turned liquid.
-            correct: false
-            info:
-              de: "Idee: „Gelöst heißt geschmolzen.“ Schritt 5 prüft das."
-              en: "Idea: “dissolved means melted”. Step 5 tests it."
+              de: "Idee: „Zu viel verdrängt alles.“ Schritt 3 prüft das."
+              en: "Idea: “too much pushes everything out”. Step 3 tests it."
         explanation:
           de: Der Versuch zeigt, was stimmt.
           en: The experiment shows what is right.

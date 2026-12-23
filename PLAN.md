@@ -107,8 +107,8 @@ Nicht behoben, im PR nennen:
 - Linktitel „Schmelzpunkt“ und „Siedepunkt“ sind Artikelnamen der Wikipedia.
 - Siedesteine (RiSU II-1.6.1): Seite `sicherheit` nennt das Schütteln, die Versuchsbilder zeigen weder das noch Steine.
 - Härte und Geruch ohne eigenen Versuch: `VersuchAnzeige` kann weder Ritzen noch Riechen zeigen.
-- `zustand-bestimmen` fragt nur nach „flüssig“: fest und gasförmig üben `wasser-zugspitze`, `wasser-schnellkochtopf`
-  und das Beispiel; ein Generator je Zustand bräuchte neue Daten.
+- Everest: Druck 251–253 Torr (West 1999), Siedetemperatur etwa 72 °C aus dem Dampfdruck gerechnet, nicht gemessen.
+- Elektrolyse-Zusatz Natriumsulfat: nicht eingestuft (Carl Roth, Sicherheitsinformation 8560, über klueverundschulz.de).
 - Vermutungen werden wie jede Auswahlfrage sofort mit richtig/falsch bewertet (auch vor dem Versuch): Die Plattform hat
   keine Frageart ohne Wertung. Die Meldungen nennen vorher nur den Schritt, der prüft.
 - Bildnachweis „gemeinfrei“ steht auch auf Englisch: `licence` ist in der Plattform nicht übersetzbar.

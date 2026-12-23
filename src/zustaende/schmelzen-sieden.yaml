@@ -467,11 +467,10 @@ blocks:
       - type: text
         text:
           de:
-            "„Zersetzt sich“ heißt: Beim Erhitzen wird der Stoff nicht flüssig und bleibt nicht derselbe. Zucker wird braun und
-            verändert sich, bevor er schmelzen und sieden könnte."
-          en:
-            "“Decomposes” means: when heated, the substance does not simply turn liquid and stay the same. Sugar turns brown and
-            changes before it could melt and boil."
+            "„Zersetzt sich“ heißt: Der Stoff bleibt beim Erhitzen nicht derselbe. Zucker wird zwar flüssig, zersetzt sich
+            dabei aber. Eine Schmelztemperatur, bei der er derselbe bleibt, hat er nicht."
+          en: "“Decomposes” means: the substance does not stay the same when heated. Sugar does turn liquid, but it
+            decomposes while doing so. It has no melting temperature at which it stays the same substance."
   - type: section
     id: uebung
     title:
