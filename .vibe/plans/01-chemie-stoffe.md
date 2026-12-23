@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: code
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -28,11 +28,19 @@ Lernende untersuchen Stoffe im virtuellen Labor, erkennen sie am Steckbrief, tre
 - Archetyp `explainer`: Stoffe und Modelle müssen erklärt werden, bevor geübt wird; jeder Baustein passt in Seiten mit Text, Bild und Plattform-Übungen (Issue #418).
 - Format 2, `strand: chemie/stoffe-und-teilchen`, Deutsch und Englisch.
 - 4 Kapitel, je Baustein eine Seite (15), keine Wiederholungsseite: alle `requires` der 15 Bausteine liegen in der App (Karte geprüft).
-- Kein Interview: #418 ist "fertig entworfen und kann ohne Rückfrage umgesetzt werden"; offene Fragen entscheidet die bauende Session (epic/regeln.md). Die Haltepunkte Recherche und Plan genehmigt der Orchestrator (Nachtrag 1); bis dahin sind beide offen.
-- Abschnitts-IDs auf allen Seiten wie auf den alten: `warum`, `regel`, `beispiel`, `uebung` (Titel je Seite passend). So bleiben alte Links.
-- Kein Temperatur-Druck-Regler (Issue: "Ein Regler für Temperatur und Druck"): Tabelle, Bild und Übungen mit Blöcken zeigen den Zusammenhang; eine eigene Komponente bräuchte es nur für das Verschieben. (Entscheidung, vom Orchestrator zu bestätigen.)
+- Kein Interview: #418 ist "fertig entworfen und kann ohne Rückfrage umgesetzt werden"; offene Fragen entscheidet die bauende Session (epic/regeln.md). Die Haltepunkte Recherche und Plan hat der Orchestrator am 2026-12-23 im Auftrag des Menschen genehmigt (Nachtrag 1, Commit 48b876a).
+- Abschnitts-IDs auf allen Seiten wie auf den alten: `warum`, `regel`, `beispiel`, `uebung` (Titel je Seite passend). Links und Lernfortschritt der alten Seiten ziehen trotzdem nicht in die neue App um; das steht im PR.
+- Kein Temperatur-Druck-Regler (Issue: "Ein Regler für Temperatur und Druck"): Tabelle, Bild und Übungen mit Blöcken zeigen den Zusammenhang; eine eigene Komponente bräuchte es nur für das Verschieben. (Vom Orchestrator genehmigt.)
 - Kein "Gasnachweis" als Steckbrief-Zeile (Issue zählt ihn auf): die Zeilenfolge aus den Konventionen gilt, und die fünf Laborstoffe sind keine Gase.
 - Übungs-IDs der alten Seiten bleiben; `zustand-bestimmen` bekommt eine neue Aufgabenform: "Welcher dieser vier Stoffe ist bei … °C flüssig?" statt fest/flüssig/gasförmig. Grund: bei nur drei festen Antworten ist eine davon in mindestens 33 % richtig, die Regel erlaubt höchstens 30 %.
+- Auflagen des Orchestrators (2026-12-23):
+  - Mindestens eine Übung sagt den Zustand aus Temperatur und Ort/Druck vorher (Wasser bei 95 °C auf der Zugspitze, bei 110 °C im Schnellkochtopf).
+  - Lösen wird in Kapitel 4 mit Teilchen erklärt und geübt.
+  - Kapitel 2 bis 4 beginnen mit einem Versuch (C-02).
+  - Gips: fest leitet nicht, in destilliertem Wasser schwach. Die Lampe zeigt das überall gleich (C-02 kennt nur an/aus: `lampe: true`, der Satz sagt "schwach"); Übungen werten Gipswasser als leitend.
+  - Knallgas ohne Mengen und ohne Anleitung.
+  - Phase Commit: Veröffentlichen, Listing, Push auf `main` und Katalog-PR werden nicht ausgeführt. Ende ist der PR `work` → `main`.
+  - Die Musterseite prüft ein frischer Agent als Lernender. Vor dem PR zwei Prüfungen, je ein neuer Agent: Kind der Zielstufe (de und en); Chemie, Sicherheit, Bildrechte.
 
 ## Notes
 
@@ -144,9 +152,10 @@ Drin: die 15 Bausteine auf Stoffebene und mit dem Kugelteilchenmodell; Filtriere
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Genehmigt vom Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen am 2026-12-23, nicht vom Menschen direkt. Nachtrag 1, Wortlaut des Menschen: „Ja, guck dir die Pläne an und genehmige sie, wenn sie zum Gesamtplan passen. Ansonsten frag mich“. Orchestrator: „Recherche und Plan (48b876a) sind genehmigt, vom Orchestrator im Auftrag des Menschen. Alle vier Abweichungen sind in Ordnung, `zustand-bestimmen` als Block `generated`, nicht als Komponente.“
 
 ### Answers
 
@@ -174,20 +183,21 @@ Kein Interview: Die Antworten stammen aus #418 und epic/regeln.md, nicht aus ein
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Genehmigt vom Orchestrator (session_016NmpwdL7mBYogdz19MLRMM) im Auftrag des Menschen am 2026-12-23, nicht vom Menschen direkt. Nachtrag 1, Wortlaut des Menschen: „Ja, guck dir die Pläne an und genehmige sie, wenn sie zum Gesamtplan passen. Ansonsten frag mich“. Orchestrator: „Recherche und Plan (48b876a) sind genehmigt, vom Orchestrator im Auftrag des Menschen. Alle vier Abweichungen sind in Ordnung, `zustand-bestimmen` als Block `generated`, nicht als Komponente.“
 
 ### Content method
 
@@ -215,19 +225,19 @@ Je Seite (Einstieg · Wechsel · Belohnung · Geschichte, dann Übungen):
   Übungen: `geruch-pruefen` sc (Einstieg) · `szene-fehler` matching an `labelled-figure` · `piktogramm-bedeutung` matching · `regeln-waehlen` mc · `bekannt-ungefaehrlich` true-false.
 - **`stoffe/stoffeigenschaften`**: Einstieg: Drei weiße Pulver: Woran unterscheidest du sie? · Wechsel: Versuch, Tabelle, ordnen · Belohnung: erste Zeilen des Steckbriefs · Geschichte: Pulver ohne Etikett.
   Übungen: `pulver-unterscheiden` sc · `eigenschaft-untersuchung` matching · `haerte-ordnen` ordering (Ritzprobe) · `dichte-sinkt` generated (welcher von vier Stoffen sinkt).
-- **`stoffe/leitfaehigkeit`**: Einstieg: Womit prüfst du, ob Strom fließt? · Wechsel: wählen, Versuch, Steckbrief · Belohnung: Zeile Leitet Strom? · Geschichte: Salz und Zucker sehen gleich aus.
+- **`stoffe/leitfaehigkeit`**: Gips fest: Lampe aus; Gips in destilliertem Wasser: Lampe an, "leuchtet schwach". Einstieg: Womit prüfst du, ob Strom fließt? · Wechsel: wählen, Versuch, Steckbrief · Belohnung: Zeile Leitet Strom? · Geschichte: Salz und Zucker sehen gleich aus.
   Übungen: `geraet-waehlen` sc · `lampe-leuchtet` generated (welche von vier Proben; 5 leitende Proben, je höchstens 20 %) · `leiter-finden` mc · `wasser-leitet-immer` true-false.
 - **`stoffe/loeslichkeit`**: Einstieg: Ist das Salz nach dem Rühren weg? · Wechsel: Versuch, rechnen, ordnen · Belohnung: Zeile Löst sich in Wasser? · Geschichte: Salz aus dem Wasser zurückholen.
   Übungen: `salz-weg` sc · `rest-bleibt` generated number (Zugabe minus Löslichkeit) · `eindampfen-schritte` ordering · `beobachtung-loesen` mc.
 - **`stoffe/gasnachweise`**: Einstieg: Drei farblose Gase in drei Gläsern: wie unterscheiden? · Wechsel: Versuch, zuordnen · Belohnung: du weist drei Gase nach; Rückblick auf den Steckbrief · Geschichte: Was steckt im Glas?.
-  Übungen: `probe-waehlen` sc · `probe-beobachtung` matching · `kalkwasser-ablauf` ordering · `gase-gleich` true-false.
-- **`zustaende/aggregatzustaende`**: Einstieg: Pfütze weg: wohin? · Wechsel: ansehen, zuordnen · Belohnung: Übergänge benennen · Geschichte: ein Wintertag.
+  Übungen: Knallgasprobe nur als Beobachtung, ohne Mengen und Anleitung. `probe-waehlen` sc · `probe-beobachtung` matching · `kalkwasser-ablauf` ordering · `gase-gleich` true-false.
+- **`zustaende/aggregatzustaende`**: Beginnt mit Versuch (C-02: Eis erhitzen). Einstieg: Pfütze weg: wohin? · Wechsel: ansehen, zuordnen · Belohnung: Übergänge benennen · Geschichte: ein Wintertag.
   Übungen: `pfuetze` sc · `uebergaenge-zuordnen` matching · `uebergang-nennen` generated (sechs Übergänge) · `neuer-stoff` true-false · `kreislauf-ordnen` ordering.
 - **`zustaende/schmelzen-sieden`**: Einstieg: Wird Wasser beim Weiterheizen immer heißer? · Wechsel: Vermutung, Versuch, Kurve · Belohnung: Zeilen Schmelz- und Siedetemperatur · Geschichte: Messprotokoll.
   Übungen: `plateau-deuten` sc · `schmelzwert-ablesen` number (Figur) · `siedetemperatur-ordnen` generated · `sieden-steigt` true-false.
 - **`zustaende/zustand-vorhersagen`**: Einstieg: Nudeln auf der Zugspitze: dauert das länger? · Wechsel: vergleichen, anwenden · Belohnung: Zustand vorhersagen; Kapitelrückblick · Geschichte: Hütte am Berg, Schnellkochtopf.
-  Übungen: `berg-kochen` sc · `zustand-bestimmen` generated · `orte-ordnen` ordering · `ort-druck` matching · `schnellkochtopf` sc.
-- **`ordnen/stoffe-erkennen`**: Einstieg: Ein Glas ohne Etikett · Wechsel: Fall, Steckbrief, ausschließen · Belohnung: Fall gelöst · Geschichte: Detektivfall.
+  Übungen: `berg-kochen` sc · `zustand-bestimmen` generated · `orte-ordnen` ordering · `ort-druck` matching · `wasser-zugspitze` sc (95 °C auf der Zugspitze: welcher Zustand?) · `wasser-schnellkochtopf` sc (110 °C im Schnellkochtopf: welcher Zustand?).
+- **`ordnen/stoffe-erkennen`**: Beginnt mit Versuch (C-02: unbekanntes Pulver, fest und in destilliertem Wasser mit dem Leitfähigkeitsprüfer). Einstieg: Ein Glas ohne Etikett · Wechsel: Fall, Steckbrief, ausschließen · Belohnung: Fall gelöst · Geschichte: Detektivfall.
   Übungen: `erster-schritt` sc · `steckbrief-fall` generated (Stoff aus Eigenschaften) · `kupfer-kabel` sc · `verwendung-eigenschaft` matching · `eine-genuegt` true-false.
 - **`ordnen/reinstoffe-gemische`**: Einstieg: Zwei klare Flüssigkeiten: beide rein? · Wechsel: Versuch, ordnen · Belohnung: Ordnungsleiter, Stufe 1 · Geschichte: Proben aus dem Fall.
   Übungen: `klar-rein` sc · `gemische-finden` mc · `salzwasser-reinstoff` true-false · `siedeverlauf-deuten` sc an Figur · `proben-ordnen` matching.
@@ -235,8 +245,8 @@ Je Seite (Einstieg · Wechsel · Belohnung · Geschichte, dann Übungen):
   Übungen: `erster-schritt-salz` sc · `steinsalz-reihenfolge` ordering · `verfahren-eigenschaft` matching · `verfahren-waehlen` generated (vier Verfahren) · `destillat` mc.
 - **`ordnen/elemente-verbindungen`**: Einstieg: Kann man Wasser zerlegen? · Wechsel: Versuch, sortieren · Belohnung: Ordnungsleiter fertig; Kapitelrückblick · Geschichte: Was bleibt übrig?.
   Übungen: `zucker-erhitzen` sc · `zerlegbar-waehlen` mc · `leiter-zuordnen` matching · `verbindung-gemisch` true-false.
-- **`teilchen/teilchenmodell`**: Einstieg: Tinte im Wasser ohne Rühren · Wechsel: beobachten, deuten, Grenzen · Belohnung: ein Modell, das Verteilen erklärt · Geschichte: Der Steckbrief sagt nicht, warum.
-  Übungen: `tinte-warum` sc · `diffusion-ordnen` ordering · `modell-grenzen` mc · `luft-dazwischen` true-false.
+- **`teilchen/teilchenmodell`**: Beginnt mit Versuch (C-02: Tinte in Wasser; danach Salz löst sich), dann Teilchen-Lupe: Verteilen und Lösen (`anordnung: geloest`). Einstieg: Tinte im Wasser ohne Rühren · Wechsel: beobachten, deuten, Grenzen · Belohnung: ein Modell, das Verteilen erklärt · Geschichte: Der Steckbrief sagt nicht, warum.
+  Übungen: `tinte-warum` sc · `diffusion-ordnen` ordering · `modell-grenzen` mc · `luft-dazwischen` true-false · `salz-teilchen` sc (wo ist das gelöste Salz?) · `loesen-ordnen` ordering (Ablauf des Lösens).
 - **`teilchen/aggregatzustaende-teilchen`**: Einstieg: Welches Bild zeigt Eis? · Wechsel: Lupe neben alten Versuchen, zuordnen · Belohnung: alte Versuche neu erklärt · Geschichte: Zurück zu Pfütze und Kurve.
   Übungen: `zustand-beschreibung` matching · `wasser-fliesst` sc · `teilchen-groesser` true-false · `erwaermen-ordnen` ordering · `bild-nach-verdampfen` sc (Figuren).
 - **`teilchen/modelle`**: Einstieg: Ist die Kugel ein Foto? · Wechsel: sortieren, begründen · Belohnung: du sagst, wofür ein Modell taugt; Rückblick auf alles · Geschichte: Abschluss.
