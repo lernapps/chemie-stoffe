@@ -3,6 +3,7 @@ import {
   ablesungen,
   begrenzt,
   bildMasse,
+  eisPositionen,
   FUSS_UNTEN,
   masse,
   lampenText,
@@ -38,6 +39,7 @@ const texte: Texte = {
   ballonSchlaff: "Ballon schlaff",
   ballonPrall: "Ballon prall",
   stopfen: "Stopfen",
+  filter: "Filter",
 };
 const schritt = (stand: Schritt["stand"], inhalt: Schritt["inhalt"] = {}): Schritt => ({ satz: "", inhalt, stand });
 
@@ -149,4 +151,20 @@ test("the label of the sample stands below the feet, in a drawing of the same he
   expect(mit.nameY - 12.5).toBeGreaterThan(FUSS_UNTEN);
   expect(mit.nameY + 4).toBeLessThanOrEqual(mit.hoehe);
   expect(bildMasse([schritt({})])).toEqual({ hoehe: 260, nameY: 257 });
+});
+
+test("ice floats at the surface and never reaches below the bottom of the vessel", () => {
+  for (const menge of ["viel", "wenig"] as const) {
+    for (const spiegel of [120, 140, 170, 180]) {
+      for (const e of eisPositionen(menge, spiegel, 180)) expect(e.y + 20).toBeLessThan(180);
+    }
+  }
+  expect(eisPositionen("viel", 120, 180)[0]).toEqual({ x: 118, y: 114 });
+  expect(eisPositionen(undefined, 120, 180)).toEqual([]);
+});
+
+test("a screen reader reads the filter, with and without residue", () => {
+  expect(ablesungen(["brenner"], schritt({ filter: true, brenner: false }), texte)).toEqual(["Filter", "Brenner aus"]);
+  expect(ablesungen([], schritt({ filter: "grau" }), texte)).toEqual(["Filter"]);
+  expect(ablesungen([], schritt({ filter: false }), texte)).toEqual([]);
 });

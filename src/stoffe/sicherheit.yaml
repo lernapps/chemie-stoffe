@@ -28,19 +28,19 @@ blocks:
           en: "Guess first: what happens to clear water that stays over the flame for a long time?"
         options:
           - text:
-              de: Es liegt ruhig da und wird nur heiß.
-              en: It lies still and only gets hot.
-            correct: false
-            info:
-              de: "Idee: „Von außen ruhig, also harmlos.“ Schritt 3 prüft das."
-              en: "Idea: “calm on the outside, so harmless”. Step 3 tests it."
-          - text:
               de: Große Blasen steigen auf und wirbeln es durcheinander.
               en: Large bubbles rise and churn it up.
             correct: true
             info:
               de: Schritt 3 zeigt es.
               en: Step 3 shows it.
+          - text:
+              de: Es liegt ruhig da und wird nur heiß.
+              en: It lies still and only gets hot.
+            correct: false
+            info:
+              de: "Idee: „Von außen ruhig, also harmlos.“ Schritt 3 prüft das."
+              en: "Idea: “calm on the outside, so harmless”. Step 3 tests it."
           - text:
               de: Es fängt selbst an zu brennen wie ein Brennstoff.
               en: It catches fire itself like a fuel.
@@ -178,6 +178,10 @@ blocks:
               en: Point the opening at nobody
             - de: Heißes kann herausschießen
               en: hot liquid can shoot out
+          - - de: Reagenzglas beim Erhitzen schütteln
+              en: Shake the test tube while heating
+            - de: Sonst kocht es plötzlich heraus
+              en: or it may suddenly boil over
           - - de: Lange Haare zusammenbinden
               en: Tie back long hair
             - de: Haare fangen Feuer
@@ -225,7 +229,9 @@ blocks:
             Hand und eine Fläche zersetzen, D ein Ausrufezeichen."
           en: "Four hazard signs in red diamonds: A a flame, B a flame over a circle, C drops eating into a hand and
             a surface, D an exclamation mark."
-        source: https://commons.wikimedia.org/wiki/Category:GHS_pictograms
+        source:
+          de: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg, GHS-pictogram-exclam.svg"
+          en: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg, GHS-pictogram-exclam.svg"
         licence: gemeinfrei
         labels:
           - marker: A
@@ -277,8 +283,8 @@ blocks:
               en: destroys skin and eyes
           - - de: reizend
               en: irritant
-            - de: reizt Haut, Augen oder Atemwege
-              en: irritates skin, eyes or airways
+            - de: reizt oft Haut, Augen oder Atemwege
+              en: often irritates skin, eyes or airways
       - type: text
         text:
           de: "Beispiel: **Ethanol**, der Hauptteil von Brennspiritus, trägt „entzündbar“ und „reizend“. Deshalb steht
@@ -307,6 +313,13 @@ blocks:
           en: You are to check how an unknown liquid smells. What do you do?
         options:
           - text:
+              de: Abstand halten und Luft mit der Hand zu dir wedeln.
+              en: Keep your distance and wave air towards you.
+            correct: true
+            info:
+              de: So atmest du nur wenig ein.
+              en: This way you only breathe in a little.
+          - text:
               de: Die Nase an die Öffnung halten und kurz schnuppern.
               en: Hold your nose at the opening and sniff briefly.
             correct: false
@@ -320,13 +333,6 @@ blocks:
             info:
               de: Unbekanntes kommt nie auf die Haut.
               en: Unknown substances never go on your skin.
-          - text:
-              de: Abstand halten und Luft mit der Hand zu dir wedeln.
-              en: Keep your distance and wave air towards you.
-            correct: true
-            info:
-              de: So atmest du nur wenig ein.
-              en: This way you only breathe in a little.
           - text:
               de: Das Glas erhitzen, damit man es von weitem riecht.
               en: Heat the jar so you can smell it from afar.
@@ -360,38 +366,38 @@ blocks:
             licence: CC0-1.0
             labels:
               - marker: A
-                x: 4
-                y: 6
+                x: 3
+                y: 3
                 text:
                   de: Haare zusammenbinden
                   en: Tie back hair
               - marker: B
-                x: 37
-                y: 6
+                x: 53
+                y: 3
                 text:
                   de: Nicht essen und trinken
                   en: Do not eat or drink
               - marker: C
-                x: 71
-                y: 6
+                x: 3
+                y: 36
                 text:
                   de: Geruch nur zufächeln
                   en: Waft to smell
               - marker: D
-                x: 4
-                y: 50
+                x: 53
+                y: 36
                 text:
                   de: Schutzbrille tragen
                   en: Wear goggles
               - marker: E
-                x: 37
-                y: 50
+                x: 3
+                y: 70
                 text:
                   de: Öffnung auf niemanden
                   en: Point opening at nobody
               - marker: F
-                x: 71
-                y: 50
+                x: 53
+                y: 70
                 text:
                   de: Brennbares wegstellen
                   en: Move flammables away
@@ -420,7 +426,9 @@ blocks:
                 eine Hand und eine Fläche zersetzen, D ein Ausrufezeichen."
               en: "Four hazard signs in red diamonds: A a flame, B a flame over a circle, C drops eating into a hand and
                 a surface, D an exclamation mark."
-            source: https://commons.wikimedia.org/wiki/Category:GHS_pictograms
+            source:
+              de: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg, GHS-pictogram-exclam.svg"
+              en: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg, GHS-pictogram-exclam.svg"
             licence: gemeinfrei
             labels:
               - marker: A
@@ -483,6 +491,13 @@ blocks:
               de: Haare nahe der Flamme fangen Feuer.
               en: Hair near a flame catches fire.
           - text:
+              de: Sie schüttelt das Glas beim Erhitzen ständig leicht.
+              en: She keeps shaking the tube gently while heating.
+            correct: true
+            info:
+              de: So kocht die Flüssigkeit nicht plötzlich heraus.
+              en: Then the liquid does not suddenly boil over.
+          - text:
               de: Sie lässt die Brille weg, weil Salz harmlos ist.
               en: She skips the goggles because salt is harmless.
             correct: false
@@ -516,6 +531,13 @@ blocks:
               de: Der Name sagt nicht, was im Laborglas sonst noch ist.
               en: The name does not tell what else is in a lab jar.
           - text:
+              de: Im Labor wird nichts gegessen, auch nichts Bekanntes.
+              en: Nothing is eaten in the lab, not even familiar things.
+            correct: true
+            info:
+              de: Gefäße und Löffel können Reste anderer Stoffe tragen.
+              en: Jars and spoons may carry traces of other substances.
+          - text:
               de: Jo darf probieren, wenn das Glas ein Etikett hat.
               en: Jo may taste if the jar has a label.
             correct: false
@@ -529,13 +551,6 @@ blocks:
             info:
               de: Riechen zeigt nicht, ob etwas verunreinigt ist.
               en: Smelling does not show whether something is contaminated.
-          - text:
-              de: Im Labor wird nichts gegessen, auch nichts Bekanntes.
-              en: Nothing is eaten in the lab, not even familiar things.
-            correct: true
-            info:
-              de: Gefäße und Löffel können Reste anderer Stoffe tragen.
-              en: Jars and spoons may carry traces of other substances.
         explanation:
           de: Im Labor weißt du nie sicher, was an Stoff und Gerät haftet.
           en: In the lab you never know for sure what clings to substances and tools.

@@ -559,6 +559,13 @@ blocks:
           en: "Mira tests distilled water. The lamp lights up. What may have happened?"
         options:
           - text:
+              de: "An den Stäben hängt Salz von der letzten Probe."
+              en: "Salt from the last sample sticks to the rods."
+            correct: true
+            info:
+              de: "Das Salz gelangt mit ins Wasser."
+              en: "The salt gets into the water."
+          - text:
               de: "Ein Stab hängt in der Luft statt im Wasser."
               en: "One rod hangs in the air instead of the water."
             correct: false
@@ -572,13 +579,6 @@ blocks:
             info:
               de: "Destilliertes Wasser steht in der ersten Ergebnistabelle."
               en: "Distilled water is in the first results table."
-          - text:
-              de: "An den Stäben hängt Salz von der letzten Probe."
-              en: "Salt from the last sample sticks to the rods."
-            correct: true
-            info:
-              de: "Das Salz gelangt mit ins Wasser."
-              en: "The salt gets into the water."
           - text:
               de: "An den Stäben hängt Zucker von der letzten Probe."
               en: "Sugar from the last sample sticks to the rods."
@@ -603,19 +603,19 @@ blocks:
               de: "Destilliertes Wasser steht im ersten Versuch."
               en: "Distilled water alone was in the first experiment."
           - text:
-              de: "In ihr ist etwas gelöst, zum Beispiel ein Salz."
-              en: "Something is dissolved in it, for example a salt."
-            correct: true
-            info:
-              de: "Ein gelöster Stoff ist da, aber unsichtbar."
-              en: "A dissolved substance is there but unseen."
-          - text:
               de: "Es ist Zuckerwasser, denn Zucker sieht man darin nicht."
               en: "It is sugar water, because you cannot see sugar in it."
             correct: false
             info:
               de: "Unsichtbar heißt nicht leitend: siehe Zucker in Wasser."
               en: "Unseen does not mean conducting: see sugar in water."
+          - text:
+              de: "In ihr ist etwas gelöst, zum Beispiel ein Salz."
+              en: "Something is dissolved in it, for example a salt."
+            correct: true
+            info:
+              de: "Ein gelöster Stoff ist da, aber unsichtbar."
+              en: "A dissolved substance is there but unseen."
           - text:
               de: "In ihr ist nichts gelöst, sonst würde man es sehen."
               en: "Nothing is dissolved in it, or you would see it."

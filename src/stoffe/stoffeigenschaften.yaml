@@ -174,19 +174,19 @@ blocks:
               de: "Idee: „Festes sinkt.“ Schritt 1 prüft das."
               en: "Idea: “solids sink”. Step 1 tests it."
           - text:
-              de: Das Eis schwimmt, das Kupfer geht unter.
-              en: The ice floats, the copper sinks.
-            correct: true
-            info:
-              de: Schritt 1 und 2 zeigen es.
-              en: Steps 1 and 2 show it.
-          - text:
               de: Beide schwimmen, wenn die Stücke klein sind.
               en: Both float if the pieces are small.
             correct: false
             info:
               de: "Idee: „Klein ist leicht.“ Schritt 2 prüft ein kleines Stück."
               en: "Idea: “small is light”. Step 2 tests a small piece."
+          - text:
+              de: Das Eis schwimmt, das Kupfer geht unter.
+              en: The ice floats, the copper sinks.
+            correct: true
+            info:
+              de: Schritt 1 und 2 zeigen es.
+              en: Steps 1 and 2 show it.
         explanation:
           de: Der Versuch zeigt, was stimmt.
           en: The experiment shows what is right.
@@ -367,19 +367,19 @@ blocks:
               de: Form ist keine Stoffeigenschaft.
               en: Shape is not a property of a substance.
           - text:
-              de: "Mit der Dichte: Du vergleichst, was 1 cm³ Stoff wiegt."
-              en: "With density: you compare what 1 cm³ weighs."
-            correct: true
-            info:
-              de: Die Dichte gehört zum Stoff selbst.
-              en: Density belongs to the material itself.
-          - text:
               de: "Mit dem Gewicht: Du wiegst beide vollen Gläser."
               en: "With the weight: you weigh both full jars."
             correct: false
             info:
               de: Verschiedene Mengen wiegen verschieden viel. Vergleiche gleiche Würfel.
               en: Different amounts weigh differently. Compare equal cubes.
+          - text:
+              de: "Mit der Dichte: Du vergleichst, was 1 cm³ Stoff wiegt."
+              en: "With density: you compare what 1 cm³ weighs."
+            correct: true
+            info:
+              de: Die Dichte gehört zum Stoff selbst.
+              en: Density belongs to the material itself.
         explanation:
           de: Vergleichbar sind nur Eigenschaften, die nicht von der Menge oder Form abhängen.
           en: Only properties that do not depend on amount or shape can be compared.
@@ -390,13 +390,6 @@ blocks:
           en: An iron nail is hammered into a flat plate. What stays the same about the material?
         options:
           - text:
-              de: Die Länge des Stücks
-              en: The length of the piece
-            correct: false
-            info:
-              de: Die Länge gehört zur Form.
-              en: Length belongs to the shape.
-          - text:
               de: Die Dichte
               en: The density
             correct: true
@@ -404,12 +397,12 @@ blocks:
               de: 1 cm³ Eisen wiegt immer gleich viel.
               en: 1 cm³ of iron always weighs the same.
           - text:
-              de: Die Form
-              en: The shape
+              de: Die Länge des Stücks
+              en: The length of the piece
             correct: false
             info:
-              de: Die Form wird gerade geändert.
-              en: The shape is being changed.
+              de: Die Länge gehört zur Form.
+              en: Length belongs to the shape.
           - text:
               de: Die Farbe
               en: The colour
@@ -417,6 +410,13 @@ blocks:
             info:
               de: Der Stoff bleibt derselbe.
               en: The material stays the same.
+          - text:
+              de: Die Form
+              en: The shape
+            correct: false
+            info:
+              de: Die Form wird gerade geändert.
+              en: The shape is being changed.
         explanation:
           de: Stoffeigenschaften bleiben, solange der Stoff derselbe ist.
           en: Properties of substances stay as long as the material is the same.
@@ -486,19 +486,19 @@ blocks:
           en: Four pieces that do not dissolve. Which sink in water?
         options:
           - text:
-              de: Ein großes Stück A mit 0,9 g/cm³
-              en: A large piece A with 0.9 g/cm³
-            correct: false
-            info:
-              de: Vergleiche die Dichte mit der von Wasser, nicht die Größe.
-              en: Compare the density with water, not the size.
-          - text:
               de: Ein kleines Stück B mit 1,2 g/cm³
               en: A small piece B with 1.2 g/cm³
             correct: true
             info:
               de: Seine Dichte ist größer als die von Wasser.
               en: Its density is higher than that of water.
+          - text:
+              de: Ein großes Stück A mit 0,9 g/cm³
+              en: A large piece A with 0.9 g/cm³
+            correct: false
+            info:
+              de: Vergleiche die Dichte mit der von Wasser, nicht die Größe.
+              en: Compare the density with water, not the size.
           - text:
               de: Ein kleines Stück C mit 0,5 g/cm³
               en: A small piece C with 0.5 g/cm³

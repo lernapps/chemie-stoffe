@@ -159,6 +159,9 @@ blocks:
             right:
               de: Darstellung eines Denkmodells
               en: representation of a mental model
+        hint:
+          de: "Frage bei jedem Beispiel: Kann man es anfassen, stellt man es sich nur vor, oder zeigen Dinge eine Vorstellung?"
+          en: "For each example ask: can you touch it, do you only imagine it, or do objects show an idea?"
         explanation:
           de: "Frage zuerst: Gibt es das Vorbild zum Ansehen? Und dann: Ist es eine Idee oder etwas Gebautes?"
           en: "First ask: can the original be looked at? Then: is it an idea or something built?"
@@ -191,6 +194,9 @@ blocks:
             right:
               de: Warum verteilt sich Tinte von selbst?
               en: Why does ink spread on its own?
+        hint:
+          de: "Frage bei jedem Modell: Was ist darin zu sehen? Die Frage dazu braucht genau das."
+          en: "For each model ask: what can you see in it? Its question needs exactly that."
         explanation:
           de: Ein Modell taugt für die Fragen nach dem, was es zeigt.
           en: A model is good for questions about what it shows.
@@ -213,13 +219,6 @@ blocks:
               de: Die Farbe wurde im Bild gewählt. Wozu dient sie?
               en: The colour was chosen for the picture. What is it for?
           - text:
-              de: Nichts, die Farbe dient nur zum Unterscheiden.
-              en: Nothing, the colour only helps to tell them apart.
-            correct: true
-            info:
-              de: So wählt man Farben in einer Darstellung.
-              en: That is how colours are chosen in a representation.
-          - text:
               de: Salz wird orange, wenn man genau genug hinsieht.
               en: Salt turns orange if you look closely enough.
             correct: false
@@ -233,6 +232,13 @@ blocks:
             info:
               de: Ein Modell darf weglassen und färben und trotzdem erklären.
               en: A model may leave out and colour things and still explain.
+          - text:
+              de: Nichts, die Farbe dient nur zum Unterscheiden.
+              en: Nothing, the colour only helps to tell them apart.
+            correct: true
+            info:
+              de: So wählt man Farben in einer Darstellung.
+              en: That is how colours are chosen in a representation.
         explanation:
           de: Trenne, was das Modell zeigen will, von dem, was nur der Zeichnung dient.
           en: Separate what the model wants to show from what only serves the drawing.
@@ -247,6 +253,13 @@ blocks:
           de: "Zwei Modelle derselben Kläranlage: eines zeigt nur Becken und Rohre, das andere auch jedes Geländer. Du willst den Weg des Wassers erklären. Welches ist besser?"
           en: "Two models of the same sewage works: one shows only tanks and pipes, the other every railing too. You want to explain the path of the water. Which is better?"
         options:
+          - text:
+              de: Das einfache, weil es zeigt, was die Frage braucht
+              en: The simple one, because it shows what the question needs
+            correct: true
+            info:
+              de: Einzelheiten ohne Nutzen lenken ab.
+              en: Useless detail distracts.
           - text:
               de: Das mit Geländern, weil es der Wirklichkeit ähnlicher ist
               en: The one with railings, because it is closer to reality
@@ -268,13 +281,6 @@ blocks:
             info:
               de: Die Art sagt noch nicht, wie gut es zur Frage passt.
               en: The kind does not say how well it fits the question.
-          - text:
-              de: Das einfache, weil es zeigt, was die Frage braucht
-              en: The simple one, because it shows what the question needs
-            correct: true
-            info:
-              de: Einzelheiten ohne Nutzen lenken ab.
-              en: Useless detail distracts.
         explanation:
           de: Ein Modell misst man an der Frage, die es beantworten soll.
           en: A model is judged by the question it should answer.
@@ -290,19 +296,19 @@ blocks:
           en: Which observations can the ball particle model not explain?
         options:
           - text:
-              de: Tinte verteilt sich in stillem Wasser.
-              en: Ink spreads in still water.
-            correct: false
-            info:
-              de: Das erklärt die Bewegung der Teilchen.
-              en: The movement of particles explains this.
-          - text:
               de: Kupfer glänzt rötlich.
               en: Copper shines reddish.
             correct: true
             info:
               de: Die Kugeln sagen nichts über Farbe.
               en: The balls say nothing about colour.
+          - text:
+              de: Tinte verteilt sich in stillem Wasser.
+              en: Ink spreads in still water.
+            correct: false
+            info:
+              de: Das erklärt die Bewegung der Teilchen.
+              en: The movement of particles explains this.
           - text:
               de: Eis schmilzt beim Erwärmen.
               en: Ice melts when warmed.

@@ -45,6 +45,8 @@ export interface Stand {
   ballon?: "schlaff" | "prall";
   /** A rigid stopper closes the mouth: nothing gets in or out, the volume stays. Not on a beaker, not with a balloon. */
   stopfen?: boolean;
+  /** A funnel with filter paper over a beaker: true is empty, a colour is the residue that stays in the paper. */
+  filter?: boolean | Feststoff;
 }
 
 export interface Schritt {
@@ -97,6 +99,8 @@ export interface Texte {
   ballonPrall?: string;
   /** Read while a stopper closes the vessel. */
   stopfen?: string;
+  /** Written next to the funnel and read while a filter is there. */
+  filter?: string;
 }
 
 export interface Skala {
@@ -150,6 +154,23 @@ export function bildMasse(schritte: readonly Schritt[]): { hoehe: number; nameY:
   return schritte.some((s) => s.inhalt.name) ? { hoehe: 272, nameY: 266 } : { hoehe: 260, nameY: 257 };
 }
 
+/**
+ * The corners of the ice cubes (22 × 20). They float at the surface, but never reach below the bottom of the vessel: with
+ * little or no liquid the pile stands on the bottom.
+ */
+export function eisPositionen(eis: Inhalt["eis"], spiegel: number, boden: number): { x: number; y: number }[] {
+  const alle: [number, number][] = [
+    [118, 0],
+    [146, 5],
+    [177, 1],
+    [128, 24],
+    [160, 26],
+  ];
+  const stuecke = eis === "viel" ? alle : eis === "wenig" ? alle.slice(1, 3) : [];
+  const oben = Math.min(spiegel - 6, boden - 21 - Math.max(0, ...stuecke.map(([, dy]) => dy)));
+  return stuecke.map(([x, dy]) => ({ x, y: oben + dy }));
+}
+
 /** The index within 0 … anzahl - 1. */
 export function begrenzt(index: number, anzahl: number): number {
   return Math.max(0, Math.min(anzahl - 1, index));
@@ -180,6 +201,7 @@ export function ablesungen(geraete: readonly Geraet[], schritt: Schritt, texte: 
     zeilen.push(stand.ballon === "prall" ? texte.ballonPrall : texte.ballonSchlaff);
   } else if (stand.stopfen && gefaess !== "becherglas") zeilen.push(texte.stopfen);
   else if (gefaess === "erlenmeyerkolben") zeilen.push(texte.offen);
+  if (stand.filter) zeilen.push(texte.filter);
   if (hat("brenner")) zeilen.push(stand.brenner ? texte.brennerAn : texte.brennerAus);
   if (inhalt.name !== undefined) zeilen.unshift(inhalt.name);
   if (hat("leitfaehigkeit")) zeilen.push(lampenText(stand.lampe, texte));

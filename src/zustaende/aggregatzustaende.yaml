@@ -251,13 +251,13 @@ blocks:
         text:
           de:
             "**Trockeneis** ist festes Kohlenstoffdioxid. Es liegt offen auf einem Teller und wird kleiner, aber es entsteht
-            keine Pfütze: Es **sublimiert**. Auch der umgekehrte Weg kommt vor: In kalten Nächten wächst **Reif** direkt
+            keine Pfütze: Es **sublimiert**. Fass Trockeneis nie mit bloßen Händen an: Es verursacht Erfrierungen. Auch der umgekehrte Weg kommt vor: In kalten Nächten wächst **Reif** direkt
             aus dem Wasserdampf der Luft. Das ist **Resublimieren**.
 
 
             Und der Deckel auf dem Kochtopf? Heißer Dampf trifft auf das kühlere Metall und wird dort zu Tropfen: Er **kondensiert**."
           en:
-            "**Dry ice** is solid carbon dioxide. It lies open on a plate and gets smaller, but no puddle forms: it **sublimes**.
+            "**Dry ice** is solid carbon dioxide. It lies open on a plate and gets smaller, but no puddle forms: it **sublimes**. Never touch dry ice with bare hands: it causes frostbite.
             The reverse happens too: on cold nights **frost** grows straight from the water vapour in the air. That is **deposition**.
 
 
@@ -276,6 +276,13 @@ blocks:
             ist?
           en: After a warm day the puddle on the tarmac is gone. What happened to the water that did not soak away?
         options:
+          - text:
+              de: Es ist gasförmig geworden und jetzt in der Luft.
+              en: It has turned into a gas and is now in the air.
+            correct: true
+            info:
+              de: Das ist Verdunsten an der Oberfläche.
+              en: This is evaporating at the surface.
           - text:
               de: Es ist verschwunden und existiert nicht mehr.
               en: It has vanished and no longer exists.
@@ -297,13 +304,6 @@ blocks:
             info:
               de: Sieden ist nur eine der zwei Arten zu verdampfen.
               en: Boiling is only one of the two ways of vaporising.
-          - text:
-              de: Es ist gasförmig geworden und jetzt in der Luft.
-              en: It has turned into a gas and is now in the air.
-            correct: true
-            info:
-              de: Das ist Verdunsten an der Oberfläche.
-              en: This is evaporating at the surface.
         explanation:
           de: Es gibt zwei Arten zu verdampfen. Eine braucht keine Blasen.
           en: There are two ways of vaporising. One needs no bubbles.
@@ -326,19 +326,19 @@ blocks:
               de: Die Dampfblasen sind gasförmiges Wasser, keine Luft.
               en: The bubbles of vapour are water as a gas, not air.
           - text:
-              de: Es ist weiter Wasser, nur in einem anderen Zustand.
-              en: It is still water, only in another state.
-            correct: true
-            info:
-              de: Kondensiert der Dampf, ist wieder flüssiges Wasser da.
-              en: If the vapour condenses, there is liquid water again.
-          - text:
               de: "Lea hat recht: Gas kann nicht wieder Wasser werden."
               en: "Lea is right: a gas can never become water again."
             correct: false
             info:
               de: Die Tabelle nennt den Weg zurück von gasförmig zu flüssig.
               en: The table names the way back from gas to liquid.
+          - text:
+              de: Es ist weiter Wasser, nur in einem anderen Zustand.
+              en: It is still water, only in another state.
+            correct: true
+            info:
+              de: Kondensiert der Dampf, ist wieder flüssiges Wasser da.
+              en: If the vapour condenses, there is liquid water again.
           - text:
               de: Es ist kein Stoff mehr, denn man sieht ihn nicht.
               en: It is no substance any more, because you cannot see it.
@@ -442,7 +442,7 @@ blocks:
             en: Frost thaws
           - de: Dach trocknet
             en: Roof dries
-          - de: Tau am Dach
+          - de: Tau entsteht
             en: Dew appears
           - de: Tau friert
             en: Dew freezes

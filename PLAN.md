@@ -96,6 +96,23 @@ Aus den Kapitelberichten:
 - Versuchsbeobachtungen: nicht nachgemessen.
 - `VersuchAnzeige` kann weder teilweise gefärbtes Wasser noch einen blauen Feststoff zeigen.
 
+Nach den zwei Schlussprüfungen (`.vibe/pruefung-fach.md`, `.vibe/pruefung-lernende.md`): alle „muss“-Funde behoben.
+Nicht behoben, im PR nennen:
+
+- Teilchenbild „flüssig“ liegt in fast geraden Reihen: stärker versetzen ändert die gemeinsame Komponente (C-01) samt
+  Überlappungsprüfung und Kopien.
+- Ohne die Seite lösbar (`bekannt-ungefaehrlich`, `eine-genuegt`, `geruch-pruefen`, `zustand-beschreibung`,
+  `orte-ordnen`, `verwendung-eigenschaft`, `salzwasser-reinstoff`): Umbau braucht neue Aufgaben (`gase-gleich` steht
+  jetzt am Anfang der Übung).
+- Die richtige Option ist noch in mehreren Auswahlfragen die längste (nur die drei genannten angeglichen).
+- `vermuten-wasser`: Das Bild darunter verrät die Antwort schon beim Lesen; es braucht ein Versuchsbild in Schritten.
+- „Gelöst“ und „Steckbrief“ werden mehrfach erklärt: gewollt, jede Seite erklärt ihre Fachwörter selbst (regeln.md §2).
+- „Kochsalz“ und „Salz“: in Wörtern wie „Salzwasser“ und „Salz-Teilchen“ bleibt „Salz“.
+- Linktitel „Schmelzpunkt“ und „Siedepunkt“ sind Artikelnamen der Wikipedia.
+- Siedesteine (RiSU II-1.6.1): Seite `sicherheit` nennt das Schütteln, die Versuchsbilder zeigen weder das noch Steine.
+- Komponente `VersuchAnzeige`: neue Felder `stand.filter` und `texte.filter`, Eiswürfel bleiben im Glas. Kopien neu
+  übernehmen.
+
 ## Befehle
 
 ```sh

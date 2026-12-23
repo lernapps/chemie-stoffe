@@ -34,19 +34,19 @@ blocks:
               de: "Idee: „Irgendeine Farbe hat jedes Gas.“ Alle drei Versuche zeigen farblose Gase."
               en: "Idea: “every gas has some colour”. All three experiments use colourless gases."
           - text:
-              de: Mit dem Gewicht, wenn du die Gläser wiegst.
-              en: By weight, if you weigh the jars.
-            correct: false
-            info:
-              de: "Idee: „Schweres lässt sich leicht unterscheiden.“ Der Versuch nimmt andere Proben."
-              en: "Idea: “weight sorts things easily”. The experiment uses other tests."
-          - text:
               de: Mit dem, was jedes Gas mit Feuer oder Kalkwasser tut.
               en: By what each gas does with fire or limewater.
             correct: true
             info:
               de: Die drei Versuche zeigen es.
               en: The three experiments show it.
+          - text:
+              de: Mit dem Gewicht, wenn du die Gläser wiegst.
+              en: By weight, if you weigh the jars.
+            correct: false
+            info:
+              de: "Idee: „Schweres lässt sich leicht unterscheiden.“ Der Versuch nimmt andere Proben."
+              en: "Idea: “weight sorts things easily”. The experiment uses other tests."
         explanation:
           de: Die Versuche zeigen, was stimmt.
           en: The experiments show what is right.
@@ -113,9 +113,11 @@ blocks:
           en: A glowing splint is held in gas A and bursts into flame.
       - type: text
         text:
-          de: "**Gas B:** Kalkwasserprobe. **Kalkwasser** ist eine klare Flüssigkeit, in der etwas Kalk gelöst ist.
+          de:
+            "**Gas B:** Kalkwasserprobe. **Kalkwasser** ist eine klare Flüssigkeit, in der etwas gelöschter Kalk (Calciumhydroxid) gelöst ist.
             Sie ist ätzend."
-          en: "**Gas B:** limewater test. **Limewater** is a clear liquid with a little lime dissolved in it. It is
+          en:
+            "**Gas B:** limewater test. **Limewater** is a clear liquid with a little slaked lime (calcium hydroxide) dissolved in it. It is
             corrosive."
       - type: vue-component
         component: VersuchAnzeige
@@ -328,60 +330,66 @@ blocks:
   - type: section
     id: beispiel
     title:
-      de: Der Steckbrief wächst
-      en: The fact file grows
+      de: Aussehen reicht bei Gasen nicht
+      en: Looks are not enough for gases
     blocks:
       - type: text
         text:
-          de: Auch Gase bekommen einen Steckbrief. Welche Eigenschaft steht bei ihnen?
-          en: Gases get fact files too. Which property do they have there?
-      - type: table
-        caption:
-          de: "Rückblick: Steckbrief zweier Feststoffe"
-          en: "Looking back: fact file of two solids"
-        header:
-          - de: Eigenschaft
-            en: Property
-          - de: Kochsalz
-            en: Salt
-          - de: Zucker
-            en: Sugar
-        rowHeaders: true
-        rows:
-          - - de: Aussehen
-              en: Looks
-            - de: weiß
-              en: white
-            - de: weiß
-              en: white
-          - - de: Strom in Wasser?
-              en: Current in water?
-            - de: ja
-              en: "yes"
-            - de: nein
-              en: "no"
-          - - de: In 100 mL
-              en: In 100 mL
-            - de: 36 g
-              en: 36 g
-            - de: 200 g
-              en: 200 g
-          - - de: Dichte
-              en: Density
-            - de: 2,16 g/cm³
-              en: 2.16 g/cm³
-            - de: 1,57 g/cm³
-              en: 1.57 g/cm³
-      - type: text
-        text:
-          de: Bei Gasen hilft das Aussehen nicht. Dort schreibst du den **Nachweis** auf.
-          en: With gases looks do not help. There you write down the **test**.
+          de:
+            "Bei den weißen Pulvern half dir der Steckbrief: Strom, Löslichkeit und Dichte unterscheiden sie, obwohl alle
+            gleich aussehen.
+
+
+            Auch die drei Gase sehen gleich aus: Sie sind farblos. Deshalb prüfst du, was jedes Gas tut."
+          en:
+            "With the white powders the fact file helped: current, solubility and density tell them apart, although they
+            all look alike.
+
+
+            The three gases look alike too: they are colourless. So you test what each gas does."
   - type: section
     id: uebung
     title:
       de: Übung
       en: Practice
     blocks:
+      - type: single-choice
+        id: gase-gleich
+        text:
+          de: "Mia sagt: „Die drei Gläser sehen gleich aus, also ist es dasselbe Gas.“ Was stimmt?"
+          en: "Mia says: “The three jars look the same, so it is the same gas.” What is true?"
+        options:
+          - text:
+              de: Sie hat recht, denn farblose Gase sind immer Luft.
+              en: She is right, colourless gases are always air.
+            correct: false
+            info:
+              de: Farblos sind auch andere Gase als Luft.
+              en: Gases other than air are colourless too.
+          - text:
+              de: Erst eine Probe zeigt, ob die Gase verschieden sind.
+              en: Only a test shows whether the gases differ.
+            correct: true
+            info:
+              de: Ein Gas erkennst du an dem, was es tut.
+              en: You know a gas by what it does.
+          - text:
+              de: Sie hat recht, denn gleiches Aussehen bedeutet gleicher Stoff.
+              en: She is right, same looks means same substance.
+            correct: false
+            info:
+              de: Auch die weißen Pulver sahen gleich aus.
+              en: The white powders looked alike too.
+          - text:
+              de: Die Farbe zeigt den Unterschied, wenn man lange wartet.
+              en: The colour shows the difference if you wait long.
+            correct: false
+            info:
+              de: Warten macht farblose Gase nicht farbig.
+              en: Waiting does not colour a colourless gas.
+        explanation:
+          de: Aussehen reicht bei Gasen nicht.
+          en: Looks are not enough with gases.
       - type: single-choice
         id: probe-waehlen
         text:
@@ -396,13 +404,6 @@ blocks:
               de: Diese Probe sucht ein anderes Gas.
               en: This test looks for another gas.
           - text:
-              de: Das Gas durch Kalkwasser leiten und auf Trübung achten.
-              en: Pass the gas through limewater and watch for cloudiness.
-            correct: true
-            info:
-              de: Trübung ist das Zeichen für Kohlenstoffdioxid.
-              en: Cloudiness is the sign for carbon dioxide.
-          - text:
               de: Einen Glimmspan hineinhalten und auf ein Aufflammen achten.
               en: Put in a glowing splint and watch for a flare.
             correct: false
@@ -416,6 +417,13 @@ blocks:
             info:
               de: Das Gas ist farblos.
               en: The gas is colourless.
+          - text:
+              de: Das Gas durch Kalkwasser leiten und auf Trübung achten.
+              en: Pass the gas through limewater and watch for cloudiness.
+            correct: true
+            info:
+              de: Trübung ist das Zeichen für Kohlenstoffdioxid.
+              en: Cloudiness is the sign for carbon dioxide.
         explanation:
           de: Jedes Gas hat seine eigene Probe.
           en: Each gas has its own test.
@@ -471,40 +479,3 @@ blocks:
         hint:
           de: Woran merkst du, dass sich etwas geändert hat?
           en: How do you notice that something has changed?
-      - type: single-choice
-        id: gase-gleich
-        text:
-          de: "Mia sagt: „Die drei Gläser sehen gleich aus, also ist es dasselbe Gas.“ Was stimmt?"
-          en: "Mia says: “The three jars look the same, so it is the same gas.” What is true?"
-        options:
-          - text:
-              de: Sie hat recht, denn farblose Gase sind immer Luft.
-              en: She is right, colourless gases are always air.
-            correct: false
-            info:
-              de: Farblos sind auch andere Gase als Luft.
-              en: Gases other than air are colourless too.
-          - text:
-              de: Sie hat recht, denn gleiches Aussehen bedeutet gleicher Stoff.
-              en: She is right, same looks means same substance.
-            correct: false
-            info:
-              de: Auch die weißen Pulver sahen gleich aus.
-              en: The white powders looked alike too.
-          - text:
-              de: Erst eine Probe zeigt, ob die Gase verschieden sind.
-              en: Only a test shows whether the gases differ.
-            correct: true
-            info:
-              de: Ein Gas erkennst du an dem, was es tut.
-              en: You know a gas by what it does.
-          - text:
-              de: Die Farbe zeigt den Unterschied, wenn man lange wartet.
-              en: The colour shows the difference if you wait long.
-            correct: false
-            info:
-              de: Warten macht farblose Gase nicht farbig.
-              en: Waiting does not colour a colourless gas.
-        explanation:
-          de: Aussehen reicht bei Gasen nicht.
-          en: Looks are not enough with gases.

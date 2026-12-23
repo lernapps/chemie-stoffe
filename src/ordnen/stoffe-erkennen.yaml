@@ -284,6 +284,12 @@
                       },
                   },
                   {
+                    "text": { "de": "Zucker", "en": "Sugar" },
+                    "correct": true,
+                    "info":
+                      { "de": "Er löst sich klar und leitet nicht.", "en": "It dissolves clear and does not conduct." },
+                  },
+                  {
                     "text": { "de": "Gips", "en": "Gypsum" },
                     "correct": false,
                     "info":
@@ -291,12 +297,6 @@
                         "de": "Gips löst sich nur wenig, und die Lampe leuchtet schwach.",
                         "en": "Only a little gypsum dissolves, and the lamp glows weakly.",
                       },
-                  },
-                  {
-                    "text": { "de": "Zucker", "en": "Sugar" },
-                    "correct": true,
-                    "info":
-                      { "de": "Er löst sich klar und leitet nicht.", "en": "It dissolves clear and does not conduct." },
                   },
                 ],
               "explanation":
@@ -325,15 +325,6 @@
                       },
                   },
                   {
-                    "text": { "de": "Kupfer hat eine hohe Dichte.", "en": "Copper has a high density." },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Das macht den Draht schwer, aber leitet keinen Strom.",
-                        "en": "That makes the wire heavy but does not carry current.",
-                      },
-                  },
-                  {
                     "text":
                       { "de": "Kupfer leitet als festes Stück Strom.", "en": "Copper conducts as a solid piece." },
                     "correct": true,
@@ -341,6 +332,15 @@
                       {
                         "de": "Ein Draht ist fest und muss Strom durchlassen.",
                         "en": "A wire is solid and must let current through.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Kupfer hat eine hohe Dichte.", "en": "Copper has a high density." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Das macht den Draht schwer, aber leitet keinen Strom.",
+                        "en": "That makes the wire heavy but does not carry current.",
                       },
                   },
                   {
@@ -381,15 +381,6 @@
               "options":
                 [
                   {
-                    "text": { "de": "Nein, mehrere Stoffe passen dazu.", "en": "No, several substances fit this." },
-                    "correct": true,
-                    "info":
-                      {
-                        "de": "Kochsalz, Zucker und Gips verhalten sich so.",
-                        "en": "Salt, sugar and gypsum behave like this.",
-                      },
-                  },
-                  {
                     "text":
                       {
                         "de": "Ja, weiß und nicht leitend hat nur Kochsalz.",
@@ -409,6 +400,15 @@
                       {
                         "de": "Genaueres Ansehen liefert keine neue Eigenschaft wie Löslichkeit.",
                         "en": "Looking closer gives no new property such as solubility.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Nein, mehrere Stoffe passen dazu.", "en": "No, several substances fit this." },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Kochsalz, Zucker und Gips verhalten sich so.",
+                        "en": "Salt, sugar and gypsum behave like this.",
                       },
                   },
                 ],
@@ -441,6 +441,11 @@
                     "right": { "de": "löst sich in Wasser", "en": "dissolves in water" },
                   },
                 ],
+              "hint":
+                {
+                  "de": "Frage bei jedem Teil: Was muss es im Alltag aushalten oder verhindern? Such dann die Eigenschaft, die genau das leistet.",
+                  "en": "Ask for each part: what must it stand or prevent in use? Then find the property that does exactly that.",
+                },
               "explanation":
                 {
                   "de": "Der Einsatz verlangt genau diese Eigenschaft.",

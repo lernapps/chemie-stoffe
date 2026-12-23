@@ -34,15 +34,6 @@
               "options":
                 [
                   {
-                    "text": { "de": "Das Salz, der Rest läuft durch.", "en": "The salt; the rest runs through." },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Idee: „Der Filter fängt das Wichtige.“ Schritt 3 und 4 prüfen das.",
-                        "en": "Idea: “the filter catches what matters”. Steps 3 and 4 test it.",
-                      },
-                  },
-                  {
                     "text":
                       {
                         "de": "Der Schmutz, das gelöste Salz läuft mit durch.",
@@ -50,6 +41,15 @@
                       },
                     "correct": true,
                     "info": { "de": "Schritt 3 und 4 zeigen es.", "en": "Steps 3 and 4 show it." },
+                  },
+                  {
+                    "text": { "de": "Das Salz, der Rest läuft durch.", "en": "The salt; the rest runs through." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Idee: „Der Filter fängt das Wichtige.“ Schritt 3 und 4 prüfen das.",
+                        "en": "Idea: “the filter catches what matters”. Steps 3 and 4 test it.",
+                      },
                   },
                   {
                     "text":
@@ -114,7 +114,7 @@
                             "farbe": "wasser",
                             "name": { "de": "Filtrat: nach dem Filter", "en": "Filtrate: after the filter" },
                           },
-                        "stand": { "brenner": false },
+                        "stand": { "brenner": false, "filter": "grau" },
                       },
                       {
                         "satz":
@@ -141,6 +141,7 @@
                       "thermometer": { "de": "Thermometer: {t} °C", "en": "Thermometer: {t} °C" },
                       "brennerAn": { "de": "Brenner an", "en": "Burner on" },
                       "brennerAus": { "de": "Brenner aus", "en": "Burner off" },
+                      "filter": { "de": "Filter", "en": "Filter" },
                     },
                 },
               "nojs":
@@ -259,8 +260,8 @@
                     "type": "text",
                     "text":
                       {
-                        "de": "Trage am Brenner immer eine Schutzbrille. Glas und Gestell sind auch nach dem Versuch noch heiß. Im Labor wird nichts probiert, auch nicht das gewonnene Salz oder Wasser.",
-                        "en": "Always wear safety goggles at the burner. Glass and stand stay hot after the experiment. Nothing is tasted in the lab, not even the salt or water you got.",
+                        "de": "Erhitze nur im Unterricht mit deiner Lehrkraft und baue die Versuche nicht zu Hause nach. Trage am Brenner immer eine Schutzbrille. Glas und Gestell sind auch nach dem Versuch noch heiß. Im Labor wird nichts probiert, auch nicht das gewonnene Salz oder Wasser.",
+                        "en": "Heat things only in class with your teacher and do not repeat the experiments at home. Always wear safety goggles at the burner. Glass and stand stay hot after the experiment. Nothing is tasted in the lab, not even the salt or water you got.",
                       },
                   },
                 ],
@@ -284,20 +285,6 @@
               "options":
                 [
                   {
-                    "text": { "de": "Ich filtriere den Brocken.", "en": "I filter the lump." },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Durch einen Filter läuft nur etwas Flüssiges.",
-                        "en": "Only a liquid can run through a filter.",
-                      },
-                  },
-                  {
-                    "text": { "de": "Ich dampfe den Brocken ein.", "en": "I boil the lump down." },
-                    "correct": false,
-                    "info": { "de": "Eindampfen setzt eine Flüssigkeit voraus.", "en": "Boiling down needs a liquid." },
-                  },
-                  {
                     "text":
                       {
                         "de": "Ich zerkleinere ihn und löse das Salz in Wasser.",
@@ -309,6 +296,25 @@
                         "de": "Erst dann trennt der Filter Schmutz und Salzlösung.",
                         "en": "Only then can the filter separate dirt from salt solution.",
                       },
+                  },
+                  {
+                    "text":
+                      { "de": "Ich filtriere den ganzen, trockenen Brocken.", "en": "I filter the whole, dry lump." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Durch einen Filter läuft nur etwas Flüssiges.",
+                        "en": "Only a liquid can run through a filter.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Ich dampfe den ganzen, trockenen Brocken ein.",
+                        "en": "I boil the whole, dry lump down.",
+                      },
+                    "correct": false,
+                    "info": { "de": "Eindampfen setzt eine Flüssigkeit voraus.", "en": "Boiling down needs a liquid." },
                   },
                 ],
               "explanation":
@@ -340,6 +346,11 @@
                       { "de": "verdampfte Flüssigkeit wird aufgefangen", "en": "evaporated liquid is collected" },
                   },
                 ],
+              "hint":
+                {
+                  "de": "Überlege bei jedem Verfahren: Was bleibt zurück, was geht weiter? Die Liste im Abschnitt „Jedes Verfahren nutzt einen Unterschied“ hilft.",
+                  "en": "For each method ask: what stays behind and what moves on? The list in “Each method uses a difference” helps.",
+                },
               "explanation":
                 { "de": "Die Eigenschaft bestimmt das Verfahren.", "en": "The property decides the method." },
             },
@@ -356,7 +367,7 @@
                   { "de": "Grob zerstoßen", "en": "Crush lumps" },
                   { "de": "Salz lösen", "en": "Dissolve salt" },
                   { "de": "Durch Filter gießen", "en": "Pour through filter" },
-                  { "de": "Wasser weg heizen", "en": "Boil off water" },
+                  { "de": "Wasser verdampfen", "en": "Boil off water" },
                 ],
               "hint":
                 {

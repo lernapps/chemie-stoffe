@@ -35,19 +35,19 @@ blocks:
               de: "Idee: „Wasser siedet immer bei 100 °C.“ Schritt 2 prüft das."
               en: "Idea: “water always boils at 100 °C”. Step 2 tests it."
           - text:
-              de: Weniger als 100 °C.
-              en: Less than 100 °C.
-            correct: true
-            info:
-              de: Schritt 2 zeigt es.
-              en: Step 2 shows it.
-          - text:
               de: Mehr als 100 °C, weil die Luft oben dünn ist.
               en: More than 100 °C, because the air up there is thin.
             correct: false
             info:
               de: "Idee: „Dünne Luft heizt stärker.“ Schritt 2 prüft das."
               en: "Idea: “thin air heats more”. Step 2 tests it."
+          - text:
+              de: Weniger als 100 °C.
+              en: Less than 100 °C.
+            correct: true
+            info:
+              de: Schritt 2 zeigt es.
+              en: Step 2 shows it.
         explanation:
           de: Der Versuch zeigt, was stimmt.
           en: The experiment shows what is right.
@@ -248,7 +248,7 @@ blocks:
             en: Zugspitze
           - de: Am Meer
             en: By the sea
-          - de: Drucktopf
+          - de: "Schnell\u00ADkochtopf"
             en: Pressure pot
         explanation:
           de: Je größer der Druck, desto höher die Siedetemperatur.
@@ -263,6 +263,13 @@ blocks:
           en: Why does cooking pasta take longer on the Zugspitze?
         options:
           - text:
+              de: Das siedende Wasser ist dort weniger heiß als zu Hause.
+              en: The boiling water is less hot there than at home.
+            correct: true
+            info:
+              de: Weniger Druck, niedrigere Siedetemperatur.
+              en: Less pressure, lower boiling temperature.
+          - text:
               de: Der Herd liefert auf dem Berg weniger Wärme.
               en: The stove gives less heat on the mountain.
             correct: false
@@ -276,13 +283,6 @@ blocks:
             info:
               de: Die Siedetemperatur ist dort niedriger, nicht höher.
               en: The boiling temperature is lower there, not higher.
-          - text:
-              de: Das siedende Wasser ist dort weniger heiß als zu Hause.
-              en: The boiling water is less hot there than at home.
-            correct: true
-            info:
-              de: Weniger Druck, niedrigere Siedetemperatur.
-              en: Less pressure, lower boiling temperature.
           - text:
               de: Die Nudeln schwimmen in dünner Luft oben.
               en: The pasta floats up in the thin air.
@@ -343,17 +343,10 @@ blocks:
         id: wasser-zugspitze
         text:
           de:
-            Auf der Zugspitze soll Wasser auf 95 °C gebracht werden, in einem offenen Topf. In welchem Zustand ist Wasser
+            Jemand will auf der Zugspitze Wasser in einem offenen Topf auf 95 °C erhitzen. In welchem Zustand ist Wasser
             dort bei 95 °C?
-          en: On the Zugspitze, water is to be brought to 95 °C in an open pot. What state is water in at 95 °C there?
+          en: Someone on the Zugspitze wants to heat water in an open pot to 95 °C. What state is water in at 95 °C there?
         options:
-          - text:
-              de: Flüssig, denn 95 °C liegt unter 100 °C.
-              en: Liquid, because 95 °C is below 100 °C.
-            correct: false
-            info:
-              de: 100 °C gilt nur bei 1013 hPa. Nimm den Wert dieses Ortes aus der Tabelle.
-              en: 100 °C only holds at 1013 hPa. Use the value for this place from the table.
           - text:
               de: Gasförmig, denn 95 °C liegt über der Siedetemperatur dort.
               en: Gas, because 95 °C is above the boiling temperature there.
@@ -361,6 +354,13 @@ blocks:
             info:
               de: Im offenen Topf siedet es schon vorher weg.
               en: In an open pot it boils away before that.
+          - text:
+              de: Flüssig, denn 95 °C liegt unter 100 °C.
+              en: Liquid, because 95 °C is below 100 °C.
+            correct: false
+            info:
+              de: 100 °C gilt nur bei 1013 hPa. Nimm den Wert dieses Ortes aus der Tabelle.
+              en: 100 °C only holds at 1013 hPa. Use the value for this place from the table.
           - text:
               de: Fest, denn der Druck ist oben sehr klein.
               en: Solid, because the pressure up there is very small.
@@ -387,19 +387,12 @@ blocks:
             in?
         options:
           - text:
-              de: Gasförmig, denn 110 °C liegt über 100 °C.
-              en: Gas, because 110 °C is above 100 °C.
+              de: Gasförmig, denn 110 °C liegt klar über den 100 °C vom Herd zu Hause.
+              en: Gas, because 110 °C is clearly above the 100 °C of the stove at home.
             correct: false
             info:
               de: Im Topf ist der Druck höher als normal. Schau in die Zeile Schnellkochtopf.
               en: The pressure in the cooker is higher than normal. Look at its row in the table.
-          - text:
-              de: Fest, denn der große Druck presst es zusammen.
-              en: Solid, because the high pressure squeezes it.
-            correct: false
-            info:
-              de: Der Druck verschiebt hier das Sieden. Die Temperatur ist weit über 0 °C.
-              en: Here pressure shifts boiling. The temperature is far above 0 °C.
           - text:
               de: Flüssig, denn 110 °C liegt unter der Siedetemperatur dort.
               en: Liquid, because 110 °C is below the boiling temperature there.
@@ -407,6 +400,13 @@ blocks:
             info:
               de: Darum gart das Essen bei mehr als 100 °C.
               en: That is why food cooks at more than 100 °C.
+          - text:
+              de: Fest, denn der große Druck im Topf presst das Wasser zusammen.
+              en: Solid, because the high pressure in the pot squeezes the water together.
+            correct: false
+            info:
+              de: Der Druck verschiebt hier das Sieden. Die Temperatur ist weit über 0 °C.
+              en: Here pressure shifts boiling. The temperature is far above 0 °C.
         explanation:
           de: Der Druck im Topf hebt die Siedetemperatur an.
           en: The pressure in the cooker raises the boiling temperature.

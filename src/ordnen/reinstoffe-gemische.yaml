@@ -49,15 +49,6 @@
                   {
                     "text":
                       {
-                        "de": "Sie können sich unterscheiden, obwohl beide klar sind.",
-                        "en": "They may differ although both are clear.",
-                      },
-                    "correct": true,
-                    "info": { "de": "Schritt 4 bis 6 zeigen es.", "en": "Steps 4 to 6 show it." },
-                  },
-                  {
-                    "text":
-                      {
                         "de": "Beide werden immer heißer, solange der Brenner brennt.",
                         "en": "Both get hotter as long as the burner runs.",
                       },
@@ -67,6 +58,15 @@
                         "de": "Idee: „Mehr heizen, mehr Grad.“ Schritt 2 und 3 prüfen das.",
                         "en": "Idea: “more heat, more degrees”. Steps 2 and 3 test it.",
                       },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Sie können sich unterscheiden, obwohl beide klar sind.",
+                        "en": "They may differ although both are clear.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Schritt 4 bis 6 zeigen es.", "en": "Steps 4 to 6 show it." },
                   },
                 ],
               "explanation": { "de": "Der Versuch zeigt, was stimmt.", "en": "The experiment shows what is right." },
@@ -162,8 +162,8 @@
                       {
                         "satz":
                           {
-                            "de": "Beide Proben werden ganz eingedampft. Bei B bleibt ein weißer Rest im Glas, bei A blieb nichts.",
-                            "en": "Both samples are boiled dry. B leaves a white residue in the beaker, A left nothing.",
+                            "de": "Auch Probe B wird ganz eingedampft: Ein weißer Rest bleibt im Glas. Probe A wurde ebenso eingedampft, dort blieb nichts.",
+                            "en": "Sample B is boiled dry as well: a white residue is left in the beaker. Sample A was boiled dry the same way and left nothing.",
                           },
                         "inhalt":
                           {
@@ -195,6 +195,21 @@
                   "de": "Probe A siedet bei 100 °C, die Temperatur bleibt gleich, nichts bleibt zurück. Probe B siedet bei 102 °C, später 104 °C, ein weißer Rest bleibt.",
                   "en": "Sample A boils at 100 °C, the temperature stays the same, nothing is left. Sample B boils at 102 °C, later 104 °C, a white residue is left.",
                 },
+            },
+            {
+              "type": "note",
+              "title": { "de": "Gefahr: Brenner und Spritzer", "en": "Danger: burner and splashes" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Beim Eindampfen kann es spritzen. Heißes Wasser und heißer Dampf verbrühen die Haut. Baue den Versuch nicht zu Hause nach.",
+                        "en": "Heat things only in class with your teacher and wear safety goggles. Liquid can spit while boiling down. Hot water and hot steam scald the skin. Do not repeat the experiment at home.",
+                      },
+                  },
+                ],
             },
             {
               "type": "table",
@@ -328,7 +343,17 @@
               "options":
                 [
                   {
-                    "text": { "de": "Sie ist sicher ein Reinstoff.", "en": "It is surely a pure substance." },
+                    "text":
+                      {
+                        "de": "Sie kann ein Reinstoff oder ein Gemisch sein.",
+                        "en": "It can be a pure substance or a mixture.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Erst weitere Prüfungen entscheiden.", "en": "Only further tests decide." },
+                  },
+                  {
+                    "text":
+                      { "de": "Sie ist ganz sicher ein einzelner Reinstoff.", "en": "It is surely a pure substance." },
                     "correct": false,
                     "info":
                       {
@@ -337,22 +362,14 @@
                       },
                   },
                   {
-                    "text": { "de": "Sie ist sicher destilliertes Wasser.", "en": "It is surely distilled water." },
+                    "text":
+                      { "de": "Sie ist ganz sicher destilliertes Wasser.", "en": "It is surely distilled water." },
                     "correct": false,
                     "info":
                       {
                         "de": "Viele Flüssigkeiten sehen so aus, auch Salzwasser.",
                         "en": "Many liquids look like this, salt water too.",
                       },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Sie kann ein Reinstoff oder ein Gemisch sein.",
-                        "en": "It can be a pure substance or a mixture.",
-                      },
-                    "correct": true,
-                    "info": { "de": "Erst weitere Prüfungen entscheiden.", "en": "Only further tests decide." },
                   },
                 ],
               "explanation":
@@ -475,6 +492,11 @@
                     "right": { "de": "Gemisch mit sichtbaren Teilen", "en": "Mixture with visible parts" },
                   },
                 ],
+              "hint":
+                {
+                  "de": "Frage bei jeder Beobachtung: Steckt mehr als ein Stoff darin? Die Ergebnistabelle zeigt, woran man das merkt.",
+                  "en": "For each observation ask: is there more than one substance? The table of results shows how you notice.",
+                },
               "explanation":
                 {
                   "de": "Ein Rest und eine steigende Siedetemperatur verraten ein Gemisch.",

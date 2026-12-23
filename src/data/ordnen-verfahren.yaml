@@ -54,8 +54,8 @@
         "de": "Destillieren fängt die verdampfte Flüssigkeit wieder auf. Brauchst du sie, und geht es um einen gelösten Stoff?",
         "en": "Distilling catches the evaporated liquid again. Do you need it, and is a dissolved substance involved?",
       },
-    "o1": { "de": "Destillieren", "en": "Distilling" },
-    "o2": { "de": "Filtrieren", "en": "Filtering" },
+    "o1": { "de": "Filtrieren", "en": "Filtering" },
+    "o2": { "de": "Destillieren", "en": "Distilling" },
     "o3": { "de": "Eindampfen", "en": "Boiling down" },
     "o4": { "de": "Absetzen lassen", "en": "Let it settle" },
   }
@@ -84,16 +84,16 @@
         "de": "Destillieren fängt die verdampfte Flüssigkeit wieder auf. Brauchst du sie, und geht es um einen gelösten Stoff?",
         "en": "Distilling catches the evaporated liquid again. Do you need it, and is a dissolved substance involved?",
       },
-    "o1": { "de": "Absetzen lassen", "en": "Let it settle" },
-    "o2": { "de": "Destillieren", "en": "Distilling" },
-    "o3": { "de": "Eindampfen", "en": "Boiling down" },
-    "o4": { "de": "Filtrieren", "en": "Filtering" },
+    "o1": { "de": "Destillieren", "en": "Distilling" },
+    "o2": { "de": "Eindampfen", "en": "Boiling down" },
+    "o3": { "de": "Filtrieren", "en": "Filtering" },
+    "o4": { "de": "Absetzen lassen", "en": "Let it settle" },
   }
 - {
     "auftrag":
       {
-        "de": "Kreidepulver schwimmt in Wasser. Du willst sofort eine klare Flüssigkeit.",
-        "en": "Chalk powder floats in water. You want a clear liquid right away.",
+        "de": "Kreidepulver trübt das Wasser. Du willst sofort eine klare Flüssigkeit.",
+        "en": "Chalk powder makes the water cloudy. You want a clear liquid right away.",
       },
     "r": { "de": "Filtrieren", "en": "Filtering" },
     "x1": { "de": "Absetzen lassen", "en": "Let it settle" },
@@ -115,9 +115,9 @@
         "en": "Distilling catches the evaporated liquid again. Do you need it, and is a dissolved substance involved?",
       },
     "o1": { "de": "Eindampfen", "en": "Boiling down" },
-    "o2": { "de": "Destillieren", "en": "Distilling" },
-    "o3": { "de": "Absetzen lassen", "en": "Let it settle" },
-    "o4": { "de": "Filtrieren", "en": "Filtering" },
+    "o2": { "de": "Filtrieren", "en": "Filtering" },
+    "o3": { "de": "Destillieren", "en": "Distilling" },
+    "o4": { "de": "Absetzen lassen", "en": "Let it settle" },
   }
 - {
     "auftrag":
@@ -145,9 +145,9 @@
         "en": "Distilling catches the evaporated liquid again. Do you need it, and is a dissolved substance involved?",
       },
     "o1": { "de": "Filtrieren", "en": "Filtering" },
-    "o2": { "de": "Eindampfen", "en": "Boiling down" },
-    "o3": { "de": "Destillieren", "en": "Distilling" },
-    "o4": { "de": "Absetzen lassen", "en": "Let it settle" },
+    "o2": { "de": "Destillieren", "en": "Distilling" },
+    "o3": { "de": "Absetzen lassen", "en": "Let it settle" },
+    "o4": { "de": "Eindampfen", "en": "Boiling down" },
   }
 - {
     "auftrag":
@@ -176,8 +176,8 @@
       },
     "o1": { "de": "Absetzen lassen", "en": "Let it settle" },
     "o2": { "de": "Eindampfen", "en": "Boiling down" },
-    "o3": { "de": "Filtrieren", "en": "Filtering" },
-    "o4": { "de": "Destillieren", "en": "Distilling" },
+    "o3": { "de": "Destillieren", "en": "Distilling" },
+    "o4": { "de": "Filtrieren", "en": "Filtering" },
   }
 - {
     "auftrag":
@@ -204,15 +204,15 @@
         "de": "Beim Eindampfen geht die Flüssigkeit in die Luft. Was soll am Ende in deiner Hand sein?",
         "en": "When boiling down, the liquid goes into the air. What should you have at the end?",
       },
-    "o1": { "de": "Destillieren", "en": "Distilling" },
-    "o2": { "de": "Absetzen lassen", "en": "Let it settle" },
+    "o1": { "de": "Absetzen lassen", "en": "Let it settle" },
+    "o2": { "de": "Destillieren", "en": "Distilling" },
     "o3": { "de": "Eindampfen", "en": "Boiling down" },
     "o4": { "de": "Filtrieren", "en": "Filtering" },
   }
 - {
     "auftrag":
       {
-        "de": "Sand liegt in einem Eimer Wasser. Du hast kein Filter und viel Zeit.",
+        "de": "Sand liegt in einem Eimer Wasser. Du hast keinen Filter und viel Zeit.",
         "en": "Sand is in a bucket of water. You have no filter and plenty of time.",
       },
     "r": { "de": "Absetzen lassen", "en": "Let it settle" },
@@ -293,8 +293,8 @@
       },
     "o1": { "de": "Filtrieren", "en": "Filtering" },
     "o2": { "de": "Destillieren", "en": "Distilling" },
-    "o3": { "de": "Eindampfen", "en": "Boiling down" },
-    "o4": { "de": "Absetzen lassen", "en": "Let it settle" },
+    "o3": { "de": "Absetzen lassen", "en": "Let it settle" },
+    "o4": { "de": "Eindampfen", "en": "Boiling down" },
   }
 - {
     "auftrag":
@@ -351,8 +351,8 @@
         "de": "Beim Eindampfen geht die Flüssigkeit in die Luft. Was soll am Ende in deiner Hand sein?",
         "en": "When boiling down, the liquid goes into the air. What should you have at the end?",
       },
-    "o1": { "de": "Destillieren", "en": "Distilling" },
-    "o2": { "de": "Absetzen lassen", "en": "Let it settle" },
-    "o3": { "de": "Eindampfen", "en": "Boiling down" },
+    "o1": { "de": "Absetzen lassen", "en": "Let it settle" },
+    "o2": { "de": "Eindampfen", "en": "Boiling down" },
+    "o3": { "de": "Destillieren", "en": "Distilling" },
     "o4": { "de": "Filtrieren", "en": "Filtering" },
   }

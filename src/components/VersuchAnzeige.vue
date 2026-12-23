@@ -6,6 +6,7 @@ import {
   ablesungen,
   begrenzt,
   bildMasse,
+  eisPositionen,
   masse,
   lampenText,
   schrittText,
@@ -47,6 +48,7 @@ const props = defineProps<{
       waage?: number;
       ballon?: "schlaff" | "prall";
       stopfen?: boolean;
+      filter?: boolean | "weiss" | "grau" | "schwarz" | "braun";
     };
   }[];
   texte: {
@@ -86,6 +88,7 @@ const props = defineProps<{
     ballonSchlaff?: string;
     ballonPrall?: string;
     stopfen?: string;
+    filter?: string;
   };
   skala?: { von: number; bis: number };
 }>();
@@ -181,16 +184,8 @@ const punkte = (anzahl: number) => {
     return { x: von + 8 + ((i * 29) % (breite - 16)), y, r: 2 + (i % 3) };
   });
 };
-const eiswuerfel = computed(() => {
-  const alle = [
-    [118, 0],
-    [146, 5],
-    [177, 1],
-    [128, 24],
-    [160, 26],
-  ];
-  return inhalt.value.eis === "viel" ? alle : inhalt.value.eis === "wenig" ? alle.slice(1, 3) : [];
-});
+const eiswuerfel = computed(() => eisPositionen(inhalt.value.eis, spiegel.value, gefaessMasse.value.boden));
+const rest = computed(() => (typeof stand.value.filter === "string" ? FESTSTOFFE[stand.value.filter] : undefined));
 </script>
 
 <template>
@@ -268,16 +263,7 @@ const eiswuerfel = computed(() => {
           class="v-fest"
         />
         <path v-else-if="inhalt.feststoff" :d="bodenPfad" :fill="FESTSTOFFE[inhalt.feststoff]" class="v-fest" />
-        <rect
-          v-for="(e, i) in eiswuerfel"
-          :key="i"
-          :x="e[0]"
-          :y="spiegel - 6 + e[1]!"
-          width="22"
-          height="20"
-          rx="3"
-          class="v-eis"
-        />
+        <rect v-for="(e, i) in eiswuerfel" :key="i" :x="e.x" :y="e.y" width="22" height="20" rx="3" class="v-eis" />
         <g v-if="inhalt.glut" class="v-glutnester">
           <circle
             v-for="x in [-30, -12, 6, 24]"
@@ -301,6 +287,17 @@ const eiswuerfel = computed(() => {
       />
       <path v-else-if="!kopfueber" class="v-glas" d="M136 56H140V164A20 20 0 0 0 180 164V56H184" />
       <path v-else class="v-glas" d="M136 172H140V64A20 20 0 0 1 180 64V172H184" />
+
+      <!-- funnel with filter paper, its stem in the mouth of the vessel; drops of the filtrate below -->
+      <g v-if="stand.filter">
+        <path class="v-trichter" d="M122 30H198L165 76V106H155V76Z" />
+        <path v-if="rest" d="M148 58H172L160 74Z" :fill="rest" class="v-fest" />
+        <path class="v-papier" d="M129 33L160 74L191 33" />
+        <g class="v-tropfen">
+          <circle v-for="y in [113, 121]" :key="y" cx="160" :cy="y" r="2.5" />
+        </g>
+        <text x="202" y="46">{{ texte.filter }}</text>
+      </g>
 
       <!-- rigid stopper in the mouth -->
       <path
@@ -513,6 +510,22 @@ const eiswuerfel = computed(() => {
 .v-kohle {
   fill: #1f2937;
   stroke: var(--page-text);
+}
+.v-trichter {
+  fill: none;
+  stroke: var(--page-text);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+.v-papier {
+  fill: none;
+  stroke: #475569;
+  stroke-width: 2;
+  stroke-dasharray: 5 3;
+}
+.v-tropfen circle {
+  fill: #93c5fd;
+  stroke: #1e40af;
 }
 .v-stopfen {
   fill: #a16207;

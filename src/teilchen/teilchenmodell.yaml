@@ -25,6 +25,13 @@ blocks:
           en: "Guess first: what does the beaker look like after many hours?"
         options:
           - text:
+              de: Das ganze Wasser ist gefärbt.
+              en: All of the water is coloured.
+            correct: true
+            info:
+              de: Schritt 3 zeigt es.
+              en: Step 3 shows it.
+          - text:
               de: Die Farbe bleibt unten beim Körnchen.
               en: The colour stays at the bottom by the grain.
             correct: false
@@ -38,13 +45,6 @@ blocks:
             info:
               de: "Idee: „Was sich auflöst, ist weg.“ Schritt 3 prüft das."
               en: "Idea: “what dissolves is gone”. Step 3 tests it."
-          - text:
-              de: Das ganze Wasser ist gefärbt.
-              en: All of the water is coloured.
-            correct: true
-            info:
-              de: Schritt 3 zeigt es.
-              en: Step 3 shows it.
         explanation:
           de: Der Versuch zeigt, was stimmt.
           en: The experiment shows what is right.
@@ -103,7 +103,7 @@ blocks:
                   en: Salt, just added
               stand: {}
             - satz:
-                de: "Viele Stunden später: Kein Salz ist zu sehen. Die Flüssigkeit ist klar."
+                de: "Viele Stunden später: Kein Kochsalz ist zu sehen. Die Flüssigkeit ist klar."
                 en: "Many hours later: no salt can be seen. The liquid is clear."
               inhalt:
                 fluessig: 0.8
@@ -167,12 +167,12 @@ blocks:
       - type: text
         text:
           de:
-            "Jeder Stoff hat **eine Sorte Teilchen**: Wasser hat Wasser-Teilchen, Kochsalz hat Salz-Teilchen. **Zwischen den Teilchen ist nichts**, auch keine Luft.
+            "Jeder **Reinstoff** hat **eine Sorte Teilchen**: Wasser hat Wasser-Teilchen, Kochsalz hat Salz-Teilchen. Ein Gemisch hat mehrere Sorten. **Zwischen den Teilchen ist nichts**, auch keine Luft.
 
 
             Die Teilchen sind viel zu klein zum Sehen. Das Bild unten ist **kein Maßstab**: Echt sind es unvorstellbar viele."
           en:
-            "Every substance has **one kind of particle**: water has water particles, table salt has salt particles. **There is nothing between the particles**, not even air.
+            "Every **pure substance** has **one kind of particle**: water has water particles, table salt has salt particles. A mixture has several kinds. **There is nothing between the particles**, not even air.
 
 
             Particles are far too small to see. The picture below is **not to scale**: in reality there are unimaginably many."
@@ -283,7 +283,7 @@ blocks:
           - type: text
             text:
               de: Farbe oder „nass“ gehören zum **Stoff**, also zu sehr vielen Teilchen. Ein einzelnes Wasser-Teilchen ist nicht nass, ein Farbstoff-Teilchen nicht blau. Die Farben im Bild dienen nur zum Unterscheiden.
-              en: Colour, shine or “wet” belong to the **substance**, that is, to very many particles together. A single water particle is not wet, a dye particle is not blue. The colours in the picture only help you tell them apart.
+              en: Colour or “wet” belong to the **substance**, that is, to very many particles together. A single water particle is not wet, a dye particle is not blue. The colours in the picture only help you tell them apart.
   - type: section
     id: uebung
     title:
@@ -293,9 +293,16 @@ blocks:
       - type: single-choice
         id: salz-teilchen
         text:
-          de: Salz ist in Wasser gelöst. Die Flüssigkeit ist klar. Wo ist das Salz jetzt?
+          de: Kochsalz ist in Wasser gelöst. Die Flüssigkeit ist klar. Wo ist das Salz jetzt?
           en: Salt is dissolved in water. The liquid is clear. Where is the salt now?
         options:
+          - text:
+              de: Als einzelne Salz-Teilchen zwischen den Wasser-Teilchen
+              en: As single salt particles among the water particles
+            correct: true
+            info:
+              de: So zeigt es das Teilchenbild.
+              en: That is what the particle picture shows.
           - text:
               de: Im Inneren der Wasser-Teilchen
               en: Inside the water particles
@@ -310,13 +317,6 @@ blocks:
             info:
               de: "Gelöst heißt: nicht mehr beieinander, sondern verteilt."
               en: "Dissolved means: no longer together but spread out."
-          - text:
-              de: Als einzelne Salz-Teilchen zwischen den Wasser-Teilchen
-              en: As single salt particles among the water particles
-            correct: true
-            info:
-              de: So zeigt es das Teilchenbild.
-              en: That is what the particle picture shows.
           - text:
               de: Nirgends, die Salz-Teilchen gibt es nicht mehr
               en: Nowhere, the salt particles no longer exist
@@ -346,13 +346,6 @@ blocks:
               de: Teilchen wachsen nie. Was tun sie ständig?
               en: Particles always stay the same size. What do they do all the time?
           - text:
-              de: Alle Teilchen bewegen sich und geraten dabei durcheinander.
-              en: All particles move and get mixed up as they do.
-            correct: true
-            info:
-              de: Die Bewegung mischt, auch ohne Rühren.
-              en: The movement mixes them, even without stirring.
-          - text:
               de: Luft zwischen den Wasser-Teilchen trägt die Tinte mit.
               en: Air between the water particles carries the ink along.
             correct: false
@@ -366,6 +359,13 @@ blocks:
             info:
               de: Die Teilchen wechseln nur den Ort.
               en: Particles only change place.
+          - text:
+              de: Alle Teilchen bewegen sich und geraten dabei durcheinander.
+              en: All particles move and get mixed up as they do.
+            correct: true
+            info:
+              de: Die Bewegung mischt, auch ohne Rühren.
+              en: The movement mixes them, even without stirring.
         explanation:
           de: Beim Mischen ändern die Teilchen nur ihren Ort.
           en: When mixing, particles only change their place.
@@ -388,6 +388,13 @@ blocks:
               de: "Kälte heißt: Die Teilchen sind langsamer."
               en: "Cold means: the particles are slower."
           - text:
+              de: Im warmen, weil die Teilchen dort schneller sind
+              en: In the warm water, because the particles are faster there
+            correct: true
+            info:
+              de: Schnellere Teilchen mischen sich früher.
+              en: Faster particles get mixed sooner.
+          - text:
               de: Im warmen, weil die Teilchen dort größer sind
               en: In the warm water, because the particles are bigger there
             correct: false
@@ -401,13 +408,6 @@ blocks:
             info:
               de: Auch das Tempo der Teilchen zählt.
               en: The speed of the particles counts too.
-          - text:
-              de: Im warmen, weil die Teilchen dort schneller sind
-              en: In the warm water, because the particles are faster there
-            correct: true
-            info:
-              de: Schnellere Teilchen mischen sich früher.
-              en: Faster particles get mixed sooner.
         explanation:
           de: Wärme ändert, wie schnell Teilchen sind.
           en: Warmth changes how fast particles are.
@@ -504,19 +504,19 @@ blocks:
               de: Duft-Teilchen verteilen sich.
               en: Scent particles move and spread.
           - text:
-              de: Schwefel ist gelb.
-              en: Sulfur is yellow.
-            correct: true
-            info:
-              de: Über Farbe sagen die Kugeln nichts.
-              en: The balls say nothing about colour.
-          - text:
               de: Zucker ist im Tee nicht mehr zu sehen.
               en: Sugar can no longer be seen in the tea.
             correct: false
             info:
               de: Zucker-Teilchen sind verteilt.
               en: The sugar particles are spread one by one.
+          - text:
+              de: Schwefel ist gelb.
+              en: Sulfur is yellow.
+            correct: true
+            info:
+              de: Über Farbe sagen die Kugeln nichts.
+              en: The balls say nothing about colour.
           - text:
               de: In warmem Wasser mischt sich Farbe schneller.
               en: Colour mixes faster in warm water.
@@ -530,7 +530,7 @@ blocks:
       - type: single-choice
         id: salz-waage
         text:
-          de: Du wiegst 100 g Wasser und 5 g Salz ab. Du löst das Salz im Wasser. Was zeigt die Waage für die Lösung ohne das Glas?
+          de: Du wiegst 100 g Wasser und 5 g Kochsalz ab. Du löst das Kochsalz im Wasser. Was zeigt die Waage für die Lösung ohne das Glas?
           en: You weigh out 100 g of water and 5 g of salt. You dissolve the salt in the water. What does the balance show for the solution without the beaker?
         options:
           - text:

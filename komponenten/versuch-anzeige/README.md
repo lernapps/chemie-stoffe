@@ -113,6 +113,12 @@ Leitfähigkeit, Glimmspan-, Kalkwasser- und Knallgasprobe.
 Ergänzt, rückwärtskompatibel (Props gleich): Hat ein Schritt `inhalt.name`, ist das Bild in allen Schritten 340 × 272
 statt 340 × 260 und der Name steht bei y = 266, unter den Füßen von Brenner, Stativ und Waage (`bildMasse`).
 
+Ergänzt, rückwärtskompatibel (alles optional): `stand.filter` und `texte.filter` (Trichter mit Filterpapier über dem
+Gefäß; `true` leer, eine Feststoff-Farbe ist der Rückstand im Papier; daneben steht das Wort, darunter fallen Tropfen;
+für das Becherglas, nicht zusammen mit Stäben, Thermometer, Glimmspan oder Gasrohr). Außerdem behoben: Eiswürfel ragen
+bei wenig oder keiner Flüssigkeit nicht mehr unter den Glasboden, sie stehen dann auf dem Boden (`eisPositionen`).
+Wer die Komponente kopiert hat, übernimmt `VersuchAnzeige.vue`, `.ts` und `.test.ts` neu.
+
 ## Props
 
 | Prop | Werte |
@@ -142,6 +148,7 @@ Ergänzt am 2026-12-23, rückwärtskompatibel (alles optional): `lampe: "schwach
 | `kalkwasser` | `gas: true/false`, Trübung über `inhalt.trueb` | `kalkwasser`, `gas`, `klar`, `trueb` |
 | `knallgas` | `knall: true/false` | `knall` |
 | `waage` | `waage: 121.5` (Gramm) | `waage` (mit `{m}`), `dezimal` |
+| (Filter, kein Gerät) | `filter: true/"grau"/…` | `filter` (z. B. „Filter“) |
 | (Ballon, kein Gerät) | `ballon: schlaff/prall`; ohne: offen | `ballonSchlaff`, `ballonPrall`, `offen` (nur Kolben) |
 
 - Der Satz nennt nur, was man sieht (oder hört). Die Deutung steht auf der Seite.

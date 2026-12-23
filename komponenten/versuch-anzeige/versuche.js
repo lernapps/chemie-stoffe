@@ -39,6 +39,7 @@ export const texte = {
   ballonSchlaff: t("Der Ballon ist schlaff", "The balloon is limp"),
   ballonPrall: t("Der Ballon ist aufgeblasen", "The balloon is blown up"),
   stopfen: t("Ein Stopfen verschließt den Kolben", "A stopper closes the flask"),
+  filter: t("Filter", "Filter"),
 };
 
 const s = (de, en, inhalt, stand) => ({ satz: t(de, en), inhalt, stand });
@@ -64,7 +65,7 @@ export const versuche = [
       s(
         "Im Becherglas ist Eis. Das Thermometer zeigt −10 °C.",
         "There is ice in the beaker. The thermometer shows −10 °C.",
-        ...eis({ fluessig: 0.75, farbe: "farblos", eis: "viel" }, -10, false),
+        ...eis({ fluessig: 0, eis: "viel" }, -10, false),
       ),
       s(
         "Der Brenner ist an. Das Eis schmilzt. Das Thermometer bleibt bei 0 °C stehen.",
@@ -265,6 +266,23 @@ export const versuche = [
         "The steel wool no longer glows and is black. The balance shows 135.0 g.",
         { feststoff: "schwarz" },
         { waage: 135, stopfen: true },
+      ),
+    ],
+  ),
+  v(
+    "filtrieren",
+    "Filtrieren",
+    "Filtering",
+    "becherglas",
+    [],
+    ["schutzbrille"],
+    [
+      s("Ein Filter sitzt über dem leeren Becherglas.", "A filter sits above the empty beaker.", {}, { filter: true }),
+      s(
+        "Im Filter bleibt grauer Schmutz. Im Becherglas sammelt sich klare Flüssigkeit.",
+        "Grey dirt stays in the filter. A clear liquid collects in the beaker.",
+        { fluessig: 0.5, farbe: "wasser" },
+        { filter: "grau" },
       ),
     ],
   ),

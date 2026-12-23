@@ -12,12 +12,12 @@ blocks:
     id: warum
     title:
       de: Eis, Wasser, Dampf
-      en: Ice, water, steam
+      en: Ice, water, water vapour
     blocks:
       - type: text
         text:
-          de: "Du hast gesehen: Eis schmilzt, Wasser siedet. Was tun dabei die Teilchen? Die Lupe schaut in denselben Versuch hinein."
-          en: "You have seen it: ice melts, water boils. What do the particles do meanwhile? The magnifier looks into the same experiment."
+          de: "Du hast gesehen: Eis schmilzt, Wasser siedet. Was tun dabei die Teilchen? Die **Teilchen-Lupe** zeigt es."
+          en: "You have seen it: ice melts, water boils. What do the particles do meanwhile? The **particle magnifier** shows it."
       - type: single-choice
         id: vermuten-schmelzen
         text:
@@ -32,19 +32,19 @@ blocks:
               de: "Idee: „Teilchen sind kleine Stoffstücke.“ Vergleiche die Kugeln in beiden Bildern."
               en: "Idea: “particles are tiny pieces of the substance”. Compare the balls in both pictures."
           - text:
-              de: Sie verlassen ihre festen Plätze.
-              en: They leave their fixed places.
-            correct: true
-            info:
-              de: Die Lupe zeigt es.
-              en: The magnifier shows it.
-          - text:
               de: Sie werden größer und rücken weit auseinander.
               en: They grow bigger and move far apart.
             correct: false
             info:
               de: "Idee: „Wärme macht Teilchen groß.“ Vergleiche Größe und Abstand in den Bildern."
               en: "Idea: “warmth makes particles big”. Compare size and spacing in the pictures."
+          - text:
+              de: Sie verlassen ihre festen Plätze.
+              en: They leave their fixed places.
+            correct: true
+            info:
+              de: Die Lupe zeigt es.
+              en: The magnifier shows it.
         explanation:
           de: Vergleiche die Bilder „fest“ und „flüssig“.
           en: Compare the pictures “solid” and “liquid”.
@@ -62,8 +62,6 @@ blocks:
                 de: Im Becherglas ist Eis. Das Thermometer zeigt −10 °C.
                 en: There is ice in the beaker. The thermometer shows −10 °C.
               inhalt:
-                fluessig: 0.75
-                farbe: farblos
                 eis: viel
               stand:
                 thermometer: -10
@@ -242,7 +240,7 @@ blocks:
           en: "**Melting:** the particles vibrate so strongly that they leave their places.
 
 
-            **Boiling:** everywhere in the substance particles break free from each other. This forms bubbles of steam, that is, of water particles, not of air.
+            **Boiling:** everywhere in the substance particles break free from each other. This forms bubbles of water vapour, that is, of water particles, not of air.
 
 
             While melting and boiling, the heat is used to separate particles from each other. That is why the temperature does not rise meanwhile."
@@ -280,6 +278,9 @@ blocks:
             right:
               de: Teilchen weit auseinander, frei beweglich
               en: particles far apart, free to move
+        hint:
+          de: "Achte auf Abstand und Platz."
+          en: "Look at spacing and places."
         explanation:
           de: Vergleiche, wie nah die Teilchen sind und ob sie feste Plätze haben.
           en: Compare how close the particles are and whether they have fixed places.
@@ -295,13 +296,6 @@ blocks:
           en: Why does water flow?
         options:
           - text:
-              de: Die Teilchen sitzen fest an einem Platz.
-              en: The particles sit fixed in one place.
-            correct: false
-            info:
-              de: Feste Plätze haben die Teilchen in einem festen Stoff, zum Beispiel in Eis. Darum behält Eis seine Form.
-              en: Particles have fixed places in a solid, for example in ice. That is why ice keeps its shape.
-          - text:
               de: Die Teilchen sind dicht beieinander, wechseln aber ihre Plätze.
               en: The particles are close together but change places.
             correct: true
@@ -309,12 +303,19 @@ blocks:
               de: In einer Flüssigkeit können Teilchen aneinander vorbeigleiten.
               en: In a liquid particles can slide past each other.
           - text:
+              de: Die Teilchen sitzen fest an einem Platz.
+              en: The particles sit fixed in one place.
+            correct: false
+            info:
+              de: Feste Plätze haben die Teilchen in einem festen Stoff, zum Beispiel in Eis. Darum behält Eis seine Form.
+              en: Particles have fixed places in a solid, for example in ice. That is why ice keeps its shape.
+          - text:
               de: Die Teilchen sind weit auseinander.
               en: The particles are far apart.
             correct: false
             info:
               de: Weit auseinander sind die Teilchen in einem Gas, zum Beispiel in Wasserdampf.
-              en: Particles are far apart in a gas, for example in steam.
+              en: Particles are far apart in a gas, for example in water vapour.
           - text:
               de: Die Teilchen selbst sind flüssig.
               en: The particles themselves are liquid.
@@ -337,7 +338,7 @@ blocks:
           en: A piece of ice is heated further and further. Put what the particles do in order.
         items:
           - de: Sanft schwingen
-            en: Gentle shaking
+            en: Gentle vibrating
           - de: Platz verlassen
             en: Leave place
           - de: Eng gleiten
@@ -371,19 +372,19 @@ blocks:
               de: Zwischen den Teilchen ist nichts, auch keine Luft.
               en: There is nothing between the particles, not even air.
           - text:
-              de: Sie schwingen stärker und brauchen mehr Platz.
-              en: They vibrate more strongly and need more room.
-            correct: true
-            info:
-              de: Der Abstand wächst, nicht das Teilchen.
-              en: The distance grows, not the particle.
-          - text:
               de: Neue Eisen-Teilchen sind dazugekommen.
               en: New iron particles have been added.
             correct: false
             info:
               de: "Beim Erwärmen kommt nichts hinzu: Die Zahl bleibt gleich."
               en: "Heating adds nothing: the number stays the same."
+          - text:
+              de: Sie schwingen stärker und brauchen mehr Platz.
+              en: They vibrate more strongly and need more room.
+            correct: true
+            info:
+              de: Der Abstand wächst, nicht das Teilchen.
+              en: The distance grows, not the particle.
         explanation:
           de: Größe und Zahl der Teilchen bleiben gleich.
           en: The size and number of particles stay the same.
@@ -406,19 +407,19 @@ blocks:
               de: Teilchen verschwinden nicht. Sie können aber den Ort wechseln.
               en: Particles do not vanish. But they can change place.
           - text:
-              de: Einzeln in der Luft verteilt, weit auseinander.
-              en: Spread one by one in the air, far apart.
-            correct: true
-            info:
-              de: Das Wasser ist verdunstet.
-              en: The water has evaporated.
-          - text:
               de: Sie sind zu Luft-Teilchen geworden.
               en: They have turned into air particles.
             correct: false
             info:
               de: Ein Wasser-Teilchen bleibt ein Wasser-Teilchen.
               en: A water particle stays a water particle.
+          - text:
+              de: Einzeln in der Luft verteilt, weit auseinander.
+              en: Spread one by one in the air, far apart.
+            correct: true
+            info:
+              de: Das Wasser ist verdunstet.
+              en: The water has evaporated.
           - text:
               de: Sie können nicht weg, weil Wasser erst bei 100 °C siedet.
               en: They cannot leave because water only boils at 100 °C.
@@ -437,7 +438,7 @@ blocks:
       - type: text
         text:
           de: "**Zum Bild:** Vor dem Sieden sah der Ausschnitt aus der Flüssigkeit so aus wie im Kasten ganz oben. Die vier Kästen A bis D zeigen Vorschläge für den Dampf."
-          en: "**About the picture:** before boiling, the piece of liquid looked like the box at the top. The four boxes A to D are suggestions for the steam."
+          en: "**About the picture:** before boiling, the piece of liquid looked like the box at the top. The four boxes A to D are suggestions for the water vapour."
       - type: figure
         image: images/teilchen-dampf.svg
         source:
@@ -454,7 +455,7 @@ blocks:
         id: bild-nach-verdampfen
         text:
           de: Welcher Kasten zeigt den Wasserdampf richtig?
-          en: Which box shows the steam correctly?
+          en: Which box shows the water vapour correctly?
         options:
           - text:
               de: Kasten A
@@ -501,19 +502,19 @@ blocks:
               de: Die Flasche ist dicht.
               en: The bottle is sealed. Where outside are there water particles?
           - text:
-              de: Luft-Teilchen sind durch die Kälte zu Wasser-Teilchen geworden.
-              en: The cold has turned air particles into water particles.
-            correct: false
-            info:
-              de: Kein Teilchen wird zu einem Teilchen eines anderen Stoffs.
-              en: No particle turns into a particle of another substance.
-          - text:
               de: Wasser-Teilchen aus der Luft wurden langsamer und halten zusammen.
               en: Water particles from the air slowed down and hold together.
             correct: true
             info:
               de: Das ist Kondensieren.
               en: This is condensing.
+          - text:
+              de: Luft-Teilchen sind durch die Kälte zu Wasser-Teilchen geworden.
+              en: The cold has turned air particles into water particles.
+            correct: false
+            info:
+              de: Kein Teilchen wird zu einem Teilchen eines anderen Stoffs.
+              en: No particle turns into a particle of another substance.
           - text:
               de: Die Kälte hat die Teilchen geschrumpft, bis sie Tropfen waren.
               en: The cold shrank the particles until they were drops.

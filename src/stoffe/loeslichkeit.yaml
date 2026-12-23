@@ -16,9 +16,11 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Du rührst Kochsalz in Wasser, bis nichts mehr zu sehen ist. **Gelöst** heißt: Der Stoff ist noch da,
+          de:
+            "Du rührst Kochsalz (Natriumchlorid) in Wasser, bis nichts mehr zu sehen ist. **Gelöst** heißt: Der Stoff ist noch da,
             aber so fein verteilt, dass die Flüssigkeit klar bleibt. Stimmt das?"
-          en: "You stir table salt into water until nothing can be seen. **Dissolved** means: the substance is still
+          en:
+            "You stir table salt (sodium chloride) into water until nothing can be seen. **Dissolved** means: the substance is still
             there, spread so finely that the liquid stays clear. Is that true?"
       - type: single-choice
         id: vermuten-eindampfen
@@ -26,6 +28,13 @@ blocks:
           de: "Vermute zuerst: Was bleibt, wenn das Salzwasser ganz verdampft?"
           en: "Guess first: what remains when the salt water boils away completely?"
         options:
+          - text:
+              de: Ein weißer Stoff bleibt am Boden zurück.
+              en: A white substance stays at the bottom.
+            correct: true
+            info:
+              de: Schritt 4 zeigt es.
+              en: Step 4 shows it.
           - text:
               de: Nichts, denn das Salz ist vorher verschwunden.
               en: Nothing, because the salt vanished before.
@@ -40,13 +49,6 @@ blocks:
             info:
               de: "Idee: „Alles geht mit in die Luft.“ Schritt 4 prüft das."
               en: "Idea: “everything goes into the air”. Step 4 tests it."
-          - text:
-              de: Ein weißer Stoff bleibt am Boden zurück.
-              en: A white substance stays at the bottom.
-            correct: true
-            info:
-              de: Schritt 4 zeigt es.
-              en: Step 4 shows it.
         explanation:
           de: Der Versuch zeigt, was stimmt.
           en: The experiment shows what is right.
@@ -76,7 +78,7 @@ blocks:
               stand:
                 brenner: false
             - satz:
-                de: Weitere 30 g Salz werden eingerührt. Ein kleiner Rest liegt am Boden.
+                de: Weitere 30 g Kochsalz werden eingerührt. Ein kleiner Rest liegt am Boden.
                 en: Another 30 g of salt are stirred in. A little is left at the bottom.
               inhalt:
                 fluessig: 0.8
@@ -136,7 +138,7 @@ blocks:
             remains in the glass.
       - type: table
         caption:
-          de: "Ergebnisse: Salz in 100 mL Wasser"
+          de: "Ergebnisse: Kochsalz in 100 mL Wasser"
           en: "Results: salt in 100 mL of water"
         header:
           - de: Schritt
@@ -145,11 +147,11 @@ blocks:
             en: You see
         rowHeaders: true
         rows:
-          - - de: 10 g Salz
+          - - de: 10 g Kochsalz
               en: 10 g salt
             - de: klar
               en: clear
-          - - de: 40 g Salz
+          - - de: 40 g Kochsalz
               en: 40 g salt
             - de: Rest am Boden
               en: some left
@@ -165,7 +167,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Beim Verdampfen kommt das Salz zurück. Es war also die ganze Zeit da. Trotzdem passt nicht beliebig viel
+          de:
+            "Beim Verdampfen kommt das Kochsalz zurück. Es war also die ganze Zeit da. Trotzdem passt nicht beliebig viel
             Salz ins Wasser: Irgendwann bleibt ein Rest liegen."
           en: "When the water boils away the salt comes back. So it was there all the time. Still, the water cannot
             take any amount of salt: at some point some stays at the bottom."
@@ -213,7 +216,7 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Wie viel Salz löst sich in 200 mL Wasser?
+          de: Wie viel Kochsalz löst sich in 200 mL Wasser?
           en: How much salt dissolves in 200 mL of water?
       - type: example
         title:
@@ -280,6 +283,13 @@ blocks:
           en: "Tom says: “There is no salt left in clear salt water.” How do you check this in the lab?"
         options:
           - text:
+              de: Etwas davon verdampfen lassen und nachsehen, was bleibt.
+              en: Let some of it boil away and see what remains.
+            correct: true
+            info:
+              de: Das Wasser geht weg, Gelöstes bleibt.
+              en: The water leaves, what was dissolved stays.
+          - text:
               de: Einen Schluck probieren und auf den Geschmack achten.
               en: Take a sip and pay attention to the taste.
             correct: false
@@ -294,13 +304,6 @@ blocks:
               de: Gelöstes ist zu fein verteilt, um es zu sehen.
               en: Dissolved matter is too finely spread to be seen.
           - text:
-              de: Etwas davon verdampfen lassen und nachsehen, was bleibt.
-              en: Let some of it boil away and see what remains.
-            correct: true
-            info:
-              de: Das Wasser geht weg, Gelöstes bleibt.
-              en: The water leaves, what was dissolved stays.
-          - text:
               de: Das Glas stehen lassen und warten, bis es unten liegt.
               en: Leave the glass and wait until it lies at the bottom.
             correct: false
@@ -308,7 +311,7 @@ blocks:
               de: Gelöstes setzt sich nicht ab.
               en: Dissolved matter does not settle.
         explanation:
-          de: Was du nicht sehen kannst, holst du zurück, indem du das Lösemittel entfernst.
+          de: Was du nicht sehen kannst, holst du zurück, indem du das Wasser entfernst.
           en: What you cannot see you get back by removing the water.
       - type: generated
         id: rest-bleibt
@@ -371,8 +374,8 @@ blocks:
             en: Pour in solution
           - de: Brenner anzünden
             en: Light burner
-          - de: Heizen bis leer
-            en: Heat until dry
+          - de: Fast trocken heizen
+            en: Heat until nearly dry
           - de: Brenner aus
             en: Burner off
         explanation:

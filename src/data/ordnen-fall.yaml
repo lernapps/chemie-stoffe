@@ -24,10 +24,10 @@
     "nt": { "de": "Blei", "en": "Lead" },
     "nd": { "de": "Aluminium", "en": "Aluminium" },
     "nn": { "de": "Eisen", "en": "Iron" },
-    "o1": { "de": "Blei", "en": "Lead" },
-    "o2": { "de": "Eisen", "en": "Iron" },
-    "o3": { "de": "Aluminium", "en": "Aluminium" },
-    "o4": { "de": "Zink", "en": "Zinc" },
+    "o1": { "de": "Zink", "en": "Zinc" },
+    "o2": { "de": "Blei", "en": "Lead" },
+    "o3": { "de": "Eisen", "en": "Iron" },
+    "o4": { "de": "Aluminium", "en": "Aluminium" },
   }
 - {
     "hinweis":
@@ -39,10 +39,10 @@
     "nt": { "de": "Zink", "en": "Zinc" },
     "nd": { "de": "Silber", "en": "Silver" },
     "nn": { "de": "Magnesium", "en": "Magnesium" },
-    "o1": { "de": "Blei", "en": "Lead" },
-    "o2": { "de": "Magnesium", "en": "Magnesium" },
-    "o3": { "de": "Zink", "en": "Zinc" },
-    "o4": { "de": "Silber", "en": "Silver" },
+    "o1": { "de": "Magnesium", "en": "Magnesium" },
+    "o2": { "de": "Zink", "en": "Zinc" },
+    "o3": { "de": "Silber", "en": "Silver" },
+    "o4": { "de": "Blei", "en": "Lead" },
   }
 - {
     "hinweis":
@@ -54,8 +54,8 @@
     "nt": { "de": "Silber", "en": "Silver" },
     "nd": { "de": "Zink", "en": "Zinc" },
     "nn": { "de": "Blei", "en": "Lead" },
-    "o1": { "de": "Magnesium", "en": "Magnesium" },
-    "o2": { "de": "Silber", "en": "Silver" },
+    "o1": { "de": "Silber", "en": "Silver" },
+    "o2": { "de": "Magnesium", "en": "Magnesium" },
     "o3": { "de": "Zink", "en": "Zinc" },
     "o4": { "de": "Blei", "en": "Lead" },
   }
@@ -69,10 +69,10 @@
     "nt": { "de": "Eisen", "en": "Iron" },
     "nd": { "de": "Blei", "en": "Lead" },
     "nn": { "de": "Zinn", "en": "Tin" },
-    "o1": { "de": "Silber", "en": "Silver" },
-    "o2": { "de": "Eisen", "en": "Iron" },
-    "o3": { "de": "Zinn", "en": "Tin" },
-    "o4": { "de": "Blei", "en": "Lead" },
+    "o1": { "de": "Eisen", "en": "Iron" },
+    "o2": { "de": "Zinn", "en": "Tin" },
+    "o3": { "de": "Blei", "en": "Lead" },
+    "o4": { "de": "Silber", "en": "Silver" },
   }
 - {
     "hinweis":
@@ -85,8 +85,8 @@
     "nd": { "de": "Silber", "en": "Silver" },
     "nn": { "de": "Aluminium", "en": "Aluminium" },
     "o1": { "de": "Aluminium", "en": "Aluminium" },
-    "o2": { "de": "Blei", "en": "Lead" },
-    "o3": { "de": "Silber", "en": "Silver" },
+    "o2": { "de": "Silber", "en": "Silver" },
+    "o3": { "de": "Blei", "en": "Lead" },
     "o4": { "de": "Zinn", "en": "Tin" },
   }
 - {
@@ -114,8 +114,8 @@
     "nt": { "de": "Blei", "en": "Lead" },
     "nd": { "de": "Magnesium", "en": "Magnesium" },
     "nn": { "de": "Silber", "en": "Silver" },
-    "o1": { "de": "Blei", "en": "Lead" },
-    "o2": { "de": "Zinn", "en": "Tin" },
+    "o1": { "de": "Zinn", "en": "Tin" },
+    "o2": { "de": "Blei", "en": "Lead" },
     "o3": { "de": "Silber", "en": "Silver" },
     "o4": { "de": "Magnesium", "en": "Magnesium" },
   }
@@ -129,8 +129,8 @@
     "nt": { "de": "Blei", "en": "Lead" },
     "nd": { "de": "Aluminium", "en": "Aluminium" },
     "nn": { "de": "Eisen", "en": "Iron" },
-    "o1": { "de": "Eisen", "en": "Iron" },
-    "o2": { "de": "Zink", "en": "Zinc" },
+    "o1": { "de": "Zink", "en": "Zinc" },
+    "o2": { "de": "Eisen", "en": "Iron" },
     "o3": { "de": "Aluminium", "en": "Aluminium" },
     "o4": { "de": "Blei", "en": "Lead" },
   }
@@ -175,8 +175,8 @@
     "nd": { "de": "Zink", "en": "Zinc" },
     "nn": { "de": "Zinn", "en": "Tin" },
     "o1": { "de": "Zink", "en": "Zinc" },
-    "o2": { "de": "Aluminium", "en": "Aluminium" },
-    "o3": { "de": "Eisen", "en": "Iron" },
+    "o2": { "de": "Eisen", "en": "Iron" },
+    "o3": { "de": "Aluminium", "en": "Aluminium" },
     "o4": { "de": "Zinn", "en": "Tin" },
   }
 - {
@@ -191,8 +191,8 @@
     "nn": { "de": "Zinn", "en": "Tin" },
     "o1": { "de": "Zink", "en": "Zinc" },
     "o2": { "de": "Zinn", "en": "Tin" },
-    "o3": { "de": "Silber", "en": "Silver" },
-    "o4": { "de": "Aluminium", "en": "Aluminium" },
+    "o3": { "de": "Aluminium", "en": "Aluminium" },
+    "o4": { "de": "Silber", "en": "Silver" },
   }
 - {
     "hinweis":
@@ -204,8 +204,8 @@
     "nt": { "de": "Eisen", "en": "Iron" },
     "nd": { "de": "Zink", "en": "Zinc" },
     "nn": { "de": "Blei", "en": "Lead" },
-    "o1": { "de": "Blei", "en": "Lead" },
-    "o2": { "de": "Magnesium", "en": "Magnesium" },
+    "o1": { "de": "Magnesium", "en": "Magnesium" },
+    "o2": { "de": "Blei", "en": "Lead" },
     "o3": { "de": "Zink", "en": "Zinc" },
     "o4": { "de": "Eisen", "en": "Iron" },
   }

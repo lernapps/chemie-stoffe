@@ -319,6 +319,11 @@
                   },
                   { "left": { "de": "Eisen", "en": "Iron" }, "right": { "de": "Element", "en": "Element" } },
                 ],
+              "hint":
+                {
+                  "de": "Frage zuerst: Ist es ein Stoff oder mehrere? Bei einem Stoff: Kann man ihn zerlegen?",
+                  "en": "First ask: is it one substance or several? If one: can it be split up?",
+                },
               "explanation":
                 {
                   "de": "Erst rein oder gemischt, dann zerlegbar oder nicht.",
@@ -350,6 +355,15 @@
                   },
                   {
                     "text":
+                      {
+                        "de": "Weil Zucker vorher in Wasser gelöst war",
+                        "en": "Because sugar was dissolved in water first",
+                      },
+                    "correct": false,
+                    "info": { "de": "Der Zucker lag trocken im Glas.", "en": "The sugar lay dry in the tube." },
+                  },
+                  {
+                    "text":
                       { "de": "Weil aus Zucker neue Stoffe entstehen", "en": "Because new substances form from sugar" },
                     "correct": true,
                     "info":
@@ -357,15 +371,6 @@
                         "de": "Kohlenstoff und Wasser haben andere Eigenschaften als Zucker.",
                         "en": "Carbon and water have other properties than sugar.",
                       },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Weil Zucker vorher in Wasser gelöst war",
-                        "en": "Because sugar was dissolved in water first",
-                      },
-                    "correct": false,
-                    "info": { "de": "Der Zucker lag trocken im Glas.", "en": "The sugar lay dry in the tube." },
                   },
                   {
                     "text":
@@ -453,19 +458,6 @@
                 [
                   {
                     "text":
-                      {
-                        "de": "Nein, Wasser ist ein neuer Stoff mit eigenen Eigenschaften.",
-                        "en": "No, water is a new substance with its own properties.",
-                      },
-                    "correct": true,
-                    "info":
-                      {
-                        "de": "Zum Zerlegen braucht es ein chemisches Verfahren, kein Trennen.",
-                        "en": "Splitting needs a chemical method, not mere separating.",
-                      },
-                  },
-                  {
-                    "text":
                       { "de": "Ja, weil zwei Stoffe darin stecken.", "en": "Yes, because two substances are in it." },
                     "correct": false,
                     "info":
@@ -485,6 +477,19 @@
                       {
                         "de": "Ein Filter trennt nur ungelöste Körnchen, er zerlegt keine Verbindung.",
                         "en": "A filter only separates undissolved grains, it splits no compound.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Nein, Wasser ist ein neuer Stoff mit eigenen Eigenschaften.",
+                        "en": "No, water is a new substance with its own properties.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Zum Zerlegen braucht es ein chemisches Verfahren, kein Trennen.",
+                        "en": "Splitting needs a chemical method, not mere separating.",
                       },
                   },
                 ],

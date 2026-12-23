@@ -33,6 +33,13 @@ blocks:
             ice?"
         options:
           - text:
+              de: Es bleibt eine Zeit lang gleich.
+              en: It stays the same for a while.
+            correct: true
+            info:
+              de: Schritt 2 und 3 zeigen es.
+              en: Steps 2 and 3 show it.
+          - text:
               de: Es steigt gleichmäßig weiter.
               en: It keeps rising steadily.
             correct: false
@@ -46,13 +53,6 @@ blocks:
             info:
               de: "Idee: „Eis macht beim Schmelzen kälter.“ Schritt 3 prüft das."
               en: "Idea: “melting ice cools things down”. Step 3 tests it."
-          - text:
-              de: Es bleibt eine Zeit lang gleich.
-              en: It stays the same for a while.
-            correct: true
-            info:
-              de: Schritt 2 und 3 zeigen es.
-              en: Steps 2 and 3 show it.
         explanation:
           de: Der Versuch zeigt, was stimmt.
           en: The experiment shows what is right.
@@ -240,7 +240,7 @@ blocks:
         text:
           de:
             "Die Wärme geht an einem Haltepunkt in den **Übergang**: in das Schmelzen oder in das Sieden. Erst wenn der
-            Übergang fertig ist, steigt die Temperatur wieder. Beim Sieden fertig heißt: Alles ist Dampf."
+            Übergang fertig ist, steigt die Temperatur wieder. Beim Sieden ist der Übergang fertig, wenn alles Dampf ist."
           en:
             "At a plateau the heat goes into the **change of state**: into melting or into boiling. Only when the change
             is finished does the temperature rise again. For boiling, finished means: everything is vapour."
@@ -533,13 +533,6 @@ blocks:
               de: Der Brenner ist an. Danach steigt die Temperatur ja weiter.
               en: The burner is on. Afterwards the temperature does rise.
           - text:
-              de: "In das Schmelzen: Aus festem Wasser wird flüssiges."
-              en: "Into melting: solid water turns into liquid water."
-            correct: true
-            info:
-              de: Am Haltepunkt läuft ein Übergang.
-              en: At a plateau a change of state is going on.
-          - text:
               de: In das Thermometer, das deshalb stehen bleibt.
               en: Into the thermometer, which therefore stops.
             correct: false
@@ -553,6 +546,13 @@ blocks:
             info:
               de: Gesiedet wird erst bei 100 °C, siehe Messwerte.
               en: Boiling only happens at 100 °C, see the readings.
+          - text:
+              de: "In das Schmelzen: Aus festem Wasser wird flüssiges."
+              en: "Into melting: solid water turns into liquid water."
+            correct: true
+            info:
+              de: Am Haltepunkt läuft ein Übergang.
+              en: At a plateau a change of state is going on.
         explanation:
           de: Solange der Übergang läuft, steigt die Temperatur nicht.
           en: While the change of state goes on, the temperature does not rise.
@@ -570,19 +570,19 @@ blocks:
             the water?
         options:
           - text:
-              de: Es wird heißer als beim kleinen Feuer, deshalb gart alles schneller.
-              en: It gets hotter than on a low flame, so food cooks faster.
-            correct: false
-            info:
-              de: Auch nach langem Sieden zeigt das Thermometer denselben Wert.
-              en: Even after long boiling the thermometer shows the same value.
-          - text:
               de: Es siedet heftiger und wird schneller weniger, aber nicht heißer.
               en: It boils harder and runs low sooner, but gets no hotter.
             correct: true
             info:
               de: Die zusätzliche Wärme geht in den Übergang.
               en: The extra heat goes into the change of state.
+          - text:
+              de: Es wird heißer als beim kleinen Feuer, deshalb gart alles schneller.
+              en: It gets hotter than on a low flame, so food cooks faster.
+            correct: false
+            info:
+              de: Auch nach langem Sieden zeigt das Thermometer denselben Wert.
+              en: Even after long boiling the thermometer shows the same value.
           - text:
               de: Es bleibt gleich viel und wird nur ein wenig heißer.
               en: The amount stays the same and it gets a little hotter.
