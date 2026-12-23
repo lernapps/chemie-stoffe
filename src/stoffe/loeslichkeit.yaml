@@ -1,11 +1,272 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: &id001
+title:
   de: Löslichkeit in Wasser
   en: Solubility in water
-description: *id001
+description:
+  de: "Gelöst heißt nicht weg: Wie viel Stoff sich in Wasser löst und wie du ihn zurückholst."
+  en: "Dissolved does not mean gone: how much dissolves in water and how to get it back."
 competencies:
   - loeslichkeit
 blocks:
+  - type: section
+    id: warum
+    title:
+      de: Ist das Salz weg?
+      en: Is the salt gone?
+    blocks:
+      - type: text
+        text:
+          de: "Du rührst Kochsalz in Wasser, bis nichts mehr zu sehen ist. **Gelöst** heißt: Der Stoff ist noch da,
+            aber so fein verteilt, dass die Flüssigkeit klar bleibt. Stimmt das?"
+          en: "You stir table salt into water until nothing can be seen. **Dissolved** means: the substance is still
+            there, spread so finely that the liquid stays clear. Is that true?"
+      - type: single-choice
+        id: vermuten-eindampfen
+        text:
+          de: "Vermute zuerst: Was bleibt, wenn das Salzwasser ganz verdampft?"
+          en: "Guess first: what remains when the salt water boils away completely?"
+        options:
+          - text:
+              de: Nichts, denn das Salz ist vorher verschwunden.
+              en: Nothing, because the salt vanished before.
+            correct: false
+            info:
+              de: "Idee: „Unsichtbar heißt weg.“ Schritt 4 prüft das."
+              en: "Idea: “invisible means gone”. Step 4 tests it."
+          - text:
+              de: Nichts, denn das Salz verdampft mit dem Wasser.
+              en: Nothing, because the salt boils away with the water.
+            correct: false
+            info:
+              de: "Idee: „Alles geht mit in die Luft.“ Schritt 4 prüft das."
+              en: "Idea: “everything goes into the air”. Step 4 tests it."
+          - text:
+              de: Ein weißer Stoff bleibt am Boden zurück.
+              en: A white substance stays at the bottom.
+            correct: true
+            info:
+              de: Schritt 4 zeigt es.
+              en: Step 4 shows it.
+        explanation:
+          de: Der Versuch zeigt, was stimmt.
+          en: The experiment shows what is right.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete:
+            - brenner
+          sicherheit:
+            - schutzbrille
+          schritte:
+            - satz:
+                de: Im Becherglas sind 100 mL destilliertes Wasser.
+                en: The beaker holds 100 mL of distilled water.
+              inhalt:
+                fluessig: 0.8
+                farbe: wasser
+              stand:
+                brenner: false
+            - satz:
+                de: 10 g Kochsalz werden eingerührt. Die Flüssigkeit ist klar.
+                en: 10 g of table salt are stirred in. The liquid is clear.
+              inhalt:
+                fluessig: 0.8
+                farbe: wasser
+              stand:
+                brenner: false
+            - satz:
+                de: Weitere 30 g Salz werden eingerührt. Ein kleiner Rest liegt am Boden.
+                en: Another 30 g of salt are stirred in. A little is left at the bottom.
+              inhalt:
+                fluessig: 0.8
+                farbe: wasser
+                feststoff: weiss
+              stand:
+                brenner: false
+            - satz:
+                de: Der Brenner ist an. Im Wasser steigen Blasen auf.
+                en: The burner is on. Bubbles rise in the water.
+              inhalt:
+                fluessig: 0.5
+                farbe: wasser
+                blasen: true
+                feststoff: weiss
+              stand:
+                brenner: true
+            - satz:
+                de: Das Wasser ist verdampft. Am Boden liegt weißer Stoff.
+                en: The water has boiled away. A white substance lies at the bottom.
+              inhalt:
+                feststoff: weiss
+              stand:
+                brenner: false
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            brennerAn:
+              de: Brenner an
+              en: Burner on
+            brennerAus:
+              de: Brenner aus
+              en: Burner off
+        nojs:
+          de:
+            100 mL Wasser. 10 g Salz lösen sich ganz. Von 40 g bleibt ein Rest liegen. Nach dem Verdampfen liegt weißer
+            Stoff im Glas.
+          en:
+            100 mL of water. 10 g of salt dissolve completely. Of 40 g some is left. After boiling away a white substance
+            remains in the glass.
+      - type: table
+        caption:
+          de: "Ergebnisse: Salz in 100 mL Wasser"
+          en: "Results: salt in 100 mL of water"
+        header:
+          - de: Schritt
+            en: Step
+          - de: Man sieht
+            en: You see
+        rowHeaders: true
+        rows:
+          - - de: 10 g Salz
+              en: 10 g salt
+            - de: klar
+              en: clear
+          - - de: 40 g Salz
+              en: 40 g salt
+            - de: Rest am Boden
+              en: some left
+          - - de: Verdampft
+              en: Boiled away
+            - de: weißer Rest
+              en: white solid
+  - type: section
+    id: regel
+    title:
+      de: Wie viel löst sich?
+      en: How much dissolves?
+    blocks:
+      - type: text
+        text:
+          de: "Beim Verdampfen kommt das Salz zurück. Es war also die ganze Zeit da. Trotzdem passt nicht beliebig viel
+            Salz ins Wasser: Irgendwann bleibt ein Rest liegen."
+          en: "When the water boils away the salt comes back. So it was there all the time. Still, the water cannot
+            take any amount of salt: at some point some stays at the bottom."
+      - type: definition
+        term:
+          de: Löslichkeit
+          en: Solubility
+        explanation:
+          de: Die Löslichkeit sagt, wie viel Gramm eines Stoffs sich höchstens in einer Menge Wasser lösen, zum Beispiel
+            in 100 mL bei 20 °C.
+          en: Solubility tells how many grams of a substance dissolve at most in an amount of water, for example in
+            100 mL at 20 °C.
+      - type: table
+        caption:
+          de: Löslichkeit in 100 mL Wasser bei 20 °C
+          en: Solubility in 100 mL of water at 20 °C
+        header:
+          - de: Stoff
+            en: Substance
+          - de: Höchstens etwa
+            en: At most about
+        rowHeaders: true
+        rows:
+          - - de: Kochsalz
+              en: Table salt
+            - de: 36 g
+              en: 36 g
+          - - de: Zucker
+              en: Sugar
+            - de: 200 g
+              en: 200 g
+          - - de: Gips
+              en: Gypsum
+            - de: 0,2 g
+              en: 0.2 g
+      - type: text
+        text:
+          de: "Sand löst sich nicht: Er bleibt liegen, und die Flüssigkeit darüber bleibt ohne Sand."
+          en: "Sand does not dissolve: it stays at the bottom, and the liquid above holds none of it."
+  - type: section
+    id: beispiel
+    title:
+      de: Doppelt so viel Wasser
+      en: Twice as much water
+    blocks:
+      - type: text
+        text:
+          de: Wie viel Salz löst sich in 200 mL Wasser?
+          en: How much salt dissolves in 200 mL of water?
+      - type: example
+        title:
+          de: Rechnen
+          en: Working it out
+        blocks:
+          - type: text
+            text:
+              de:
+                200 mL sind zweimal 100 mL. Deshalb lösen sich höchstens zweimal 36 g, also 72 g. Gibst du 90 g hinein,
+                bleiben 18 g liegen.
+              en: 200 mL is twice 100 mL. So at most twice 36 g dissolve, that is 72 g. If you put in 90 g, 18 g stay
+                at the bottom.
+      - type: table
+        caption:
+          de: "Steckbrief: Löst sich der Stoff?"
+          en: "Fact file: does the substance dissolve?"
+        header:
+          - de: Eigenschaft
+            en: Property
+          - de: Kochsalz
+            en: Salt
+          - de: Zucker
+            en: Sugar
+        rowHeaders: true
+        rows:
+          - - de: In Wasser?
+              en: In water?
+            - de: ja
+              en: "yes"
+            - de: ja
+              en: "yes"
+          - - de: Höchstens
+              en: At most
+            - de: 36 g
+              en: 36 g
+            - de: 200 g
+              en: 200 g
+      - type: text
+        text:
+          de: Die Werte gelten für 100 mL Wasser bei 20 °C. Gips löst sich nur sehr wenig.
+          en: The values are for 100 mL of water at 20 °C. Gypsum dissolves only very little.
+      - type: note
+        title:
+          de: "Gefahr: Eindampfen"
+          en: "Danger: boiling away"
+        blocks:
+          - type: text
+            text:
+              de: Beim Eindampfen spritzt es. Dampfe nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille ein.
+                Baue den Versuch nicht zu Hause nach.
+              en: Boiling away can spatter. Do it only in class with your teacher and wearing goggles. Do not copy it
+                at home.
   - type: section
     id: uebung
     title:
@@ -13,25 +274,150 @@ blocks:
       en: Practice
     blocks:
       - type: single-choice
-        id: platzhalter
+        id: salz-weg
         text:
-          de: Diese Seite ist im Aufbau. Was stimmt?
-          en: This page is under construction. What is true?
-        explanation:
-          de: Platzhalter, wird ersetzt.
-          en: Placeholder, will be replaced.
+          de: "Tom sagt: „Im klaren Salzwasser ist kein Salz mehr.“ Wie prüfst du das im Labor?"
+          en: "Tom says: “There is no salt left in clear salt water.” How do you check this in the lab?"
         options:
           - text:
-              de: Die Seite ist im Aufbau.
-              en: The page is under construction.
-            correct: true
-            info:
-              de: Richtig, der Inhalt folgt.
-              en: Right, the content follows.
-          - text:
-              de: Die Seite ist fertig.
-              en: The page is finished.
+              de: Einen Schluck probieren und auf den Geschmack achten.
+              en: Take a sip and pay attention to the taste.
             correct: false
             info:
-              de: Nein, hier fehlt noch der Inhalt.
-              en: No, the content is still missing.
+              de: Im Labor wird nichts probiert.
+              en: Nothing is ever tasted in the lab.
+          - text:
+              de: Das Glas gegen das Licht halten und genau hinsehen.
+              en: Hold the glass against the light and look closely.
+            correct: false
+            info:
+              de: Gelöstes ist zu fein verteilt, um es zu sehen.
+              en: Dissolved matter is too finely spread to be seen.
+          - text:
+              de: Etwas davon verdampfen lassen und nachsehen, was bleibt.
+              en: Let some of it boil away and see what remains.
+            correct: true
+            info:
+              de: Das Wasser geht weg, Gelöstes bleibt.
+              en: The water leaves, what was dissolved stays.
+          - text:
+              de: Das Glas stehen lassen und warten, bis es unten liegt.
+              en: Leave the glass and wait until it lies at the bottom.
+            correct: false
+            info:
+              de: Gelöstes setzt sich nicht ab.
+              en: Dissolved matter does not settle.
+        explanation:
+          de: Was du nicht sehen kannst, holst du zurück, indem du das Lösemittel entfernst.
+          en: What you cannot see you get back by removing the water.
+      - type: generated
+        id: rest-bleibt
+        given:
+          v:
+            oneOf:
+              - 200
+              - 300
+          m:
+            int:
+              - 110
+              - 220
+            step: 2
+        where:
+          - m != 72 * v / 100
+        task:
+          text:
+            de: Du rührst {{m}} g Kochsalz in {{v}} mL Wasser bei 20 °C, bis sich nichts mehr ändert. Wie viele Gramm
+              bleiben liegen?
+            en: You stir {{m}} g of table salt into {{v}} mL of water at 20 °C until nothing changes. How many grams
+              are left at the bottom?
+        answer:
+          value: m - 36 * v / 100
+          compare:
+            number:
+              format: integer
+              unit:
+                de: g
+                en: g
+        mistakes:
+          - value: m
+            message:
+              de: Ein Teil des Salzes löst sich. Wie viel passt in {{v}} mL?
+              en: Part of the salt dissolves. How much fits into {{v}} mL?
+          - value: 36 * v / 100
+            message:
+              de: Das ist der gelöste Teil. Gefragt ist der Rest.
+              en: That is the dissolved part. The question asks for the rest.
+          - value: m - 36
+            message:
+              de: 36 g gelten für 100 mL, du hast aber {{v}} mL.
+              en: 36 g is for 100 mL, but you have {{v}} mL.
+        hint:
+          de: Wie oft passen 100 mL in {{v}} mL?
+          en: How many times does 100 mL fit into {{v}} mL?
+        steps:
+          - de: In 100 mL lösen sich etwa 36 g. Nimm das so oft, wie 100 mL in {{v}} mL passen.
+            en: About 36 g dissolve in 100 mL. Take this as many times as 100 mL fits into {{v}} mL.
+          - de: Von {{m}} g bleibt dann {{answer}} g übrig.
+            en: Of {{m}} g, {{answer}} g are then left.
+      - type: ordering
+        id: eindampfen-schritte
+        text:
+          de: Du willst das Salz aus Salzwasser zurückholen. Ordne die Schritte.
+          en: You want to get the salt back out of salt water. Put the steps in order.
+        items:
+          - de: Brille aufsetzen
+            en: Put on goggles
+          - de: Lösung ins Gefäß
+            en: Pour in solution
+          - de: Brenner anzünden
+            en: Light burner
+          - de: Heizen bis leer
+            en: Heat until dry
+          - de: Brenner aus
+            en: Burner off
+        explanation:
+          de: Erst schützen, dann aufbauen, dann heizen.
+          en: Protect first, then set up, then heat.
+        hint:
+          de: Was brauchst du, bevor eine Flamme brennt?
+          en: What do you need before a flame burns?
+      - type: multiple-choice
+        id: beobachtung-loesen
+        text:
+          de: Du rührst drei unbekannte Stoffe in Wasser. Welche Beobachtungen zeigen, dass sich etwas gelöst hat?
+          en: You stir three unknown substances into water. Which observations show that something dissolved?
+        options:
+          - text:
+              de: Die Flüssigkeit ist trüb, und später liegt alles am Boden.
+              en: The liquid is cloudy and later everything lies at the bottom.
+            correct: false
+            info:
+              de: "Trüb heißt: Körnchen schweben. Absetzen zeigt, dass nichts fein verteilt blieb."
+              en: Cloudy means grains float. Settling shows nothing stayed finely spread.
+          - text:
+              de: Die Flüssigkeit ist klar, und kein Korn ist zu sehen.
+              en: The liquid is clear and no grain can be seen.
+            correct: true
+            info:
+              de: So sieht Gelöstes aus.
+              en: That is what dissolved matter looks like.
+          - text:
+              de: Ein Rest liegt unten, doch beim Verdampfen der klaren Flüssigkeit bleibt Stoff.
+              en: Some lies at the bottom, yet the clear liquid leaves a solid when boiled away.
+            correct: true
+            info:
+              de: Ein Teil hat sich gelöst, der Rest nicht.
+              en: Part dissolved, the rest did not.
+          - text:
+              de: Alles bleibt liegen, und die klare Flüssigkeit hinterlässt nichts.
+              en: Everything stays at the bottom and the clear liquid leaves nothing.
+            correct: false
+            info:
+              de: "Nichts im Rest nach dem Verdampfen: nichts war gelöst."
+              en: "Nothing left after boiling: nothing was dissolved."
+        explanation:
+          de: Gelöstes ist unsichtbar, lässt sich aber zurückholen.
+          en: Dissolved matter is invisible but can be recovered.
+        hint:
+          de: Etwas fehlt. Kann auch ein Teil gelöst sein, wenn unten noch etwas liegt?
+          en: Something is missing. Can part be dissolved even if something lies at the bottom?

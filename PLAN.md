@@ -75,6 +75,15 @@ Sicherheit, Belege, Ablauf:
 - Chlorbildung bei Gleichspannung in Salzwasser, Zuckerlösung und Gips mit Zucker: Grundwissen, nicht an SDB/RiSU geprüft.
 - Abgleich der Versuche (auch der Demo C-02) mit Sicherheitsdatenblatt, ECHA oder RiSU.
 
+Kapitel `stoffe` (Seiten sicherheit, stoffeigenschaften, loeslichkeit, gasnachweise):
+
+- Belege: RiSU 2023 I-2, I-3.10, II-1.5.2, II-1.6.1, II-1.9, II-2.2.2 (Laborregeln, Knallgas); SDB wie im Werkzeugplan
+  (Ethanol, Sauerstoff, Kalkwasser); Wasserstoff: Linde, Version 1.3, 07.06.2022 (H220, H280),
+  https://produkte.linde-gas.at/sdb_konform/H2_10021694DE.pdf. Stoffwerte, Glimmspan- und Kalkwasserprobe: Wikipedia.
+- Ungeprüft: Gefahren beim Eindampfen und bei Kohlenstoffdioxid (kein SDB geöffnet); Versuchsbilder (Mengen 10 g und 40 g
+  Salz, Rest am Boden, „Plopp“) nicht nachgemessen; Laborszene und Zeichen-Zuordnung ohne Lernenden-Prüfung.
+- Komponente (Meldung): `inhalt.name` überdeckt in `VersuchAnzeige` den Brenner; bei Brenner steht deshalb kein Name.
+
 ## Befehle
 
 ```sh

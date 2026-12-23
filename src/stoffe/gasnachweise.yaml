@@ -1,11 +1,381 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: &id001
+title:
   de: Gase nachweisen
   en: Testing for gases
-description: *id001
+description:
+  de: "Glimmspan-, Kalkwasser- und Knallgasprobe: So unterscheidest du drei farblose Gase."
+  en: "Glowing splint, limewater and squeaky pop: how to tell three colourless gases apart."
 competencies:
   - gasnachweise
 blocks:
+  - type: section
+    id: warum
+    title:
+      de: Was steckt im Glas?
+      en: What is in the jar?
+    blocks:
+      - type: text
+        text:
+          de: Drei Gase stehen in drei Gläsern. Alle sind farblos. Du kannst sie nicht ansehen, aber du kannst prüfen,
+            was sie tun. Das heißt **Nachweis**.
+          en: Three gases stand in three jars. All are colourless. You cannot see them, but you can test what they do.
+            This is called a **test**.
+      - type: single-choice
+        id: vermuten-gase
+        text:
+          de: "Vermute zuerst: Womit unterscheidest du die drei Gase?"
+          en: "Guess first: how can you tell the three gases apart?"
+        options:
+          - text:
+              de: Mit der Farbe, wenn du lange genug hinschaust.
+              en: By colour, if you look long enough.
+            correct: false
+            info:
+              de: "Idee: „Irgendeine Farbe hat jedes Gas.“ Alle drei Versuche zeigen farblose Gase."
+              en: "Idea: “every gas has some colour”. All three experiments use colourless gases."
+          - text:
+              de: Mit dem Gewicht, wenn du die Gläser wiegst.
+              en: By weight, if you weigh the jars.
+            correct: false
+            info:
+              de: "Idee: „Schweres lässt sich leicht unterscheiden.“ Der Versuch nimmt andere Proben."
+              en: "Idea: “weight sorts things easily”. The experiment uses other tests."
+          - text:
+              de: Mit dem, was jedes Gas mit Feuer oder Kalkwasser tut.
+              en: By what each gas does with fire or limewater.
+            correct: true
+            info:
+              de: Die drei Versuche zeigen es.
+              en: The three experiments show it.
+        explanation:
+          de: Die Versuche zeigen, was stimmt.
+          en: The experiments show what is right.
+      - type: text
+        text:
+          de: "**Gas A:** Glimmspanprobe. Ein **Glimmspan** ist ein Holzspan, der nur noch glimmt."
+          en: "**Gas A:** glowing splint test. A **splint** is a thin piece of wood that only glows."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete:
+            - glimmspan
+          sicherheit:
+            - schutzbrille
+          schritte:
+            - satz:
+                de: Ein Holzspan glimmt. Er hängt über einem Glas mit farblosem Gas.
+                en: A wooden splint glows. It hangs above a tube of colourless gas.
+              inhalt:
+                name:
+                  de: Gas A
+                  en: Gas A
+              stand:
+                span: glimmt
+                spanOben: true
+            - satz:
+                de: Der Span ist im Glas. Er flammt hell auf.
+                en: The splint is inside the tube. It bursts into flame.
+              inhalt:
+                name:
+                  de: Gas A
+                  en: Gas A
+              stand:
+                span: flammt
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            spanGlimmt:
+              de: Span glimmt
+              en: Splint glows
+            spanFlammt:
+              de: Span flammt
+              en: Splint flames
+        nojs:
+          de: Ein glimmender Span wird in das Gas A gehalten und flammt hell auf.
+          en: A glowing splint is held in gas A and bursts into flame.
+      - type: text
+        text:
+          de: "**Gas B:** Kalkwasserprobe. **Kalkwasser** ist eine klare Flüssigkeit, in der etwas Kalk gelöst ist.
+            Sie ist ätzend."
+          en: "**Gas B:** limewater test. **Limewater** is a clear liquid with a little lime dissolved in it. It is
+            corrosive."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete:
+            - kalkwasser
+          sicherheit:
+            - schutzbrille
+            - handschuhe
+            - ghs05
+          schritte:
+            - satz:
+                de: Im Reagenzglas ist klares Kalkwasser.
+                en: There is clear limewater in the test tube.
+              inhalt:
+                fluessig: 0.6
+                name:
+                  de: Kalkwasser
+                  en: Limewater
+              stand:
+                gas: false
+            - satz:
+                de: Farbloses Gas B strömt durch das Rohr. Das Kalkwasser wird trüb.
+                en: Colourless gas B flows through the tube. The limewater turns cloudy.
+              inhalt:
+                fluessig: 0.6
+                trueb: true
+                name:
+                  de: Gas B
+                  en: Gas B
+              stand:
+                gas: true
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+              handschuhe:
+                de: Schutzhandschuhe tragen
+                en: Wear protective gloves
+              ghs05:
+                de: ätzend
+                en: corrosive
+            kalkwasser:
+              de: Kalkwasser
+              en: Limewater
+            gas:
+              de: Gas
+              en: Gas
+            klar:
+              de: klar
+              en: clear
+            trueb:
+              de: trüb
+              en: cloudy
+        nojs:
+          de: Gas B strömt durch klares Kalkwasser. Es wird trüb.
+          en: Gas B flows through clear limewater. It turns cloudy.
+      - type: text
+        text:
+          de: "**Gas C:** Knallgasprobe. Sie ist gefährlich, deshalb siehst du sie hier nur an."
+          en: "**Gas C:** squeaky pop test. It is dangerous, so you only watch it here."
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: reagenzglas
+          geraete:
+            - brenner
+            - knallgas
+          sicherheit:
+            - schutzbrille
+            - ghs02
+          schritte:
+            - satz:
+                de: Ein Glas mit farblosem Gas C zeigt mit der Öffnung nach unten.
+                en: A tube of colourless gas C points its mouth downwards.
+              inhalt: {}
+              stand:
+                brenner: false
+            - satz:
+                de: Die Öffnung kommt an die Flamme. Du hörst ein Plopp.
+                en: The mouth meets the flame. You hear a pop.
+              inhalt: {}
+              stand:
+                brenner: true
+                knall: true
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+              ghs02:
+                de: entzündbar
+                en: flammable
+            brennerAn:
+              de: Flamme
+              en: Flame
+            brennerAus:
+              de: Flamme aus
+              en: Flame off
+            knall:
+              de: Plopp!
+              en: Pop!
+        nojs:
+          de: Ein Glas mit Gas C wird mit der Öffnung nach unten an eine Flamme gehalten. Man hört ein Plopp.
+          en: A tube of gas C is held mouth down to a flame. You hear a pop.
+      - type: table
+        caption:
+          de: "Ergebnisse: Was tun die Gase?"
+          en: "Results: what do the gases do?"
+        header:
+          - de: Probe
+            en: Test
+          - de: Man merkt
+            en: You notice
+        rowHeaders: true
+        rows:
+          - - de: Glimmspan im Gas A
+              en: Splint in gas A
+            - de: Span flammt auf
+              en: splint flares up
+          - - de: Gas B in Kalkwasser
+              en: Gas B in limewater
+            - de: wird trüb
+              en: turns cloudy
+          - - de: Gas C an Flamme
+              en: Gas C at flame
+            - de: Plopp
+              en: pop
+  - type: section
+    id: regel
+    title:
+      de: Drei Gase, drei Zeichen
+      en: Three gases, three signs
+    blocks:
+      - type: text
+        text:
+          de:
+            Jede Probe zeigt ein anderes Gas an, weil jedes Gas etwas anderes tut. Die Flamme allein sagt nicht, welches
+            Gas es ist. Entscheidend ist, was passiert.
+          en: Each test points to a different gas because each gas does something else. A flame alone does not tell
+            which gas it is. What happens decides.
+      - type: table
+        caption:
+          de: Welches Zeichen steht für welches Gas?
+          en: Which sign stands for which gas?
+        header:
+          - de: Zeichen
+            en: Sign
+          - de: Gas
+            en: Gas
+        rowHeaders: true
+        rows:
+          - - de: Glimmspan flammt auf
+              en: Splint flares up
+            - de: Sauerstoff
+              en: oxygen
+          - - de: Kalkwasser wird trüb
+              en: Limewater turns cloudy
+            - de: Kohlenstoffdioxid
+              en: carbon dioxide
+          - - de: Plopp an der Flamme
+              en: Pop at the flame
+            - de: Wasserstoff
+              en: hydrogen
+      - type: note
+        title:
+          de: "Gefahr: Gase"
+          en: "Danger: gases"
+        blocks:
+          - type: text
+            text:
+              de: Sauerstoff lässt Feuer stärker brennen. Wasserstoff ist extrem entzündbar. Kalkwasser reizt die Haut
+                und kann die Augen schwer schädigen. Diese Proben macht nur die Lehrkraft oder ihr gemeinsam unter Aufsicht.
+                Baue sie nie zu Hause nach.
+              en: Oxygen makes fires burn harder. Hydrogen is extremely flammable. Limewater irritates the skin and can
+                seriously damage the eyes. Only your teacher does these tests, or you do them under supervision. Never
+                copy them at home.
+  - type: section
+    id: beispiel
+    title:
+      de: Der Steckbrief wächst
+      en: The fact file grows
+    blocks:
+      - type: text
+        text:
+          de: Auch Gase bekommen einen Steckbrief. Welche Eigenschaft steht bei ihnen?
+          en: Gases get fact files too. Which property do they have there?
+      - type: table
+        caption:
+          de: "Rückblick: Steckbrief zweier Feststoffe"
+          en: "Looking back: fact file of two solids"
+        header:
+          - de: Eigenschaft
+            en: Property
+          - de: Kochsalz
+            en: Salt
+          - de: Zucker
+            en: Sugar
+        rowHeaders: true
+        rows:
+          - - de: Aussehen
+              en: Looks
+            - de: weiß
+              en: white
+            - de: weiß
+              en: white
+          - - de: Strom in Wasser?
+              en: Current in water?
+            - de: ja
+              en: "yes"
+            - de: nein
+              en: "no"
+          - - de: In 100 mL
+              en: In 100 mL
+            - de: 36 g
+              en: 36 g
+            - de: 200 g
+              en: 200 g
+          - - de: Dichte
+              en: Density
+            - de: 2,16 g/cm³
+              en: 2.16 g/cm³
+            - de: 1,57 g/cm³
+              en: 1.57 g/cm³
+      - type: text
+        text:
+          de: Bei Gasen hilft das Aussehen nicht. Dort schreibst du den **Nachweis** auf.
+          en: With gases looks do not help. There you write down the **test**.
   - type: section
     id: uebung
     title:
@@ -13,25 +383,128 @@ blocks:
       en: Practice
     blocks:
       - type: single-choice
-        id: platzhalter
+        id: probe-waehlen
         text:
-          de: Diese Seite ist im Aufbau. Was stimmt?
-          en: This page is under construction. What is true?
-        explanation:
-          de: Platzhalter, wird ersetzt.
-          en: Placeholder, will be replaced.
+          de: In einer Flasche Sprudel steigen Bläschen auf. Du vermutest Kohlenstoffdioxid. Welche Probe?
+          en: Bubbles rise in a bottle of fizzy water. You suspect carbon dioxide. Which test?
         options:
           - text:
-              de: Die Seite ist im Aufbau.
-              en: The page is under construction.
-            correct: true
-            info:
-              de: Richtig, der Inhalt folgt.
-              en: Right, the content follows.
-          - text:
-              de: Die Seite ist fertig.
-              en: The page is finished.
+              de: Das Gas an eine Flamme halten und auf ein Plopp horchen.
+              en: Hold the gas to a flame and listen for a pop.
             correct: false
             info:
-              de: Nein, hier fehlt noch der Inhalt.
-              en: No, the content is still missing.
+              de: Diese Probe sucht ein anderes Gas.
+              en: This test looks for another gas.
+          - text:
+              de: Das Gas durch Kalkwasser leiten und auf Trübung achten.
+              en: Pass the gas through limewater and watch for cloudiness.
+            correct: true
+            info:
+              de: Trübung ist das Zeichen für Kohlenstoffdioxid.
+              en: Cloudiness is the sign for carbon dioxide.
+          - text:
+              de: Einen Glimmspan hineinhalten und auf ein Aufflammen achten.
+              en: Put in a glowing splint and watch for a flare.
+            correct: false
+            info:
+              de: Ein Aufflammen zeigt viel von einem anderen Gas.
+              en: A flare shows a lot of a different gas.
+          - text:
+              de: Die Flasche ins Licht halten und auf die Farbe achten.
+              en: Hold the bottle to the light and check the colour.
+            correct: false
+            info:
+              de: Das Gas ist farblos.
+              en: The gas is colourless.
+        explanation:
+          de: Jedes Gas hat seine eigene Probe.
+          en: Each gas has its own test.
+      - type: matching
+        id: probe-beobachtung
+        text:
+          de: Drei Gläser, drei Befunde. Ordne jedem Befund das Gas zu.
+          en: Three jars, three findings. Match each finding with the gas.
+        pairs:
+          - left:
+              de: Das Glimmen wird zur Flamme
+              en: The glow turns into a flame
+            right:
+              de: Sauerstoff
+              en: oxygen
+          - left:
+              de: Milchiger Schleier in der Flüssigkeit
+              en: Milky haze in the liquid
+            right:
+              de: Kohlenstoffdioxid
+              en: carbon dioxide
+          - left:
+              de: Kurzes Geräusch an der Flamme
+              en: Short sound at the flame
+            right:
+              de: Wasserstoff
+              en: hydrogen
+        explanation:
+          de: Jeder Befund passt zu einer Probe.
+          en: Each finding belongs to one test.
+        hint:
+          de: Welche Probe benutzt eine Flüssigkeit?
+          en: Which test uses a liquid?
+      - type: ordering
+        id: kalkwasser-ablauf
+        text:
+          de: Du willst ein Gas mit Kalkwasser prüfen. Ordne die Schritte.
+          en: You want to test a gas with limewater. Put the steps in order.
+        items:
+          - de: Schutz anlegen
+            en: Put on protection
+          - de: Glas füllen
+            en: Fill tube
+          - de: Aussehen merken
+            en: Note its look
+          - de: Gas dazu
+            en: Add the gas
+          - de: Trübung prüfen
+            en: Check cloudiness
+        explanation:
+          de: Wer eine Änderung sehen will, muss den Anfang kennen.
+          en: To see a change you must know the start.
+        hint:
+          de: Woran merkst du, dass sich etwas geändert hat?
+          en: How do you notice that something has changed?
+      - type: single-choice
+        id: gase-gleich
+        text:
+          de: "Mia sagt: „Die drei Gläser sehen gleich aus, also ist es dasselbe Gas.“ Was stimmt?"
+          en: "Mia says: “The three jars look the same, so it is the same gas.” What is true?"
+        options:
+          - text:
+              de: Sie hat recht, denn farblose Gase sind immer Luft.
+              en: She is right, colourless gases are always air.
+            correct: false
+            info:
+              de: Farblos sind auch andere Gase als Luft.
+              en: Gases other than air are colourless too.
+          - text:
+              de: Sie hat recht, denn gleiches Aussehen bedeutet gleicher Stoff.
+              en: She is right, same looks means same substance.
+            correct: false
+            info:
+              de: Auch die weißen Pulver sahen gleich aus.
+              en: The white powders looked alike too.
+          - text:
+              de: Erst eine Probe zeigt, ob die Gase verschieden sind.
+              en: Only a test shows whether the gases differ.
+            correct: true
+            info:
+              de: Ein Gas erkennst du an dem, was es tut.
+              en: You know a gas by what it does.
+          - text:
+              de: Die Farbe zeigt den Unterschied, wenn man lange wartet.
+              en: The colour shows the difference if you wait long.
+            correct: false
+            info:
+              de: Warten macht farblose Gase nicht farbig.
+              en: Waiting does not colour a colourless gas.
+        explanation:
+          de: Aussehen reicht bei Gasen nicht.
+          en: Looks are not enough with gases.
