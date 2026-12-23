@@ -16,22 +16,16 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "Blaue und orange Kugeln: So zeigt dir ein Bild im Labor Salzwasser. Ist das etwa ein Foto?"
+          en: "Blue and orange balls: that is how a picture in the lab shows you salt water. Could that be a photo?"
+      - type: text
+        text:
           de: "*Danach kannst du sagen, was ein Modell zeigt, was es weglässt und welcher Art es ist.*"
           en: "*After this page you can say what a model shows, what it leaves out and which kind it is.*"
       - type: text
         text:
-          de: >-
-            Die **Teilchen-Lupe** zeigt Salzwasser als blaue und orange Kugeln. Aber niemand hat je so ein Bild
-            fotografiert. Was zeigt es dann?
-
-
-            Das Bild ist ein **Modell**: Es zeigt nur das, was man zum Erklären braucht, und lässt alles andere weg.
-          en: >-
-            The **particle magnifier** shows salt water as blue and orange balls. But nobody has ever taken a photo like
-            that. So what does it show?
-
-
-            The picture is a **model**: it shows only what is needed for explaining and leaves everything else out.
+          de: "Niemand hat je so ein Bild fotografiert. Es zeigt, was man in einer **Teilchen-Lupe** sähe, einer gedachten Lupe.\n\nDas Bild ist ein **Modell**: Es zeigt nur das, was man zum Erklären braucht, und lässt alles andere weg."
+          en: "Nobody has ever taken a photo like that. It shows what you would see in a **particle magnifier**, an imagined magnifier.\n\nThe picture is a **model**: it shows only what is needed for explaining and leaves everything else out."
       - type: vue-component
         component: TeilchenAnzeige
         props:

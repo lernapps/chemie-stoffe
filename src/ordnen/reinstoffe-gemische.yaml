@@ -19,16 +19,24 @@
               type: text,
               text:
                 {
+                  de: "Auf deinem Labortisch stehen zwei klare Flüssigkeiten. Ist in beiden nur Wasser?",
+                  en: "Two clear liquids stand on your lab bench. Is there only water in both?",
+                },
+            },
+            {
+              type: text,
+              text:
+                {
                   de: "*Danach kannst du Reinstoffe und Gemische unterscheiden.*",
                   en: "*After this page you can tell pure substances from mixtures.*",
                 },
             },
             {
-              "type": "text",
-              "text":
+              type: text,
+              text:
                 {
-                  "de": "Zwei Proben aus dem Fall sehen gleich aus: klar und farblos. Ist in beiden nur Wasser?",
-                  "en": "Two samples from the case look the same: clear and colourless. Is there only water in both?",
+                  de: "Beide Flüssigkeiten sind farblos und sehen gleich aus. Sie heißen hier Probe A und Probe B.",
+                  en: "Both liquids are colourless and look the same. Here they are called sample A and sample B.",
                 },
             },
             {

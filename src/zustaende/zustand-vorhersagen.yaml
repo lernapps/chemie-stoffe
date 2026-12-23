@@ -16,16 +16,16 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "Du willst auf einem hohen Berg Nudeln kochen. Klappt das dort genauso wie zu Hause?"
+          en: "You want to cook pasta on a high mountain. Does it work there just as at home?"
+      - type: text
+        text:
           de: "*Danach kannst du aus Temperatur und Druck den Zustand vorhersagen.*"
           en: "*After this page you can predict the state from temperature and pressure.*"
       - type: text
         text:
-          de:
-            Auf der **Zugspitze**, fast 3000 m hoch, will jemand Nudeln kochen. Die Luft ist dort dünner als zu Hause. Ist beim
-            Kochen alles wie sonst?
-          en:
-            On the **Zugspitze**, almost 3000 m high, someone wants to cook pasta. The air is thinner there than at home. Is
-            cooking the same as usual?
+          de: "Der Berg ist die **Zugspitze**, fast 3000 m hoch. Die Luft ist dort dünner als zu Hause."
+          en: "The mountain is the **Zugspitze**, almost 3000 m high. The air there is thinner than at home."
       - type: single-choice
         id: vermuten-berg
         text:

@@ -19,20 +19,24 @@
               type: text,
               text:
                 {
+                  de: "Aus einem Bergwerk kommt graues Salz zu dir ins Labor. Wie holst du das Kochsalz heraus?",
+                  en: "Grey salt from a mine arrives in your lab. How do you get the table salt out?",
+                },
+            },
+            {
+              type: text,
+              text:
+                {
                   de: "*Danach kannst du zu einem Gemisch das passende Trennverfahren wählen.*",
                   en: "*After this page you can choose the right separation method for a mixture.*",
                 },
             },
             {
-              "type": "text",
-              "text":
+              type: text,
+              text:
                 {
-                  "de":
-                    "**Steinsalz** kommt aus dem Bergwerk. Oft ist es grau, weil zwischen dem Kochsalz auch Ton und andere Mineralien
-                    stecken. Wie holst du das Salz heraus?",
-                  "en":
-                    "**Rock salt** comes from the mine. It is often grey because clay and other minerals are mixed with the salt. How
-                    do you get the salt out?",
+                  de: "Solches Salz heißt **Steinsalz**. Oft ist es grau, weil auch Ton und andere Mineralien darin stecken.",
+                  en: "Such salt is called **rock salt**. It is often grey because clay and other minerals are in it too.",
                 },
             },
             {

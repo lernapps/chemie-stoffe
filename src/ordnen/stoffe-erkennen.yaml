@@ -19,18 +19,24 @@
               type: text,
               text:
                 {
+                  de: "Weißes Pulver, kein Schild: Du findest so ein Glas im Laborschrank. Wie bekommst du heraus, was darin ist?",
+                  en: "White powder, no label: you find a jar like that in the lab cupboard. How can you find out what is inside?",
+                },
+            },
+            {
+              type: text,
+              text:
+                {
                   de: "*Danach kannst du Stoffe an ihren Eigenschaften erkennen und passend verwenden.*",
                   en: "*After this page you can identify substances by their properties and use them suitably.*",
                 },
             },
             {
-              "type": "text",
-              "text":
+              type: text,
+              text:
                 {
-                  "de":
-                    "Im Schrank steht ein Glas mit weißem Pulver ohne Etikett. Darin ist **Kochsalz**, **Zucker** oder **Gips**.
-                    Probiert wird nichts.",
-                  "en": "A jar with white powder has no label. It holds **table salt**, **sugar** or **gypsum**. Nothing is tasted.",
+                  de: "Es ist **Kochsalz**, **Zucker** oder **Gips**. Probiert wird nichts. Du hast aber einen **Prüfer** mit zwei Stäben und einer Lampe. Die Lampe leuchtet, wenn Strom fließt.",
+                  en: "It is **table salt**, **sugar** or **gypsum**. Nothing is tasted. But you have a **tester** with two rods and a lamp. The lamp lights up when current flows.",
                 },
             },
             {

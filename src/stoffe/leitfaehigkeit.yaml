@@ -16,18 +16,16 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "Zwei Gläser, kein Etikett: In einem ist Kochsalz, im anderen Zucker. Kann Strom dir im Labor beim Unterscheiden helfen?"
+          en: "Two jars, no labels: one holds table salt, the other sugar. Can electricity help you tell them apart in the lab?"
+      - type: text
+        text:
           de: "*Danach kannst du mit einem Versuch prüfen, ob etwas Strom leitet.*"
           en: "*After this page you can test with an experiment whether something conducts electricity.*"
-      - type: "text"
+      - type: text
         text:
-          de:
-            "Zwei Gläser ohne Etikett, beide mit weißen Kristallen (kleinen Körnern mit glatten Flächen): In einem ist Kochsalz
-            (Natriumchlorid), im anderen Zucker. Im Labor wird **nichts probiert**. Vielleicht hilft Strom: Lässt ein
-            Stoff Strom durch, ist er **elektrisch leitfähig**."
-          en:
-            "Two jars without labels, both with white crystals (small grains with flat faces): one holds table salt (sodium
-            chloride), the other sugar. Nothing is **ever tasted** in the lab. Maybe electricity helps: if a substance
-            lets current through, it is **electrically conductive**."
+          de: "Beide sind weiße Kristalle. Das sind kleine Körner mit glatten Flächen. Kochsalz heißt auch Natriumchlorid. Im Labor wird **nichts probiert**. Lässt ein Stoff Strom durch, ist er **elektrisch leitfähig**."
+          en: "Both are white crystals. These are small grains with flat faces. Table salt is also called sodium chloride. Nothing is **ever tasted** in the lab. If a substance lets current through, it is **electrically conductive**."
       - type: "text"
         text:
           de:

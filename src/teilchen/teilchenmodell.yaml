@@ -16,16 +16,12 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "*Danach kannst du Mischen und Lösen mit Teilchen erklären.*"
-          en: "*After this page you can explain mixing and dissolving with particles.*"
+          de: "Du legst ein Körnchen Farbstoff in stilles Wasser und rührst nicht. Was passiert mit der Zeit?"
+          en: "You put a grain of dye into still water and do not stir. What happens over time?"
       - type: text
         text:
-          de:
-            "Ein Steckbrief sagt, **wie** ein Stoff ist. Er sagt nicht, **warum**. Ein Fall dazu: Ein Körnchen Farbstoff liegt
-            in stillem Wasser. Niemand rührt."
-          en:
-            "A fact file says **what** a substance is like. It does not say **why**. Here is a case: a grain of dye lies in
-            still water. Nobody stirs."
+          de: "*Danach kannst du Mischen und Lösen mit Teilchen erklären.*"
+          en: "*After this page you can explain mixing and dissolving with particles.*"
       - type: single-choice
         id: vermuten-farbe
         text:
@@ -170,6 +166,10 @@ blocks:
       de: So erklärst du es
       en: How to explain it
     blocks:
+      - type: text
+        text:
+          de: "Ein Steckbrief sagt nur, **wie** ein Stoff ist. Das **Warum** erklärt ein Modell."
+          en: "A fact file only says **what** a substance is like. A model explains **why**."
       - type: definition
         term:
           de: Teilchenmodell
@@ -188,7 +188,7 @@ blocks:
             Gemisch hat mehrere Sorten. **Zwischen den Teilchen ist nichts**, auch keine Luft.
 
 
-            Stell dir eine **Teilchen-Lupe** vor, die so stark vergrößert, dass du Teilchen siehst. Tippe auf **viel
+            Eine **Teilchen-Lupe** ist eine gedachte Lupe. Sie vergrößert so stark, dass du Teilchen siehst. Tippe auf **viel
             später** und vergleiche, wo die orangen Kugeln sind. Mit **gerade dazugegeben** kommst du zurück. **Pause**
             hält die Bewegung an, **Bewegen** startet sie wieder.
 
@@ -199,7 +199,7 @@ blocks:
             particles. A mixture has several kinds. **There is nothing between the particles**, not even air.
 
 
-            Imagine a **particle magnifier** so strong that you see particles. Tap **much later** and compare where the
+            A **particle magnifier** is an imagined magnifier. It is so strong that you see particles. Tap **much later** and compare where the
             orange balls are. **just added** takes you back. **Pause** stops the movement, **Move** starts it again.
 
 

@@ -16,12 +16,16 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "Eine Prise Salz rührst du leicht in die Suppe. Wie viel Salz passt wohl in Wasser hinein?"
+          en: "You can easily stir a pinch of salt into soup. How much salt might fit into water?"
+      - type: text
+        text:
           de: "*Danach kannst du sagen, wie viel von einem Stoff sich löst, und was beim Verdampfen passiert.*"
           en: "*After this page you can say how much of a substance dissolves and what happens when you boil it down.*"
       - type: text
         text:
-          de: "Du rührst Kochsalz (Natriumchlorid) in Wasser. Dann rührst du immer mehr dazu."
-          en: "You stir table salt (sodium chloride) into water. Then you keep stirring in more."
+          de: "Im Labor nimmst du ein Glas mit Wasser. Kochsalz heißt auch Natriumchlorid. Du rührst nach und nach immer mehr davon dazu."
+          en: "In the lab you take a beaker of water. Table salt is also called sodium chloride. Bit by bit, you keep stirring in more of it."
       - type: single-choice
         id: vermuten-eindampfen
         text:

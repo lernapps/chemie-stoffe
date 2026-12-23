@@ -28,6 +28,22 @@ Sections `warum` (experiment or opening task), `regel` ("Das siehst du", then "S
 `uebung`. Chapters 2 to 4 start with an experiment (`VersuchAnzeige`); chapter 4 explains and practises dissolving
 with particles. At least four exercises a page.
 
+## Openings (every learning page, de and en)
+
+Pick the learners up before the topic. The world of the app is a laboratory, the learner's role is to work in it.
+
+- Block order in `warum`: opening text, then the goal ("Danach kannst du …"), then the explanations the experiment
+  needs, then the prediction.
+- First learning page (`src/stoffe/sicherheit.yaml`): world, role, thing, question in three to five short sentences.
+  "Stell dir vor" / "Imagine you" stands only here.
+- Every other page: one or two sentences that a direct visitor understands (who does what, where), and the question.
+- No refrain: each page starts with its own concrete thing or process, never all with the same words. Everyday things
+  (soup, puddle, pasta on a mountain) need no lab.
+- The intro in `src/app.yaml` also says in two or three short sentences what one does in the app; no school year.
+- One idea per sentence, about 15 words at most; at most two new words, each explained in its own sentence.
+- Cut explanations move to where they are needed. An opening never gives away the outcome of a prediction.
+- A `recap` page gets no world and no role.
+
 ## Terminology
 
 "du" / "you"; no school year anywhere. Iod, Oxid, Schmelztemperatur, Siedetemperatur, Kochsalz (Natriumchlorid) once,

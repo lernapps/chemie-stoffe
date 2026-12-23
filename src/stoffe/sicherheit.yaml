@@ -16,16 +16,12 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "*Danach kannst du Regeln und Gefahrenzeichen anwenden und sagen, wovor sie schützen.*"
-          en: "*After this page you can apply lab rules and hazard signs and say what they protect you from.*"
+          de: "Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort mit. Du hantierst mit Flammen und mit Stoffen. Regeln schützen dich dabei. Was kann passieren, wenn du etwas erhitzt?"
+          en: "Chemistry often happens in a laboratory. Imagine you work there. You handle flames and substances. Rules protect you while you do. What can happen when you heat something?"
       - type: text
         text:
-          de:
-            Im Labor arbeitest du mit Flammen und Stoffen. Deshalb gibt es Regeln. Schau dir zuerst an, was beim Erhitzen
-            passiert.
-          en:
-            In the lab you work with flames and substances. That is why there are rules. First watch what happens when something
-            is heated.
+          de: "*Danach kannst du Regeln und Gefahrenzeichen anwenden und sagen, wovor sie schützen.*"
+          en: "*After this page you can apply lab rules and hazard signs and say what they protect you from.*"
       - type: single-choice
         id: vermuten-erhitzen
         text:

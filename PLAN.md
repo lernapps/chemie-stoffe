@@ -15,7 +15,7 @@ Lies diese Datei, `/home/user/vorgaben/konzepte/epic/regeln.md` (gilt vor dem Is
 
 Aufbau und Darstellung:
 
-- `warum` (Fall in zwei kurzen Absätzen, **Vermutung**, „Im Bild“, Versuch, Ergebnistabelle) → `regel` → `beispiel`
+- `warum` (Einstieg nach `app-content`, „Openings“, Lernziel, nötige Erklärungen, **Vermutung**, „Im Bild“, Versuch, Ergebnistabelle) → `regel` → `beispiel`
   (zweite Frage, **Vermutung**, Versuch, Ergebnistabelle, Deutung, Steckbrief, Kästen) → `uebung`. Wörter erklären,
   **bevor** der Versuch sie braucht, in einfachen Sätzen.
 - **Vor jedem Versuch eine Vorhersagefrage** (`single-choice`, id `vermuten-…`), die der Versuch auflöst. `info` nennt

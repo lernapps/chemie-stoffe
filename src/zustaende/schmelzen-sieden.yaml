@@ -16,16 +16,16 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "Ein Thermometer steckt in einem Glas mit Eis, und du heizt mit dem Brenner. Was zeigt es nach und nach?"
+          en: "A thermometer stands in a beaker of ice, and you heat it with a burner. What does it show bit by bit?"
+      - type: text
+        text:
           de: "*Danach kannst du Schmelz- und Siedetemperatur aus Messungen ablesen und deuten.*"
           en: "*After this page you can read and interpret melting and boiling temperatures from measurements.*"
       - type: text
         text:
-          de:
-            Du erhitzt Eis und liest dabei immer wieder ein Thermometer ab. So entsteht eine **Messreihe**. Was zeigt es nach und
-            nach, solange der Brenner an ist?
-          en:
-            You heat ice and keep reading a thermometer. This gives you a **series of measurements**. What does it show bit by
-            bit while the burner is on?
+          de: "Der Brenner bleibt dabei an. Alle abgelesenen Werte zusammen heißen **Messreihe**."
+          en: "The burner stays on. All the readings together are called a **series of measurements**."
       - type: single-choice
         id: vermuten-schmelzen
         text:

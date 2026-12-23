@@ -5,8 +5,12 @@ title:
   de: Stoffe und Teilchen
   en: Substances and particles
 intro:
-  de: Du untersuchst Stoffe im virtuellen Labor und erklärst mit Teilchen, was du siehst.
-  en: You test substances in a virtual lab and use particles to explain what you see.
+  de: >-
+    Du machst Versuche in einem Labor am Bildschirm. Du vermutest, was passiert, und schaust dann genau hin. In Übungen
+    erklärst du, was du gesehen hast, auch mit kleinen Teilchen.
+  en: >-
+    You do experiments in a lab on your screen. You guess what will happen and then watch closely. In exercises you
+    explain what you saw, using tiny particles too.
 languages:
   - de
   - en

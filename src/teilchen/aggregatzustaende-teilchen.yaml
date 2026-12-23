@@ -16,16 +16,16 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "Eis schmilzt und Wasser siedet: Das hast du sicher schon gesehen. Was tun dabei die winzigen Teilchen im Wasser?"
+          en: "Ice melts and water boils: you have surely seen that. What do the tiny particles in water do meanwhile?"
+      - type: text
+        text:
           de: "*Danach kannst du Zustände und Übergänge mit Teilchen erklären.*"
           en: "*After this page you can explain states and changes of state with particles.*"
       - type: text
         text:
-          de:
-            "Du hast gesehen: Eis schmilzt, Wasser siedet. Was tun dabei die Teilchen? Die **Teilchen-Lupe** zeigt es: eine
-            gedachte Lupe, die so stark vergrößert, dass du Teilchen als Kugeln siehst."
-          en:
-            "You have seen it: ice melts, water boils. What do the particles do meanwhile? The **particle magnifier** shows it:
-            an imagined magnifier so strong that you see particles as balls."
+          de: "Das zeigt dir die **Teilchen-Lupe**. Sie ist eine gedachte Lupe. Sie vergrößert so stark, dass du Teilchen als Kugeln siehst."
+          en: "The **particle magnifier** shows you. It is an imagined magnifier. It is so strong that you see particles as balls."
       - type: single-choice
         id: vermuten-schmelzen
         text:

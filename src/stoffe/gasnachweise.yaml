@@ -16,16 +16,16 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "Drei Gläser sehen leer aus, doch in jedem ist ein anderes Gas. Wie findest du im Labor heraus, welches wo ist?"
+          en: "Three jars look empty, but each holds a different gas. How can you find out in the lab which is where?"
+      - type: text
+        text:
           de: "*Danach kannst du drei farblose Gase nachweisen und Befunde richtig deuten.*"
           en: "*After this page you can test for three colourless gases and read the findings correctly.*"
       - type: text
         text:
-          de:
-            Drei Gase stehen in drei Gläsern. Alle sind farblos. Du kannst sie nicht am Aussehen unterscheiden, aber du kannst
-            prüfen, was sie tun. So eine Prüfung heißt **Nachweis**.
-          en:
-            Three gases stand in three jars. All are colourless. You cannot tell them apart by looking, but you can try out what
-            they do. Such a check is called a **chemical test**.
+          de: "Am Aussehen kannst du die drei nicht unterscheiden. Du kannst aber prüfen, was sie tun. So eine Prüfung heißt **Nachweis**."
+          en: "You cannot tell the three apart by looking. But you can try out what they do. Such a check is called a **chemical test**."
       - type: text
         text:
           de:
