@@ -1,37 +1,527 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: &id001
-  de: Stoffe erkennen und verwenden
-  en: Identifying and using substances
-description: *id001
-competencies:
-  - stoffe-erkennen-und-verwenden
-blocks:
-  - type: section
-    id: uebung
-    title:
-      de: Übung
-      en: Practice
-    blocks:
-      - type: single-choice
-        id: platzhalter
-        text:
-          de: Diese Seite ist im Aufbau. Was stimmt?
-          en: This page is under construction. What is true?
-        explanation:
-          de: Platzhalter, wird ersetzt.
-          en: Placeholder, will be replaced.
-        options:
-          - text:
-              de: Die Seite ist im Aufbau.
-              en: The page is under construction.
-            correct: true
-            info:
-              de: Richtig, der Inhalt folgt.
-              en: Right, the content follows.
-          - text:
-              de: Die Seite ist fertig.
-              en: The page is finished.
-            correct: false
-            info:
-              de: Nein, hier fehlt noch der Inhalt.
-              en: No, the content is still missing.
+{
+  "title": { "de": "Stoffe erkennen und verwenden", "en": "Identifying and using substances" },
+  "description":
+    {
+      "de": "Ein unbekanntes Pulver an seinen Eigenschaften erkennen und sehen, wofür Stoffe taugen.",
+      "en": "Identify an unknown powder by its properties and see what substances are good for.",
+    },
+  "competencies": ["stoffe-erkennen-und-verwenden"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "warum",
+        "title": { "de": "Der Fall: ein Glas ohne Etikett", "en": "The case: a jar without a label" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Im Schrank steht ein Glas mit weißem Pulver ohne Etikett. Darin ist **Kochsalz**, **Zucker** oder **Gips**. Probiert wird nichts.",
+                  "en": "A jar with white powder has no label. It holds **table salt**, **sugar** or **gypsum**. Nothing is tasted.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "vermuten-pulver",
+              "text":
+                {
+                  "de": "Vermute zuerst: Reicht es, mit dem Prüfer das trockene Pulver zu testen?",
+                  "en": "Guess first: is it enough to test the dry powder with the tester?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Ja, die Lampe zeigt, welcher Stoff es ist.",
+                        "en": "Yes, the lamp shows which substance it is.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Idee: „Jeder Stoff zeigt trocken etwas Eigenes.“ Schritt 1 prüft das.",
+                        "en": "Idea: “each substance behaves in its own way when dry”. Step 1 tests it.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Nein, erst in Wasser zeigen sich Unterschiede.",
+                        "en": "No, differences only show up in water.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Schritt 2 zeigt es.", "en": "Step 2 shows it." },
+                  },
+                ],
+              "explanation": { "de": "Der Versuch zeigt, was stimmt.", "en": "The experiment shows what is right." },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Im Bild:** zwei Stäbe im Becherglas. Der Kasten ist das Netzgerät für Wechselspannung (Zeichen „~“), der Kreis mit dem Kreuz die Lampe. Geprüft wird nur im Unterricht mit deiner Lehrkraft.",
+                  "en": "**In the picture:** two rods in a beaker. The box is the power supply for alternating voltage (sign “~”), the circle with the cross is the lamp. Testing is done only in class with your teacher.",
+                },
+            },
+            {
+              "type": "vue-component",
+              "component": "VersuchAnzeige",
+              "props":
+                {
+                  "gefaess": "becherglas",
+                  "geraete": ["leitfaehigkeit"],
+                  "sicherheit": ["schutzbrille"],
+                  "schritte":
+                    [
+                      {
+                        "satz":
+                          {
+                            "de": "Beide Stäbe stecken im trockenen Pulver. Die Lampe bleibt aus.",
+                            "en": "Both rods are in the dry powder. The lamp stays off.",
+                          },
+                        "inhalt": { "feststoff": "weiss", "name": { "de": "Pulver, trocken", "en": "Powder, dry" } },
+                        "stand": { "lampe": false },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Das Pulver wird in destilliertes Wasser gerührt. Die Flüssigkeit wird klar, die Lampe leuchtet.",
+                            "en": "The powder is stirred into distilled water. The liquid turns clear and the lamp lights up.",
+                          },
+                        "inhalt":
+                          {
+                            "fluessig": 0.8,
+                            "farbe": "wasser",
+                            "name": { "de": "Pulver in Wasser", "en": "Powder in water" },
+                          },
+                        "stand": { "lampe": true },
+                      },
+                    ],
+                  "texte":
+                    {
+                      "bild":
+                        {
+                          "de": "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                          "en": "Set-up of the experiment. The sentence below says what you see.",
+                        },
+                      "ebene": { "de": "Stoff", "en": "Substance" },
+                      "schritt": { "de": "Schritt {n} von {m}:", "en": "Step {n} of {m}:" },
+                      "zurueck": { "de": "Zurück", "en": "Back" },
+                      "weiter": { "de": "Nächster Schritt", "en": "Next step" },
+                      "sicherheit": { "schutzbrille": { "de": "Schutzbrille tragen", "en": "Wear safety goggles" } },
+                      "lampeAn": { "de": "Lampe an", "en": "Lamp on" },
+                      "lampeAus": { "de": "Lampe aus", "en": "Lamp off" },
+                      "lampeSchwach": { "de": "Lampe schwach", "en": "Lamp dim" },
+                    },
+                },
+              "nojs":
+                {
+                  "de": "Leitfähigkeitsprüfer: Trockenes Pulver: Lampe aus. Pulver in destilliertem Wasser: Flüssigkeit klar, Lampe an.",
+                  "en": "Conductivity tester: dry powder: lamp off. Powder in distilled water: liquid clear, lamp on.",
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Ergebnisse für das unbekannte Pulver", "en": "Results for the unknown powder" },
+              "header": [{ "de": "Probe", "en": "Sample" }, { "de": "Lampe", "en": "Lamp" }],
+              "rowHeaders": true,
+              "rows":
+                [
+                  [{ "de": "Trocken", "en": "Dry" }, { "de": "aus", "en": "off" }],
+                  [{ "de": "In Wasser", "en": "In water" }, { "de": "an, klar", "en": "on, clear" }],
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "regel",
+        "title": { "de": "So löst du den Fall", "en": "How to solve the case" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Ein **Steckbrief** sammelt, was du über einen Stoff weißt. Vergleiche deine Beobachtungen mit den Steckbriefen der drei Verdächtigen. Trocken leitet keiner der drei.",
+                  "en": "A **fact file** collects what you know about a substance. Compare your observations with the fact files of the three suspects. None of the three conducts when dry.",
+                },
+            },
+            {
+              "type": "table",
+              "caption":
+                {
+                  "de": "Steckbriefe der Verdächtigen (in destilliertem Wasser)",
+                  "en": "Fact files of the suspects (in distilled water)",
+                },
+              "header":
+                [
+                  { "de": "Stoff", "en": "Substance" },
+                  { "de": "Löst sich?", "en": "Dissolves?" },
+                  { "de": "Lampe", "en": "Lamp" },
+                ],
+              "rowHeaders": true,
+              "rows":
+                [
+                  [
+                    { "de": "Kochsalz", "en": "Salt" },
+                    { "de": "ja, klar", "en": "yes, clear" },
+                    { "de": "an", "en": "on" },
+                  ],
+                  [
+                    { "de": "Zucker", "en": "Sugar" },
+                    { "de": "ja, klar", "en": "yes, clear" },
+                    { "de": "aus", "en": "off" },
+                  ],
+                  [
+                    { "de": "Gips", "en": "Gypsum" },
+                    { "de": "wenig", "en": "a little" },
+                    { "de": "schwach", "en": "dim" },
+                  ],
+                ],
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Schließe nacheinander aus: Das Pulver löst sich ganz, also ist es nicht Gips. Die Lampe leuchtet, also ist es nicht Zucker. Übrig bleibt **Kochsalz**. Eine einzige Eigenschaft, etwa „weiß“, hätte nicht gereicht. Erst **mehrere Eigenschaften zusammen** verraten den Stoff.",
+                  "en": "Rule out one by one: the powder dissolves completely, so it is not gypsum. The lamp lights up, so it is not sugar. What is left is **table salt**. A single property such as “white” would not have been enough. Only **several properties together** reveal the substance.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "beispiel",
+        "title": { "de": "Wofür taugt ein Stoff?", "en": "What is a substance good for?" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Wer die Eigenschaften kennt, weiß auch, wofür ein Stoff taugt. Ein **Kabel** hat innen Kupfer, weil Kupfer als festes Stück Strom leitet. Außen ist es mit Kunststoff umhüllt, weil Kunststoff nicht leitet und dich schützt. **Aluminium** ist für leichte Teile beliebt: Ein Kubikzentimeter wiegt nur 2,70 g. **Wolfram** war lange der Draht in Glühlampen, weil es erst bei 3422 °C schmilzt.",
+                  "en": "If you know the properties, you also know what a substance is good for. A **cable** has copper inside, because copper conducts electricity as a solid piece. Outside it is covered with plastic, because plastic does not conduct and protects you. **Aluminium** is popular for light parts: one cubic centimetre has a mass of only 2.70 g. **Tungsten** was long used as the wire in light bulbs, because it only melts at 3422 °C.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Für Metalle gibt es eine **Kartei**. Du liest dort die **Schmelztemperatur** (ab ihr wird der Stoff flüssig) und die **Dichte** ab: So viel Gramm wiegt ein Kubikzentimeter.",
+                  "en": "For metals there is a **file**. It lists the **melting temperature** (from there on the substance is liquid) and the **density**: how many grams one cubic centimetre has.",
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Kartei: silbrig glänzende Metalle", "en": "File: silvery shiny metals" },
+              "header":
+                [
+                  { "de": "Stoff", "en": "Substance" },
+                  { "de": "schmilzt bei", "en": "melts at" },
+                  { "de": "g je cm³", "en": "g per cm³" },
+                ],
+              "rowHeaders": true,
+              "rows":
+                [
+                  [
+                    { "de": "Magnesium", "en": "Magnesium" },
+                    { "de": "650 °C", "en": "650 °C" },
+                    { "de": "1,74", "en": "1.74" },
+                  ],
+                  [
+                    { "de": "Aluminium", "en": "Aluminium" },
+                    { "de": "660 °C", "en": "660 °C" },
+                    { "de": "2,70", "en": "2.70" },
+                  ],
+                  [{ "de": "Zinn", "en": "Tin" }, { "de": "232 °C", "en": "232 °C" }, { "de": "7,27", "en": "7.27" }],
+                  [
+                    { "de": "Blei", "en": "Lead" },
+                    { "de": "327 °C", "en": "327 °C" },
+                    { "de": "11,34", "en": "11.34" },
+                  ],
+                  [{ "de": "Zink", "en": "Zinc" }, { "de": "420 °C", "en": "420 °C" }, { "de": "7,14", "en": "7.14" }],
+                  [
+                    { "de": "Eisen", "en": "Iron" },
+                    { "de": "1539 °C", "en": "1539 °C" },
+                    { "de": "7,87", "en": "7.87" },
+                  ],
+                  [
+                    { "de": "Silber", "en": "Silver" },
+                    { "de": "962 °C", "en": "962 °C" },
+                    { "de": "10,49", "en": "10.49" },
+                  ],
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "single-choice",
+              "id": "erster-schritt",
+              "text":
+                {
+                  "de": "Du findest eine unbekannte farblose Flüssigkeit und sollst sagen, was sie ist. Was tust du zuerst?",
+                  "en": "You find an unknown colourless liquid and have to say what it is. What do you do first?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Ich trinke einen kleinen Schluck.", "en": "I take a small sip." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Unbekanntes wird nie probiert, es kann schaden.",
+                        "en": "Never taste the unknown, it may harm you.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Ich entscheide nach der Farbe, was es ist.",
+                        "en": "I decide by its colour what it is.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Viele Flüssigkeiten sind farblos: Die Farbe reicht nicht.",
+                        "en": "Many liquids are colourless: colour is not enough.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Ich frage die Lehrkraft und plane sichere Prüfungen.",
+                        "en": "I ask the teacher and plan safe tests.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "So bleibst du sicher und bekommst mehrere Eigenschaften.",
+                        "en": "This keeps you safe and gives you several properties.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Ich mische sie mit anderen Stoffen aus dem Schrank.",
+                        "en": "I mix it with other substances from the cupboard.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Unbekanntes mischst du nicht: Du weißt nicht, was passiert.",
+                        "en": "Do not mix the unknown: you cannot know what happens.",
+                      },
+                  },
+                ],
+              "explanation": { "de": "Sicherheit kommt vor dem Untersuchen.", "en": "Safety comes before testing." },
+            },
+            {
+              "type": "generated",
+              "id": "steckbrief-fall",
+              "given": { "f": { "pick": 1, "from": { "data": "ordnen-fall" } } },
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Ein silbrig glänzendes Metallstück wird gemessen. {{f.hinweis}} Welcher der vier Stoffe ist es? Die Kartei steht oben.",
+                      "en": "A silvery shiny piece of metal is measured. {{f.hinweis}} Which of the four substances is it? The file is above.",
+                    },
+                },
+              "answer": { "value": "f.r", "compare": { "choice": "[f.o1, f.o2, f.o3, f.o4]" } },
+              "mistakes":
+                [
+                  {
+                    "value": "f.nt",
+                    "message":
+                      {
+                        "de": "{{f.nt}} passt beim Schmelzen, aber nicht bei der Dichte. Prüfe die zweite Angabe.",
+                        "en": "{{f.nt}} fits the melting clue but not the density. Check the second clue.",
+                      },
+                  },
+                  {
+                    "value": "f.nd",
+                    "message":
+                      {
+                        "de": "{{f.nd}} passt bei der Dichte, aber nicht beim Schmelzen. Prüfe die erste Angabe.",
+                        "en": "{{f.nd}} fits the density but not the melting clue. Check the first clue.",
+                      },
+                  },
+                  {
+                    "value": "f.nn",
+                    "message":
+                      {
+                        "de": "{{f.nn}} passt zu keiner der beiden Messungen. Lies seine Zeile in der Kartei.",
+                        "en": "{{f.nn}} fits neither measurement. Read its row in the file.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Prüfe jeden der vier Stoffe in der Kartei: erst die Schmelztemperatur, dann die Dichte.",
+                  "en": "Check each of the four substances in the file: first the melting temperature, then the density.",
+                },
+              "steps":
+                [
+                  {
+                    "de": "Streiche, was beim Schmelzen nicht passt, dann was bei der Dichte nicht passt.",
+                    "en": "Cross out what does not fit the melting clue, then what does not fit the density.",
+                  },
+                  { "de": "Übrig bleibt: {{f.r}}.", "en": "What is left: {{f.r}}." },
+                ],
+            },
+            {
+              "type": "single-choice",
+              "id": "kupfer-kabel",
+              "text":
+                {
+                  "de": "Der Draht in einem Stromkabel ist aus Kupfer. Welche Eigenschaft ist dafür entscheidend?",
+                  "en": "The wire in a power cable is made of copper. Which property matters for this?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Kupfer löst sich nicht in Wasser.", "en": "Copper does not dissolve in water." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Das stimmt, sagt aber nichts darüber, ob Strom durch den Draht kommt.",
+                        "en": "True, but it does not tell whether current gets through the wire.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Kupfer hat eine hohe Dichte.", "en": "Copper has a high density." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Das macht den Draht schwer, aber leitet keinen Strom.",
+                        "en": "That makes the wire heavy but does not carry current.",
+                      },
+                  },
+                  {
+                    "text":
+                      { "de": "Kupfer leitet als festes Stück Strom.", "en": "Copper conducts as a solid piece." },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Ein Draht ist fest und muss Strom durchlassen.",
+                        "en": "A wire is solid and must let current through.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Kupfer leitet, wenn es in Wasser gelöst ist.",
+                        "en": "Copper conducts when dissolved in water.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Der Draht ist fest und wird nicht gelöst.",
+                        "en": "The wire is solid and is not dissolved.",
+                      },
+                  },
+                ],
+              "links":
+                [
+                  {
+                    "title": { "de": "Kupfer (Wikipedia)", "en": "Copper (Wikipedia, German)" },
+                    "url": "https://de.wikipedia.org/wiki/Kupfer",
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Frag immer: Was muss der Stoff an dieser Stelle können?",
+                  "en": "Always ask: what must the substance do here?",
+                },
+            },
+            {
+              "type": "matching",
+              "id": "verwendung-eigenschaft",
+              "text": { "de": "Welche Eigenschaft braucht man wofür?", "en": "Which property is needed for what?" },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "Hülle um ein Kabel", "en": "Cover of a cable" },
+                    "right": { "de": "leitet keinen Strom", "en": "does not conduct" },
+                  },
+                  {
+                    "left": { "de": "Leichtes Teil am Fahrrad", "en": "Light part of a bike" },
+                    "right": { "de": "kleine Dichte", "en": "low density" },
+                  },
+                  {
+                    "left": { "de": "Glühfaden einer Lampe", "en": "Filament of a bulb" },
+                    "right": { "de": "sehr hohe Schmelztemperatur", "en": "very high melting temperature" },
+                  },
+                  {
+                    "left": { "de": "Salz in der Suppe", "en": "Salt in soup" },
+                    "right": { "de": "löst sich in Wasser", "en": "dissolves in water" },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Der Einsatz verlangt genau diese Eigenschaft.",
+                  "en": "The use asks for exactly this property.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "eine-genuegt",
+              "text":
+                {
+                  "de": "Ein Pulver ist weiß und trocken leitet es nicht. Reicht das, um es zu erkennen?",
+                  "en": "A powder is white and does not conduct when dry. Is that enough to identify it?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Nein, mehrere Stoffe passen dazu.", "en": "No, several substances fit this." },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Kochsalz, Zucker und Gips verhalten sich so.",
+                        "en": "Salt, sugar and gypsum behave like this.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Ja, weiß und nicht leitend hat nur Kochsalz.",
+                        "en": "Yes, only salt is white and non-conducting.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Zucker und Gips leiten trocken auch nicht, das steht bei den Steckbriefen.",
+                        "en": "Sugar and gypsum do not conduct when dry either, see the fact files.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Ja, wenn man sehr genau hinsieht.", "en": "Yes, if you look very closely." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Genaueres Ansehen liefert keine neue Eigenschaft wie Löslichkeit.",
+                        "en": "Looking closer gives no new property such as solubility.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Je mehr Eigenschaften passen, desto sicherer ist die Antwort.",
+                  "en": "The more properties fit, the surer the answer.",
+                },
+            },
+          ],
+      },
+    ],
+}

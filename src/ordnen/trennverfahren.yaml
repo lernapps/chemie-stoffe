@@ -1,37 +1,461 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: &id001
-  de: Gemische trennen
-  en: Separating mixtures
-description: *id001
-competencies:
-  - gemische-trennen
-blocks:
-  - type: section
-    id: uebung
-    title:
-      de: Übung
-      en: Practice
-    blocks:
-      - type: single-choice
-        id: platzhalter
-        text:
-          de: Diese Seite ist im Aufbau. Was stimmt?
-          en: This page is under construction. What is true?
-        explanation:
-          de: Platzhalter, wird ersetzt.
-          en: Placeholder, will be replaced.
-        options:
-          - text:
-              de: Die Seite ist im Aufbau.
-              en: The page is under construction.
-            correct: true
-            info:
-              de: Richtig, der Inhalt folgt.
-              en: Right, the content follows.
-          - text:
-              de: Die Seite ist fertig.
-              en: The page is finished.
-            correct: false
-            info:
-              de: Nein, hier fehlt noch der Inhalt.
-              en: No, the content is still missing.
+{
+  "title": { "de": "Gemische trennen", "en": "Separating mixtures" },
+  "description":
+    {
+      "de": "Steinsalz reinigen: Absetzen, Filtrieren, Eindampfen und Destillieren.",
+      "en": "Cleaning rock salt: settling, filtering, boiling down and distilling.",
+    },
+  "competencies": ["gemische-trennen"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "warum",
+        "title": { "de": "Salz aus dem Bergwerk", "en": "Salt from the mine" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "**Steinsalz** kommt aus dem Bergwerk. Oft ist es grau, weil zwischen dem Kochsalz auch Ton und andere Mineralien stecken. Wie holst du das Salz heraus?",
+                  "en": "**Rock salt** comes from the mine. It is often grey because clay and other minerals are mixed with the salt. How do you get the salt out?",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "vermuten-filter",
+              "text":
+                {
+                  "de": "Vermute zuerst: Du rührst Steinsalz in Wasser und gießt es durch einen Filter. Was bleibt im Filter?",
+                  "en": "Guess first: you stir rock salt into water and pour it through a filter. What stays in the filter?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Das Salz, der Rest läuft durch.", "en": "The salt; the rest runs through." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Idee: „Der Filter fängt das Wichtige.“ Schritt 3 und 4 prüfen das.",
+                        "en": "Idea: “the filter catches what matters”. Steps 3 and 4 test it.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Der Schmutz, das gelöste Salz läuft mit durch.",
+                        "en": "The dirt; the dissolved salt runs through.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Schritt 3 und 4 zeigen es.", "en": "Steps 3 and 4 show it." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Alles: Salz und Schmutz bleiben hängen.",
+                        "en": "Everything: salt and dirt both get stuck.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Idee: „Filter trennen alles.“ Schritt 4 prüft das.",
+                        "en": "Idea: “filters separate everything”. Step 4 tests it.",
+                      },
+                  },
+                ],
+              "explanation": { "de": "Der Versuch zeigt, was stimmt.", "en": "The experiment shows what is right." },
+            },
+            {
+              "type": "vue-component",
+              "component": "VersuchAnzeige",
+              "props":
+                {
+                  "gefaess": "becherglas",
+                  "geraete": ["brenner"],
+                  "sicherheit": ["schutzbrille"],
+                  "schritte":
+                    [
+                      {
+                        "satz":
+                          {
+                            "de": "Grau verschmutztes Steinsalz liegt im Becherglas.",
+                            "en": "Grey, dirty rock salt lies in the beaker.",
+                          },
+                        "inhalt": { "feststoff": "grau", "name": { "de": "Steinsalz", "en": "Rock salt" } },
+                        "stand": { "brenner": false },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Wasser wird dazugerührt. Die Flüssigkeit ist trüb, unten liegt Grauschmutz.",
+                            "en": "Water is stirred in. The liquid is cloudy, grey dirt lies at the bottom.",
+                          },
+                        "inhalt":
+                          {
+                            "fluessig": 0.7,
+                            "farbe": "wasser",
+                            "trueb": true,
+                            "feststoff": "grau",
+                            "name": { "de": "Steinsalz in Wasser", "en": "Rock salt in water" },
+                          },
+                        "stand": { "brenner": false },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Die Flüssigkeit läuft durch einen Filter in ein neues Glas. Sie ist klar, der Schmutz bleibt im Filter.",
+                            "en": "The liquid runs through a filter into a new beaker. It is clear, the dirt stays in the filter.",
+                          },
+                        "inhalt":
+                          {
+                            "fluessig": 0.7,
+                            "farbe": "wasser",
+                            "name": { "de": "Filtrat: nach dem Filter", "en": "Filtrate: after the filter" },
+                          },
+                        "stand": { "brenner": false },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Die klare Flüssigkeit wird erhitzt, bis kein Wasser mehr da ist. Weiße Kristalle bleiben.",
+                            "en": "The clear liquid is heated until no water is left. White crystals remain.",
+                          },
+                        "inhalt": { "feststoff": "weiss", "name": { "de": "Eingedampft", "en": "Boiled down" } },
+                        "stand": { "brenner": true },
+                      },
+                    ],
+                  "texte":
+                    {
+                      "bild":
+                        {
+                          "de": "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                          "en": "Set-up of the experiment. The sentence below says what you see.",
+                        },
+                      "ebene": { "de": "Stoff", "en": "Substance" },
+                      "schritt": { "de": "Schritt {n} von {m}:", "en": "Step {n} of {m}:" },
+                      "zurueck": { "de": "Zurück", "en": "Back" },
+                      "weiter": { "de": "Nächster Schritt", "en": "Next step" },
+                      "sicherheit": { "schutzbrille": { "de": "Schutzbrille tragen", "en": "Wear safety goggles" } },
+                      "thermometer": { "de": "Thermometer: {t} °C", "en": "Thermometer: {t} °C" },
+                      "brennerAn": { "de": "Brenner an", "en": "Burner on" },
+                      "brennerAus": { "de": "Brenner aus", "en": "Burner off" },
+                    },
+                },
+              "nojs":
+                {
+                  "de": "Steinsalz, dann mit Wasser trüb, dann filtriert klar, dann eingedampft: weiße Kristalle bleiben.",
+                  "en": "Rock salt, then cloudy with water, then clear after filtering, then boiled down: white crystals remain.",
+                },
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Was passiert in jedem Schritt?", "en": "What happens in each step?" },
+              "header": [{ "de": "Schritt", "en": "Step" }, { "de": "Ergebnis", "en": "Result" }],
+              "rowHeaders": true,
+              "rows":
+                [
+                  [
+                    { "de": "Lösen", "en": "Dissolving" },
+                    { "de": "Salz im Wasser, Schmutz nicht", "en": "salt in water, dirt not" },
+                  ],
+                  [
+                    { "de": "Filtrieren", "en": "Filtering" },
+                    { "de": "Schmutz bleibt im Filter", "en": "dirt stays in the filter" },
+                  ],
+                  [
+                    { "de": "Eindampfen", "en": "Boiling down" },
+                    { "de": "Salz bleibt, Wasser ist weg", "en": "salt stays, water is gone" },
+                  ],
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "regel",
+        "title": { "de": "Jedes Verfahren nutzt einen Unterschied", "en": "Each method uses a difference" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Ein **Trennverfahren** nutzt, dass sich die Stoffe in einer Eigenschaft unterscheiden.\n\n- **Absetzen:** Ein ungelöster Stoff mit größerer Dichte sinkt nach unten.\n- **Filtrieren:** Ungelöste Körnchen bleiben im Filter, Gelöstes läuft durch.\n- **Eindampfen:** Die Flüssigkeit verdampft, der gelöste Feststoff bleibt zurück.\n- **Destillieren:** Die Flüssigkeit verdampft und wird durch Abkühlen wieder aufgefangen.",
+                  "en": "A **separation method** uses that the substances differ in one property.\n\n- **Settling:** an undissolved substance with higher density sinks.\n- **Filtering:** undissolved grains stay in the filter, what is dissolved runs through.\n- **Boiling down:** the liquid evaporates, the dissolved solid stays behind.\n- **Distilling:** the liquid evaporates and is caught again by cooling.",
+                },
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "beispiel",
+        "title": { "de": "Auch das Wasser zurückholen", "en": "Getting the water back too" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de": "Beim Eindampfen geht das Wasser in die Luft. Willst du es behalten, **destillierst** du: Das Gerät kühlt den Dampf, sodass er wieder flüssig wird.",
+                  "en": "When boiling down, the water goes into the air. If you want to keep it, you **distil**: the apparatus cools the vapour so that it turns liquid again.",
+                },
+            },
+            {
+              "type": "labelled-figure",
+              "image": { "de": "images/ordnen-destillation-de.svg", "en": "images/ordnen-destillation-en.svg" },
+              "alt":
+                {
+                  "de": "Destillation: A Kolben mit Salzwasser über dem Brenner, B Kühler am schrägen Rohr, C Tropfen fallen, D Glas mit klarem Wasser.",
+                  "en": "Distillation: A flask with salt water over the burner, B condenser around the slanted tube, C drops fall, D beaker with clear water.",
+                },
+              "caption":
+                {
+                  "de": "Destillieren von Salzwasser. Ebene: Stoff.",
+                  "en": "Distilling salt water. Level: substance.",
+                },
+              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+              "licence": "CC0-1.0",
+              "labels":
+                [
+                  {
+                    "marker": "A",
+                    "x": 13,
+                    "y": 43,
+                    "text":
+                      { "de": "Kolben mit Salzwasser über dem Brenner", "en": "Flask of salt water over the burner" },
+                  },
+                  {
+                    "marker": "B",
+                    "x": 55,
+                    "y": 31,
+                    "text": { "de": "Kühler: Er kühlt den Dampf", "en": "Condenser: it cools the vapour" },
+                  },
+                  { "marker": "C", "x": 86, "y": 65, "text": { "de": "Tropfen", "en": "Drops" } },
+                  {
+                    "marker": "D",
+                    "x": 70,
+                    "y": 77,
+                    "text": { "de": "Vorlage mit dem Destillat", "en": "Receiver with the distillate" },
+                  },
+                ],
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Destillat", "en": "Distillate" },
+              "explanation":
+                {
+                  "de": "Die Flüssigkeit, die beim Destillieren verdampft, abgekühlt und wieder aufgefangen wird.",
+                  "en": "The liquid that evaporates during distilling, is cooled and collected again.",
+                },
+            },
+            {
+              "type": "note",
+              "title": { "de": "Gefahr: Hitze", "en": "Danger: heat" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "Trage am Brenner immer eine Schutzbrille. Glas und Gestell sind auch nach dem Versuch noch heiß. Im Labor wird nichts probiert, auch nicht das gewonnene Salz oder Wasser.",
+                        "en": "Always wear safety goggles at the burner. Glass and stand stay hot after the experiment. Nothing is tasted in the lab, not even the salt or water you got.",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "single-choice",
+              "id": "erster-schritt-salz",
+              "text":
+                {
+                  "de": "Du hast einen Brocken Steinsalz. Was tust du zuerst, um das Salz zu reinigen?",
+                  "en": "You have a lump of rock salt. What do you do first to clean the salt?",
+                },
+              "options":
+                [
+                  {
+                    "text": { "de": "Ich filtriere den Brocken.", "en": "I filter the lump." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Durch einen Filter läuft nur etwas Flüssiges.",
+                        "en": "Only a liquid can run through a filter.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Ich dampfe den Brocken ein.", "en": "I boil the lump down." },
+                    "correct": false,
+                    "info": { "de": "Eindampfen setzt eine Flüssigkeit voraus.", "en": "Boiling down needs a liquid." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Ich zerkleinere ihn und löse das Salz in Wasser.",
+                        "en": "I crush it and dissolve the salt in water.",
+                      },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Erst dann trennt der Filter Schmutz und Salzlösung.",
+                        "en": "Only then can the filter separate dirt from salt solution.",
+                      },
+                  },
+                ],
+              "explanation":
+                { "de": "Überlege, was der nächste Schritt braucht.", "en": "Think about what the next step needs." },
+            },
+            {
+              "type": "ordering",
+              "id": "steinsalz-reihenfolge",
+              "text":
+                {
+                  "de": "Ordne die Schritte, um sauberes Salz aus Steinsalz zu gewinnen.",
+                  "en": "Put the steps in order to get clean salt from rock salt.",
+                },
+              "items":
+                [
+                  { "de": "Grob zerstoßen", "en": "Crush lumps" },
+                  { "de": "Salz lösen", "en": "Dissolve salt" },
+                  { "de": "Durch Filter gießen", "en": "Pour through filter" },
+                  { "de": "Wasser weg heizen", "en": "Boil off water" },
+                ],
+              "hint":
+                {
+                  "de": "Was braucht ein Filter, und was muss am Ende verschwinden?",
+                  "en": "What does a filter need, and what has to go at the end?",
+                },
+              "explanation": { "de": "Jeder Schritt bereitet den nächsten vor.", "en": "Each step prepares the next." },
+            },
+            {
+              "type": "matching",
+              "id": "verfahren-eigenschaft",
+              "text":
+                { "de": "Welchen Unterschied nutzt jedes Verfahren?", "en": "Which difference does each method use?" },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "Absetzen", "en": "Settling" },
+                    "right": { "de": "ungelöst und schwerer als Wasser", "en": "undissolved and denser than water" },
+                  },
+                  {
+                    "left": { "de": "Filtrieren", "en": "Filtering" },
+                    "right":
+                      { "de": "Körnchen passen nicht durch die Poren", "en": "grains do not fit through the pores" },
+                  },
+                  {
+                    "left": { "de": "Eindampfen", "en": "Boiling down" },
+                    "right": { "de": "gelöster Stoff bleibt zurück", "en": "dissolved substance stays behind" },
+                  },
+                  {
+                    "left": { "de": "Destillieren", "en": "Distilling" },
+                    "right":
+                      { "de": "verdampfte Flüssigkeit wird aufgefangen", "en": "evaporated liquid is collected" },
+                  },
+                ],
+              "explanation":
+                { "de": "Die Eigenschaft bestimmt das Verfahren.", "en": "The property decides the method." },
+            },
+            {
+              "type": "generated",
+              "id": "verfahren-waehlen",
+              "given": { "a": { "pick": 1, "from": { "data": "ordnen-verfahren" } } },
+              "task":
+                {
+                  "text": { "de": "{{a.auftrag}} Welches Verfahren passt?", "en": "{{a.auftrag}} Which method fits?" },
+                },
+              "answer": { "value": "a.r", "compare": { "choice": "[a.o1, a.o2, a.o3, a.o4]" } },
+              "mistakes":
+                [
+                  { "value": "a.x1", "message": { "de": "{{a.m1}}", "en": "{{a.m1}}" } },
+                  { "value": "a.x2", "message": { "de": "{{a.m2}}", "en": "{{a.m2}}" } },
+                  { "value": "a.x3", "message": { "de": "{{a.m3}}", "en": "{{a.m3}}" } },
+                ],
+              "hint":
+                {
+                  "de": "Frag zweimal: Ist der Stoff gelöst? Brauchst du am Ende den Feststoff oder die Flüssigkeit?",
+                  "en": "Ask twice: is the substance dissolved? Do you need the solid or the liquid at the end?",
+                },
+              "steps": [{ "de": "Passend ist: {{a.r}}.", "en": "The fitting method: {{a.r}}." }],
+            },
+            {
+              "type": "multiple-choice",
+              "id": "destillat",
+              "text": { "de": "Du destillierst Salzwasser. Was stimmt?", "en": "You distil salt water. What is true?" },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "In der Vorlage sammelt sich Wasser ohne Salz.",
+                        "en": "Water without salt collects in the receiver.",
+                      },
+                    "correct": true,
+                    "info":
+                      { "de": "Das Salz verdampft nicht mit.", "en": "The salt does not evaporate with the water." },
+                  },
+                  {
+                    "text": { "de": "Im Kolben bleibt das Salz zurück.", "en": "The salt stays behind in the flask." },
+                    "correct": true,
+                    "info":
+                      { "de": "Nur das Wasser geht als Dampf über.", "en": "Only the water goes over as vapour." },
+                  },
+                  {
+                    "text": { "de": "Das Salz verschwindet beim Sieden.", "en": "The salt disappears while boiling." },
+                    "correct": false,
+                    "info": { "de": "Es ist noch da, im Kolben.", "en": "It is still there, in the flask." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Im Kühler wird der Dampf wieder flüssig.",
+                        "en": "In the condenser the vapour turns liquid again.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Er kühlt dort ab.", "en": "It cools down there." },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Das Destillat schmeckt salzig, weil es aus Salzwasser kommt.",
+                        "en": "The distillate tastes salty because it comes from salt water.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Das Salz bleibt im Kolben, und probiert wird nie.",
+                        "en": "The salt stays in the flask, and nothing is ever tasted.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Es fehlt noch eine richtige Aussage. Verfolge den Weg: Kolben, Kühler, Vorlage.",
+                  "en": "A true statement is missing. Follow the way: flask, condenser, receiver.",
+                },
+              "links":
+                [
+                  {
+                    "title": { "de": "Destillation (Wikipedia)", "en": "Distillation (Wikipedia, German)" },
+                    "url": "https://de.wikipedia.org/wiki/Destillation",
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Destillieren trennt Verdampfbares vom Nichtverdampfenden.",
+                  "en": "Distilling separates what evaporates from what does not.",
+                },
+            },
+          ],
+      },
+    ],
+}
