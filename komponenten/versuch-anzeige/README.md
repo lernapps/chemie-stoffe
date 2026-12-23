@@ -75,6 +75,18 @@ Leitfähigkeit, Glimmspan-, Kalkwasser- und Knallgasprobe.
   `--page-accent`, `--page-on-accent`.
 - Größe: etwa 14 kB gzip (Grenze 20 kB), davon gut die Hälfte Sicherheitszeichen.
 
+## Herkunft der Zeichen
+
+Die Pfade in `VersuchZeichen.ts` stammen aus gemeinfreien Dateien von Wikimedia Commons, abgerufen am 2026-12-23; die
+Pfaddaten sind unverändert, nur in TypeScript übertragen:
+[ISO 7010 M004](https://commons.wikimedia.org/wiki/File:ISO_7010_M004.svg) (`schutzbrille`),
+[ISO 7010 M009](https://commons.wikimedia.org/wiki/File:ISO_7010_M009.svg) (`handschuhe`),
+[GHS02](https://commons.wikimedia.org/wiki/File:GHS-pictogram-flamme.svg),
+[GHS03](https://commons.wikimedia.org/wiki/File:GHS-pictogram-rondflam.svg),
+[GHS05](https://commons.wikimedia.org/wiki/File:GHS-pictogram-acid.svg),
+[GHS07](https://commons.wikimedia.org/wiki/File:GHS-pictogram-exclam.svg).
+Das Zeichen `abzug` (in `VersuchAnzeige.vue`) ist selbst gezeichnet und kein genormtes Zeichen.
+
 ## Erweitern (Waage, Ballon, Erlenmeyerkolben: #419)
 
 1. Gerät: Name in `Geraet`, Feld in `Stand`, Wörter in `Texte`, Zeile in `ablesungen` (`VersuchAnzeige.ts`, mit Test).
