@@ -51,35 +51,32 @@
                 [
                   {
                     "text":
-                      {
-                        "de": "Ein weißer Stoff: Zucker, der nur geschmolzen war",
-                        "en": "A white substance: sugar that has only melted",
-                      },
+                      { "de": "Weißer Zucker, der nur geschmolzen ist", "en": "White sugar that has only melted" },
                     "correct": false,
                     "info":
                       {
-                        "de": "Idee: „Erhitzen schmilzt nur.“ Schritt 2 und 3 prüfen das.",
-                        "en": "Idea: “heating only melts”. Steps 2 and 3 test it.",
+                        "de": "Dahinter steckt die Idee „Erhitzen schmilzt nur.“ Schritt 2 und 3 prüfen das.",
+                        "en": "This is the idea “heating only melts”. Steps 2 and 3 test it.",
                       },
                   },
                   {
                     "text":
                       {
-                        "de": "Kein Stoff: Der Zucker ist ganz verbrannt",
-                        "en": "No substance: the sugar has burnt up completely",
+                        "de": "Gar nichts, weil der Zucker ganz verbrennt",
+                        "en": "Nothing at all, as the sugar burns up completely",
                       },
                     "correct": false,
                     "info":
                       {
-                        "de": "Idee: „Beim Verbrennen verschwindet Stoff.“ Schritt 3 prüft das.",
-                        "en": "Idea: “burning makes matter vanish”. Step 3 tests it.",
+                        "de": "Dahinter steckt die Idee „Beim Verbrennen verschwindet Stoff.“ Schritt 3 prüft das.",
+                        "en": "This is the idea “burning makes matter vanish”. Step 3 tests it.",
                       },
                   },
                   {
                     "text":
                       {
-                        "de": "Ein schwarzer Stoff: etwas anderes als Zucker",
-                        "en": "A black substance: something other than sugar",
+                        "de": "Ein schwarzer Stoff, der kein Zucker mehr ist",
+                        "en": "A black substance that is no longer sugar",
                       },
                     "correct": true,
                     "info": { "de": "Schritt 3 zeigt es.", "en": "Step 3 shows it." },
@@ -277,8 +274,8 @@
                     correct: false,
                     info:
                       {
-                        de: "Idee: „An beiden Polen passiert dasselbe.“ Schritt 3 prüft das.",
-                        en: "Idea: “the same happens at both poles”. Step 3 tests it.",
+                        de: "Dahinter steckt die Idee „An beiden Polen passiert dasselbe.“ Schritt 3 prüft das.",
+                        en: "This is the idea “the same happens at both poles”. Step 3 tests it.",
                       },
                   },
                   {
@@ -286,8 +283,8 @@
                     correct: false,
                     info:
                       {
-                        de: "Idee: „Am Pluspol entsteht mehr, denn Plus heißt mehr.“ Schritt 3 prüft das.",
-                        en: "Idea: “more forms at the plus pole, because plus means more”. Step 3 tests it.",
+                        de: "Dahinter steckt die Idee „Am Pluspol entsteht mehr, denn Plus heißt mehr.“ Schritt 3 prüft das.",
+                        en: "This is the idea “more forms at the plus pole, because plus means more”. Step 3 tests it.",
                       },
                   },
                   {
@@ -370,7 +367,7 @@
                   "de":
                     "Dann kommen die Gasproben: Das Gas aus Rohr A (Minuspol) verbrennt bei der **Knallgasprobe** mit „Plopp“, es ist
                     **Wasserstoff**. Im Gas aus Rohr B (Pluspol) flammt der Glimmspan auf (**Glimmspanprobe**), es ist
-                    **Sauerstoff**. Die Blasen waren also weder Wasserdampf noch Luft. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine
+                    **Sauerstoff**. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine
                     Verbindung. Wasserstoff und Sauerstoff sind Elemente.
 
 
@@ -379,7 +376,7 @@
                   "en":
                     "Then come the gas tests: the gas from tube A (minus pole) burns with a “pop” in the **squeaky pop test**, it is **hydrogen**.
                     In the gas from tube B (plus pole) a glowing splint flares up (**glowing splint test**), it is **oxygen**.
-                    So the bubbles were neither water vapour nor air. From **one** substance **two** new ones have formed: water is a compound. Hydrogen and oxygen
+                    From **one** substance **two** new ones have formed: water is a compound. Hydrogen and oxygen
                     are elements.
 
 

@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Ein Bild im Labor zeigt Salzwasser. Du siehst darauf blaue und orange Kugeln. Ist das ein Foto?"
-          en: "A picture in the lab shows salt water. You see blue and orange balls in it. Is that a photo?"
+          de: "Salzwasser sieht klar aus. Ein Bild zeigt darin blaue und orange Kugeln. Ist das ein Foto?"
+          en: "Salt water looks clear. A picture shows blue and orange balls in it. Is that a photo?"
       - type: text
         text:
           de: "*Danach kannst du sagen, was ein Modell zeigt, was es weglässt und welcher Art es ist.*"

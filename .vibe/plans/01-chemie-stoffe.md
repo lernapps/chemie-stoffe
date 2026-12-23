@@ -76,7 +76,7 @@ Alle anderen Gefahren sind ungeprüft: erst belegen, sonst weglassen. Spiritus (
 
 ### Stoffwerte: geprüft und Befunde
 
-Übereinstimmend mit Wikipedia: Wasser 0 / 100 °C, 0,998 g/cm³; Kochsalz 801 / 1461 °C, 358 g/L, 2,16; Ethanol −114,5 / 78 °C, 0,789; Kupfer 1085 / 2595 °C, 8,96; Eisen 1539 / 3070 °C, 7,87; Zucker 1,57; Gips 2,31, Mohshärte 2; Sauerstoff −218 / −183 °C.
+Übereinstimmend mit Wikipedia: Wasser 0 / 100 °C, 0,998 g/cm³; Kochsalz 801 / 1461 °C, 358 g/L, 2,16; Ethanol −114,5 / 78 °C, 0,789; Kupfer 1085 / 2595 °C, 8,96; Eisen 1539 / 2861 °C (Siedetemperatur nach der Elementtabelle von Klett 2023, https://www.klett.de/inhalt/media_fast_path/32/Chemische_Elemente.108397.pdf), 7,87; Zucker 1,57; Gips 2,31, Mohshärte 2; Sauerstoff −218 / −183 °C.
 
 Befunde zu `daten/stoffe.yaml` (an den Orchestrator, nicht selbst geändert):
 1. Gips `leitet: nein` ist für die Lösung falsch oder mindestens irreführend: gesättigtes Gipswasser (gut 2 g/L) leitet; grobe Schätzung aus Ionenleitfähigkeiten um 2 mS/cm, mehr als Leitungswasser (0,05–0,5 mS/cm nach Wikipedia). Nicht gemessen. Steckbrief: "fest: nein · in Wasser: ja, schwach"; vor dem Bau der Seite bestätigen.

@@ -60,6 +60,9 @@ whose sign says nothing about the outcome, and use the sign openly in the text. 
 for solid, liquid and gas, data field `frage`). An element or metal "cannot be split into other substances": never write that
 heat or current never turn it into another substance (copper turns into copper oxide).
 
+In a long `generated` task only the question is bold: mark it with `**` and set the rest normal in `app.css`
+(by exercise id). No-break space before °C and hPa (`src/zustaende/zustand-vorhersagen.yaml`, its data file).
+
 ## Figures
 
 Own SVG in `src/images/` or free licence with credit. Each picture names its level: Stoff (green), Teilchen (blue),
@@ -68,7 +71,7 @@ Lamp `true`, `false` or `"schwach"`: gypsum dry off, in distilled water `"schwac
 
 ## Sources
 
-As under "Notes" of the plan. Check each substance value at its source; hazards with a manufacturer's safety data sheet, ECHA or RiSU (never
+As under "Notes" of the plan. Boiling temperature of iron 2861 °C (element table, Ernst Klett Verlag 2023). Check each substance value at its source; hazards with a manufacturer's safety data sheet, ECHA or RiSU (never
 `gestis-api.dguv.de`, no token that was not given to us); else delete them or mark them as unchecked. Squeaky pop test
 without amounts or instructions.
 

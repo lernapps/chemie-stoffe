@@ -19,8 +19,8 @@
               type: text,
               text:
                 {
-                  de: "Im Laborschrank steht ein Glas mit weißem Pulver. Ein Schild fehlt. Wie bekommst du heraus, was darin ist?",
-                  en: "A jar of white powder stands in the lab cupboard. It has no label. How can you find out what is inside?",
+                  de: "Im Laborschrank steht ein Glas mit weißem Pulver. Auf dem Glas klebt kein Schild. Wie findest du heraus, was darin ist?",
+                  en: "A jar of white powder stands in the lab cupboard. There is no label on the jar. How can you find out what is inside?",
                 },
             },
             {

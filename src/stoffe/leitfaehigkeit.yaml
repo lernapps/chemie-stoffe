@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Zwei Gläser, kein Etikett: In einem ist Kochsalz, im anderen Zucker. Kann Strom dir im Labor beim Unterscheiden helfen?"
-          en: "Two jars, no labels: one holds table salt, the other sugar. Can electricity help you tell them apart in the lab?"
+          de: "Kochsalz und Zucker sehen fast gleich aus. Ein Prüfgerät hat zwei Stäbe und eine Lampe. Fließt Strom, leuchtet die Lampe. Kannst du die beiden damit unterscheiden?"
+          en: "Table salt and sugar look almost the same. A tester has two rods and a lamp. If current flows, the lamp lights up. Can you use it to tell the two apart?"
       - type: text
         text:
           de: "*Danach kannst du mit einem Versuch prüfen, ob etwas Strom leitet.*"

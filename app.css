@@ -1,0 +1,4 @@
+/* „Zustand bestimmen“: der lange Aufgabentext steht normal, fett ist nur die Frage (im Text mit ** markiert). */
+#zustand-bestimmen .question-text {
+  font-weight: 400;
+}
