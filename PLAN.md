@@ -7,9 +7,28 @@ Lies diese Datei, `/home/user/vorgaben/konzepte/epic/regeln.md` (gilt vor dem Is
 
 - Recherche und Plan genehmigt (Orchestrator im Auftrag des Menschen). Werkzeugplan in Phase `code`.
 - Gerüst steht: 4 Kapitel, 15 Platzhalter-Seiten (de, en), C-01/C-02 eingebunden, `lernapps check` grün (nur Hinweise).
-- Nächstes: **Musterseite `src/stoffe/leitfaehigkeit.yaml`**, Prüfung durch einen frischen Agenten als Lernender und
-  fachlich. Danach Haltepunkt "pattern page" des Werkzeugs (braucht eine Antwort; nicht selbst beantworten).
+- Musterseite `src/stoffe/leitfaehigkeit.yaml` gebaut (de, en). Nächstes: ihre Prüfung durch einen frischen Agenten
+  als Lernender und fachlich. Danach Haltepunkt "pattern page" des Werkzeugs (braucht eine Antwort; nicht selbst beantworten).
   Dann die Kapitel parallel.
+
+## Muster der Musterseite (übernehmen)
+
+- Aufbau: `warum` (Fall in 2 Absätzen, Wahl des Aufbaus, „Das siehst du / Das bedienst du“, Versuch) → `regel`
+  (Beobachtungen vergleichen, dann `definition`) → `beispiel` (zweite Frage, Versuch, Deutung, Steckbrief, Kästen
+  „sauber prüfen“ und „Gefahr“) → `uebung`.
+- Versuch: Sätze nennen nur Sichtbares; `nojs` nennt alle Ergebnisse; `texte` je Versuch für die genutzten Teile.
+- Übungen: eine vor dem Versuch, dann `generated`, Transfer auf Neues (mc), Fehlvorstellung (true-false), Ablauf
+  (ordering, kurze Einträge: bei 360 px bricht lange Schrift im Wort). `explanation` erscheint auch nach falscher
+  Antwort (nicht bei true-false): sie nennt den Weg, nie die Antwort.
+- `generated` mit Auswahl: je Rolle eine Datei (`src/data/<kapitel>-…`, Feld `rang`), Optionen
+  `map(sortBy([…], rang), name)`, je falscher Rolle eine `mistakes`-Meldung; dazu `test/naiv/<id>.ts` (Export
+  `naiv(optionen)`), geprüft von `test/generated.test.ts` über 67 Seeds (`npx vp test run`).
+- Ansehen: `LERNAPPS_CHROMIUM=/opt/pw-browsers/chromium npx playwright test --trace off`.
+- Textmenge: höchstens 350 Wörter und wenige Textblöcke am Stück (Hinweis `explainer-text-load`).
+- Nachtrag 2 (Koordinator): `gestis-api.dguv.de` und nicht erhaltene Tokens/Schlüssel sind tabu. Gefahren mit
+  Sicherheitsdatenblättern, ECHA oder RiSU belegen; Unbelegtes streichen oder als ungeprüft nennen.
+- Belege der Musterseite: RiSU (keine Geschmacksproben; Schutzkleinspannung bis 25 V AC), Wikipedia „Elektrische
+  Leitfähigkeit“. Ungeprüft: Gipswasser lässt die Lampe schwach leuchten; Zuckerlösung leitet nicht (Grundwissen).
 
 ## Befehle
 
@@ -27,10 +46,10 @@ git push -u origin work          # nie main, nie --no-verify
 
 | Wer | ändert nur |
 |---|---|
-| Kapitelbauer `stoffe` | `src/stoffe/`, `src/data/stoffe-*.yaml`, `src/images/stoffe-*` |
-| Kapitelbauer `zustaende` | `src/zustaende/`, `src/data/zustaende-*.yaml`, `src/images/zustaende-*` |
-| Kapitelbauer `ordnen` | `src/ordnen/`, `src/data/ordnen-*.yaml`, `src/images/ordnen-*` |
-| Kapitelbauer `teilchen` | `src/teilchen/`, `src/data/teilchen-*.yaml`, `src/images/teilchen-*` |
+| Kapitelbauer `stoffe` | `src/stoffe/`, `src/data/stoffe-*.yaml`, `src/images/stoffe-*`, `test/naiv/` |
+| Kapitelbauer `zustaende` | `src/zustaende/`, `src/data/zustaende-*.yaml`, `src/images/zustaende-*`, `test/naiv/` |
+| Kapitelbauer `ordnen` | `src/ordnen/`, `src/data/ordnen-*.yaml`, `src/images/ordnen-*`, `test/naiv/` |
+| Kapitelbauer `teilchen` | `src/teilchen/`, `src/data/teilchen-*.yaml`, `src/images/teilchen-*`, `test/naiv/` |
 | Koordinator | `src/app.yaml`, `src/components/`, `komponenten/`, `PLAN.md`, `.vibe/`, `app-content`, Konfiguration |
 
 - Parallel bauen: je Kapitel ein eigener `git worktree` (sonst bricht ein halbes Kapitel den Build der anderen), dort

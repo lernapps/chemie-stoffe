@@ -1,0 +1,13 @@
+# Proben, bei denen die Lampe leuchtet. `rang` ordnet die vier Optionen; alle Ränge dieser vier Dateien sind verschieden.
+- name: { de: Salzwasser, en: Salt water }
+  rang: 1
+- name: { de: In Wasser gerührter Gips, en: Gypsum stirred into water }
+  rang: 4
+- name: { de: Kupferdraht, en: Copper wire }
+  rang: 7
+- name: { de: Eisennagel, en: Iron nail }
+  rang: 10
+- name: { de: Mine aus Graphit, en: Graphite pencil lead }
+  rang: 13
+- name: { de: Wasser mit Zucker und Salz, en: Water with sugar and salt }
+  rang: 14

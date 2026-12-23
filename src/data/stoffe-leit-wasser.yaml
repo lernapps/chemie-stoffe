@@ -1,0 +1,5 @@
+# Klare Flüssigkeiten: Lampe aus.
+- name: { de: Destilliertes Wasser, en: Distilled water }
+  rang: 3
+- name: { de: Zuckerwasser, en: Sugar water }
+  rang: 12
