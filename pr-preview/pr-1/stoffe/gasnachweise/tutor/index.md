@@ -49,11 +49,13 @@ Drei Gase stehen in drei Gläsern. Alle sind farblos. Du kannst sie nicht am Aus
 
 **Gas A:** Glimmspanprobe. Ein **Glimmspan** ist ein dünner Holzstab, der nicht mehr mit einer Flamme brennt, sondern nur noch glimmt.
 
-- Aufgabe `vermuten-gase` (unten)
+Am Versuch steht „brandfördernd“: Gas A lässt Feuer stärker brennen. Schau, was das bei einem Span heißt, der nur noch glimmt.
 
 Interaktiv: Ein glimmender Span wird in das Gas A gehalten und flammt hell auf.
 
 **Gas B:** Kalkwasserprobe. **Kalkwasser** ist eine klare Flüssigkeit, in der etwas gelöschter Kalk (Calciumhydroxid) gelöst ist. Sie ist ätzend.
+
+- Aufgabe `vermuten-gase` (unten)
 
 Interaktiv: Gas B strömt durch klares Kalkwasser. Es wird trüb.
 
@@ -105,14 +107,14 @@ Im nächsten Kapitel wird aus festen Stoffen Flüssigkeit und Gas.
 
 ### Aufgabe vermuten-gase
 
-- Aufgabe: Vermute zuerst: Was tut der glimmende Span, wenn er in Gas A kommt?
+- Aufgabe: Vermute zuerst: Was passiert mit dem klaren Kalkwasser, wenn Gas B hindurchströmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er geht im Gas sofort ganz aus. – Idee: „Gas erstickt jedes Feuer.“ Schritt 2 prüft das.
-  - ✗ Er glimmt im Gas einfach weiter. – Idee: „Was man nicht sieht, tut nichts.“ Schritt 2 prüft das.
-  - ✓ Er brennt im Gas mit Flamme auf. – Schritt 2 zeigt es.
-- Lösung: Er brennt im Gas mit Flamme auf.
-- Erklärung: Die Versuche zeigen, was stimmt.
+  - ✗ Es bleibt so klar wie vorher. – Idee: „Ein farbloses Gas ändert nichts.“ Schritt 2 prüft das.
+  - ✓ Es wird nach und nach trüb. – Schritt 2 zeigt es.
+  - ✗ Es wird nach und nach blau. – Idee: „Ein Nachweis zeigt sich immer als Farbe.“ Schritt 2 prüft das.
+- Lösung: Es wird nach und nach trüb.
+- Erklärung: Der Versuch zeigt, was stimmt.
 - Link: [../?via=tutor#vermuten-gase](../?via=tutor#vermuten-gase)
 
 ### Aufgabe probe-waehlen

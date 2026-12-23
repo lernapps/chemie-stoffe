@@ -49,11 +49,13 @@ Three gases stand in three jars. All are colourless. You cannot tell them apart 
 
 **Gas A:** glowing splint test. A **splint** is a thin strip of wood. A **glowing splint** no longer burns with a flame, it only glows.
 
-- Exercise `vermuten-gase` (below)
+The experiment is marked “oxidising”: gas A makes fires burn harder. Watch what that means for a splint that only glows.
 
 Interactive: A glowing splint is held in gas A and bursts into flame.
 
 **Gas B:** limewater test. **Limewater** is a clear liquid with a little slaked lime (calcium hydroxide) dissolved in it. It is corrosive.
+
+- Exercise `vermuten-gase` (below)
 
 Interactive: Gas B flows through clear limewater. It turns cloudy.
 
@@ -105,14 +107,14 @@ In the next chapter solids turn into liquids and gases.
 
 ### Exercise vermuten-gase
 
-- Task: Guess first: what does the glowing splint do when it enters gas A?
+- Task: Guess first: what happens to the clear limewater when gas B flows through it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ It goes out completely in the gas. – Idea: “gas smothers every fire”. Step 2 tests it.
-  - ✗ It simply keeps glowing in the gas. – Idea: “what you cannot see does nothing”. Step 2 tests it.
-  - ✓ It bursts into flame in the gas. – Step 2 shows it.
-- Solution: It bursts into flame in the gas.
-- Explanation: The experiments show what is right.
+  - ✗ It stays as clear as before. – Idea: “a colourless gas changes nothing”. Step 2 tests it.
+  - ✓ It gradually turns cloudy. – Step 2 shows it.
+  - ✗ It gradually turns blue. – Idea: “a test always shows as a colour”. Step 2 tests it.
+- Solution: It gradually turns cloudy.
+- Explanation: The experiment shows what is right.
 - Link: [../?via=tutor#vermuten-gase](../?via=tutor#vermuten-gase)
 
 ### Exercise probe-waehlen

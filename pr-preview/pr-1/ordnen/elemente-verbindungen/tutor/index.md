@@ -69,13 +69,13 @@ Filtrieren, Eindampfen und Destillieren trennen nur **Gemische**. Die Stoffe dar
 
 ### Strom durch Wasser
 
-- Aufgabe `vermuten-wasser` (unten)
+Deine Lehrkraft leitet **Gleichstrom** durch Wasser, also Strom, der immer in dieselbe Richtung fließt, wie aus einer Batterie. Die Stromquelle hat einen **Minuspol (−)** und einen **Pluspol (+)**. Dem Wasser ist etwas **Natriumsulfat** zugesetzt, ein Salz, damit es gut leitet. Es ist nicht als Gefahrstoff eingestuft. Oben in zwei Rohren wird gesammelt, was entsteht: Rohr A steht am Minuspol, Rohr B am Pluspol.
 
-Deine Lehrkraft leitet **Gleichstrom** durch Wasser, also Strom, der immer in dieselbe Richtung fließt, wie aus einer Batterie. Die Stromquelle hat einen **Minuspol (−)** und einen **Pluspol (+)**. Dem Wasser ist etwas **Natriumsulfat** zugesetzt, ein Salz, damit es gut leitet. Es ist nicht als Gefahrstoff eingestuft. Oben in zwei Rohren wird gesammelt, was entsteht.
+- Aufgabe `vermuten-wasser` (unten)
 
 Interaktiv: Zwei Rohre stehen in Wasser, A am Minuspol, B am Pluspol. Fließt Gleichstrom, sammelt sich in Rohr A doppelt so viel Gas wie in Rohr B.
 
-Dann kommen die Gasproben: Das Gas aus Rohr A (Minuspol) verbrennt bei der **Knallgasprobe** mit „Plopp“, es ist **Wasserstoff**. Im Gas aus Rohr B (Pluspol) flammt der Glimmspan auf (**Glimmspanprobe**), es ist **Sauerstoff**. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine Verbindung. Wasserstoff und Sauerstoff sind Elemente.
+Dann kommen die Gasproben: Das Gas aus Rohr A (Minuspol) verbrennt bei der **Knallgasprobe** mit „Plopp“, es ist **Wasserstoff**. Im Gas aus Rohr B (Pluspol) flammt der Glimmspan auf (**Glimmspanprobe**), es ist **Sauerstoff**. Die Blasen waren also weder Wasserdampf noch Luft. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine Verbindung. Wasserstoff und Sauerstoff sind Elemente.
 
 Zum Zerlegen einer Verbindung braucht es also ein **chemisches** Verfahren, etwa elektrischen Strom oder starkes Erhitzen. Dabei entstehen neue Stoffe mit neuen Eigenschaften.
 
@@ -113,13 +113,13 @@ Im nächsten Kapitel schaust du, woraus Stoffe bestehen.
 
 ### Aufgabe vermuten-wasser
 
-- Aufgabe: Vermute zuerst: Du leitest Strom durch Wasser. Was entsteht?
+- Aufgabe: Vermute zuerst: Der Strom ist an, und in beiden Rohren sammelt sich Gas. Wo sammelt sich mehr?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wasserdampf, weil der Strom das Wasser heizt – Idee: „Strom heizt nur.“ Schritt 3 prüft das.
-  - ✓ Zwei neue Gase, weil der Strom das Wasser verändert – Schritt 3 zeigt die Mengen, die Proben darunter die Gase.
-  - ✗ Luft, weil der Strom sie aus dem Wasser treibt – Idee: „Blasen sind Luft.“ Die Gasproben prüfen das.
-- Lösung: Zwei neue Gase, weil der Strom das Wasser verändert
+  - ✗ In beiden Rohren gleich viel – Idee: „An beiden Polen passiert dasselbe.“ Schritt 3 prüft das.
+  - ✗ In Rohr B doppelt so viel wie in A – Idee: „Am Pluspol entsteht mehr, denn Plus heißt mehr.“ Schritt 3 prüft das.
+  - ✓ In Rohr A doppelt so viel wie in B – Schritt 3 zeigt es.
+- Lösung: In Rohr A doppelt so viel wie in B
 - Erklärung: Der Versuch zeigt, was stimmt.
 - Link: [../?via=tutor#vermuten-wasser](../?via=tutor#vermuten-wasser)
 
