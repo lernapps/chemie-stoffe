@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Kochsalz, Zucker und Gips stehen im Labor, doch die Etiketten fehlen. Woran kannst du sie unterscheiden?"
-          en: "Table salt, sugar and gypsum are in the lab, but the labels are missing. How can you tell them apart?"
+          de: "Kochsalz, Zucker und Gips stehen im Labor. Woran erkennst du sie, wenn die Etiketten fehlen?"
+          en: "Table salt, sugar and gypsum are in the lab. How can you tell which is which without labels?"
       - type: text
         text:
           de: "*Danach kannst du Stoffe mit ihren Eigenschaften beschreiben und unterscheiden.*"

@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Du legst ein Körnchen Farbstoff in stilles Wasser und rührst nicht. Was passiert mit der Zeit?"
-          en: "You put a grain of dye into still water and do not stir. What happens over time?"
+          de: "Du legst im Labor ein Körnchen Farbstoff in stilles Wasser. Du rührst nicht um. Was passiert mit der Zeit?"
+          en: "In the lab you put a grain of dye into still water. You do not stir. What happens over time?"
       - type: text
         text:
           de: "*Danach kannst du Mischen und Lösen mit Teilchen erklären.*"

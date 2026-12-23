@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort mit. Du hantierst mit Flammen und mit Stoffen. Regeln schützen dich dabei. Was kann passieren, wenn du etwas erhitzt?"
-          en: "Chemistry often happens in a laboratory. Imagine you work there. You handle flames and substances. Rules protect you while you do. What can happen when you heat something?"
+          de: "Chemie findet oft in einem Labor statt. Stell dir vor, du arbeitest dort mit. Du nutzt Flammen und verschiedene Stoffe. Regeln schützen dich dabei. Was kann passieren, wenn du etwas erhitzt?"
+          en: "Chemistry often happens in a laboratory. Imagine you work there. You use flames and different substances. Rules protect you while you do. What can happen when you heat something?"
       - type: text
         text:
           de: "*Danach kannst du Regeln und Gefahrenzeichen anwenden und sagen, wovor sie schützen.*"

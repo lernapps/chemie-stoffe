@@ -11,13 +11,13 @@ blocks:
   - type: section
     id: warum
     title:
-      de: Ist die Kugel ein Foto?
-      en: Is the ball a photo?
+      de: Ist das ein Foto?
+      en: Is that a photo?
     blocks:
       - type: text
         text:
-          de: "Blaue und orange Kugeln: So zeigt dir ein Bild im Labor Salzwasser. Ist das etwa ein Foto?"
-          en: "Blue and orange balls: that is how a picture in the lab shows you salt water. Could that be a photo?"
+          de: "Ein Bild im Labor zeigt Salzwasser. Du siehst darauf blaue und orange Kugeln. Ist das ein Foto?"
+          en: "A picture in the lab shows salt water. You see blue and orange balls in it. Is that a photo?"
       - type: text
         text:
           de: "*Danach kannst du sagen, was ein Modell zeigt, was es weglässt und welcher Art es ist.*"

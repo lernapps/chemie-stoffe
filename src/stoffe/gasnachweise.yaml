@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Drei Gläser sehen leer aus, doch in jedem ist ein anderes Gas. Wie findest du im Labor heraus, welches wo ist?"
-          en: "Three jars look empty, but each holds a different gas. How can you find out in the lab which is where?"
+          de: "Drei Gläser sehen leer aus, doch in jedem ist ein anderes Gas. Wie findest du im Labor heraus, welches Gas wo ist?"
+          en: "Three jars look empty, but each holds a different gas. How can you find out in the lab which gas is where?"
       - type: text
         text:
           de: "*Danach kannst du drei farblose Gase nachweisen und Befunde richtig deuten.*"
@@ -28,16 +28,14 @@ blocks:
           en: "You cannot tell the three apart by looking. But you can try out what they do. Such a check is called a **chemical test**."
       - type: text
         text:
-          de:
-            "**Gas A:** Glimmspanprobe. Ein **Glimmspan** ist ein dünner Holzstab, der nicht mehr mit einer Flamme brennt,
-            sondern nur noch glimmt.
+          de: "**Gas A:** Glimmspanprobe. Ein **Glimmspan** ist ein dünner Holzstab. Er brennt nicht
+            mehr mit Flamme, er glimmt nur noch.
 
 
             Am Versuch steht „brandfördernd“: Gas A lässt Feuer stärker brennen. Schau, was das bei einem Span heißt, der
             nur noch glimmt."
-          en:
-            "**Gas A:** glowing splint test. A **splint** is a thin strip of wood. A **glowing splint** no longer burns with a
-            flame, it only glows.
+          en: "**Gas A:** glowing splint test. A **splint** is a thin strip of wood. A **glowing splint** has no flame
+            any more. It only glows.
 
 
             The experiment is marked “oxidising”: gas A makes fires burn harder. Watch what that means for a splint that

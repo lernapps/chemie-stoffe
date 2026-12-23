@@ -11,21 +11,21 @@ blocks:
   - type: section
     id: warum
     title:
-      de: Das Messprotokoll
-      en: The measurement log
+      de: Eis über dem Brenner
+      en: Ice over the burner
     blocks:
       - type: text
         text:
-          de: "Ein Thermometer steckt in einem Glas mit Eis, und du heizt mit dem Brenner. Was zeigt es nach und nach?"
-          en: "A thermometer stands in a beaker of ice, and you heat it with a burner. What does it show bit by bit?"
+          de: "Ein Glas mit Eis steht in deinem Labor über dem Brenner. Ein Thermometer steckt darin. Was zeigt es beim Heizen?"
+          en: "A beaker of ice stands over the burner in your lab. A thermometer is in it. What does it show while heating?"
       - type: text
         text:
           de: "*Danach kannst du Schmelz- und Siedetemperatur aus Messungen ablesen und deuten.*"
           en: "*After this page you can read and interpret melting and boiling temperatures from measurements.*"
       - type: text
         text:
-          de: "Der Brenner bleibt dabei an. Alle abgelesenen Werte zusammen heißen **Messreihe**."
-          en: "The burner stays on. All the readings together are called a **series of measurements**."
+          de: "Der Brenner bleibt an. Du liest immer wieder die Temperatur ab. Alle Werte zusammen heißen **Messreihe**."
+          en: "The burner stays on. You read the temperature again and again. All the readings are called a **series of measurements**."
       - type: single-choice
         id: vermuten-schmelzen
         text:

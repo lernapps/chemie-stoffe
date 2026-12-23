@@ -24,8 +24,8 @@ blocks:
           en: "*After this page you can say how much of a substance dissolves and what happens when you boil it down.*"
       - type: text
         text:
-          de: "Im Labor nimmst du ein Glas mit Wasser. Kochsalz heißt auch Natriumchlorid. Du rührst nach und nach immer mehr davon dazu."
-          en: "In the lab you take a beaker of water. Table salt is also called sodium chloride. Bit by bit, you keep stirring in more of it."
+          de: "Im Labor nimmst du ein Glas mit Wasser. Du rührst nach und nach immer mehr Kochsalz hinein. Kochsalz heißt auch Natriumchlorid."
+          en: "In the lab you take a beaker of water. Bit by bit, you stir in more and more table salt. Table salt is also called sodium chloride."
       - type: single-choice
         id: vermuten-eindampfen
         text:

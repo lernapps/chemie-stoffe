@@ -19,8 +19,8 @@
               type: text,
               text:
                 {
-                  de: "Weißes Pulver, kein Schild: Du findest so ein Glas im Laborschrank. Wie bekommst du heraus, was darin ist?",
-                  en: "White powder, no label: you find a jar like that in the lab cupboard. How can you find out what is inside?",
+                  de: "Im Laborschrank steht ein Glas mit weißem Pulver. Ein Schild fehlt. Wie bekommst du heraus, was darin ist?",
+                  en: "A jar of white powder stands in the lab cupboard. It has no label. How can you find out what is inside?",
                 },
             },
             {
@@ -35,8 +35,8 @@
               type: text,
               text:
                 {
-                  de: "Es ist **Kochsalz**, **Zucker** oder **Gips**. Probiert wird nichts. Du hast aber einen **Prüfer** mit zwei Stäben und einer Lampe. Die Lampe leuchtet, wenn Strom fließt.",
-                  en: "It is **table salt**, **sugar** or **gypsum**. Nothing is tasted. But you have a **tester** with two rods and a lamp. The lamp lights up when current flows.",
+                  de: "Es ist **Kochsalz**, **Zucker** oder **Gips**. Probiert wird nichts. Du hast aber einen **Prüfer**. Er hat zwei Stäbe und eine Lampe. Die Lampe leuchtet, wenn Strom fließt.",
+                  en: "It is **table salt**, **sugar** or **gypsum**. Nothing is tasted. But you have a **tester**. It has two rods and a lamp. The lamp lights up when current flows.",
                 },
             },
             {

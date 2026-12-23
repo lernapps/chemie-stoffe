@@ -16,8 +16,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Eis schmilzt und Wasser siedet: Das hast du sicher schon gesehen. Was tun dabei die winzigen Teilchen im Wasser?"
-          en: "Ice melts and water boils: you have surely seen that. What do the tiny particles in water do meanwhile?"
+          de: "Eis schmilzt, und Wasser siedet: Das hast du sicher gesehen. Wasser besteht aus winzigen Teilchen. Was tun sie dabei?"
+          en: "Ice melts and water boils: you have surely seen that. Water is made of tiny particles. What do they do meanwhile?"
       - type: text
         text:
           de: "*Danach kannst du Zustände und Übergänge mit Teilchen erklären.*"
