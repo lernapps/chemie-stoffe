@@ -257,12 +257,12 @@ Kind hängen bleibt.
    welcher Knopf zu welchem Schritt gehört. Vorschlag: auf `teilchenmodell` zwei Sätze vor der Komponente: „Stell dir
    eine Lupe vor, die so stark vergrößert, dass du Teilchen siehst. Tippe auf ‚viel später‘ und vergleiche, wo die
    orangen Kugeln sind. ‚Pause‘ hält die Bewegung an.“ Auf der zweiten Seite: „Schritt 1 gehört zu ‚fest‘, Schritt 3 zu
-   ‚flüssig‘, Schritt 4 zu ‚gasförmig‘.“
+   ‚flüssig‘, die Blasen in Schritt 4 zu ‚gasförmig‘.“
 
 ## Funde: kann später
 
 8. **Rückmeldung ohne Denkfehler.** `src/zustaende/aggregatzustaende.yaml`, `uebergang-nennen` (399): Nur die
-   Gegenrichtung bekommt eine eigene Meldung. Bei fünf von sechs falschen Versuchen kam „Lies dazu noch einmal auf
+   Gegenrichtung bekommt eine eigene Meldung. Bei sechs von sechs falschen Stichproben kam „Lies dazu noch einmal auf
    dieser Seite nach“ (zum Beispiel Tau → „Resublimieren“, Parfüm → „Sublimieren“). Vorschlag: zwei weitere `mistakes`:
    „Ausgangszustand stimmt, Endzustand nicht“ und umgekehrt.
 9. **`true-false` ohne Weg.** `src/ordnen/reinstoffe-gemische.yaml`, `salzwasser-reinstoff` (383): Bei „Stimmt“ kommt
@@ -291,7 +291,7 @@ Kind hängen bleibt.
 15. **Bild `stoffe-laborszene.svg`, Feld C:** Die Person, die am Glas riecht, trägt keine Brille, wie die Person in D.
     „Schutzbrille tragen“ passt deshalb auch zu C. Vorschlag: C eine Brille zeichnen.
 16. **Seitenanfang und Seitenende** (`explainer-page-goal`): Keine Seite sagt am Anfang, was man danach kann, keine
-    endet mit dem nächsten Schritt; nach der letzten Übung kommt nur der Link „Weiter“. Kein Kapitel und auch die App
+    endet mit dem nächsten Schritt; nach der letzten Übung kommt nur der Link „Weiter“. Weder ein Kapitel noch die App
     hat einen Rückblick (`lernapps-explainer-design`, „Reward“). Vorschlag: je Seite ein Satz oben und einer unten; auf
     `modelle` ein Rückblick über den Steckbrief und die Lupe.
 17. **Steckbrief:** Auf `gasnachweise` kommt nichts in den Steckbrief (in `PLAN.md` begründet). Auf `schmelzen-sieden`
