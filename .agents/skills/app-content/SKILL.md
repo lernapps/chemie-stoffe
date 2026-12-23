@@ -45,11 +45,12 @@ result. Predict the state from temperature and place or pressure (`src/zustaende
 
 Own SVG in `src/images/` or free licence with credit. Each picture names its level: Stoff (green), Teilchen (blue),
 Formel (violet). `VersuchAnzeige` shows experiments, `TeilchenAnzeige` (`kugel`) particles; both only display.
-The lamp is on or off only: gypsum dry off, in distilled water on, with the sentence "leuchtet schwach".
+Lamp `true`, `false` or `"schwach"`: gypsum dry off, in distilled water `"schwach"`, picture and sentence alike.
 
 ## Sources
 
-As under "Notes" of the plan. Check each substance value at its source; hazards against GESTIS. Squeaky pop test
+As under "Notes" of the plan. Check each substance value at its source; hazards with a manufacturer's safety data sheet, ECHA or RiSU (never
+`gestis-api.dguv.de`, no token that was not given to us); else delete them or mark them as unchecked. Squeaky pop test
 without amounts or instructions.
 
 ## Adding a chapter or round
@@ -60,4 +61,4 @@ the map, structure as above. 3. Data in `src/data/`, images in `src/images/`. 4.
 
 ## Rules learned from mistakes
 
-None yet.
+The section "Muster der Musterseite" of `PLAN.md`: read it before every page.

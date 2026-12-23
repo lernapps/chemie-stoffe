@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: chemie-stoffe, first version
@@ -37,7 +37,7 @@ Lernende untersuchen Stoffe im virtuellen Labor, erkennen sie am Steckbrief, tre
   - Mindestens eine Übung sagt den Zustand aus Temperatur und Ort/Druck vorher (Wasser bei 95 °C auf der Zugspitze, bei 110 °C im Schnellkochtopf).
   - Lösen wird in Kapitel 4 mit Teilchen erklärt und geübt.
   - Kapitel 2 bis 4 beginnen mit einem Versuch (C-02).
-  - Gips: fest leitet nicht, in destilliertem Wasser schwach. Die Lampe zeigt das überall gleich (C-02 kennt nur an/aus: `lampe: true`, der Satz sagt "schwach"); Übungen werten Gipswasser als leitend.
+  - Gips: fest leitet nicht, in destilliertem Wasser schwach. Die Lampe zeigt das überall gleich (`lampe: "schwach"`, der Satz sagt "schwach"); Übungen werten Gipswasser als leitend.
   - Knallgas ohne Mengen und ohne Anleitung.
   - Phase Commit: Veröffentlichen, Listing, Push auf `main` und Katalog-PR werden nicht ausgeführt. Ende ist der PR `work` → `main`.
   - Die Musterseite prüft ein frischer Agent als Lernender. Vor dem PR zwei Prüfungen, je ein neuer Agent: Kind der Zielstufe (de und en); Chemie, Sicherheit, Bildrechte.
@@ -57,10 +57,22 @@ Geöffnet:
 
 Nicht geprüft:
 - Lehrplan NRW (Server: 503 / Verbindung abgebrochen) und die übrigen Länder.
-- GESTIS selbst (API: 401 Unauthorized). Gefahren nur aus Wikipedia (Ethanol H225/H319, GHS02+07; Sauerstoff GHS03+04; Calciumhydroxid fest H315/318/335, GHS05+07) und für Kalkwasser aus Suchauszügen von Sicherheitsdatenblättern (H315/H318). Der fachliche Prüfer gleicht vor dem PR mit GESTIS ab.
+- Gefahren: siehe "Gefahren" unten; GESTIS wird nicht benutzt.
 - Stickstoff, Wasserstoff, Kohlenstoffdioxid, Iod, Schwefel, Zink, Aluminium, Quecksilber und weitere Werte aus `daten/stoffe.yaml`, soweit oben nicht genannt.
 - Siedetemperatur von Wasser auf dem Berg (etwa 90 °C auf der Zugspitze, etwa 70 °C auf dem Mount Everest): aus dem Wissen, keine Quelle geöffnet.
 - Kein zweiter Erklärartikel je Baustein (Serlo o. Ä.) geöffnet; die Kapitelbauer öffnen je Seite einen, bevor sie verlinken.
+
+### Gefahren (belegt, Dokumente geöffnet 2026-12-23)
+
+| Stoff | H-Sätze, Zeichen | Beleg |
+|---|---|---|
+| Ethanol (rein) | H225, H319; GHS02, GHS07 | SDB Panreac, Rev. 04.07.2025, https://deca.upc.edu/en/laboratories/latem/security/reactius-quimics/ehanol-absolute-panreac.pdf |
+| Sauerstoff (verdichtet) | H270, H280; GHS03, GHS04 | SDB Air Liquide, 26.02.2020, https://at.airliquide.com/statics/2022-09/sauerstoff_verdichtet.pdf |
+| Calciumhydroxid (fest) | H315, H318, H335; GHS05, GHS07 | SDB winlab, Juni 2019, https://www.winlab.de/media/pdf/24/38/4f/Calciumhydroxid.pdf |
+| Kalkwasser (gesättigt) | H315, H318; GHS05 | SDB winlab, Juni 2019, https://www.winlab.de/media/pdf/c3/2f/a9/Calciumhydroxidloesung-gesaettigt.pdf |
+| Strom, Geschmacksproben | bis 25 V AC / 60 V DC; keine Proben von Unbekanntem | RiSU (Adresse oben), III-7.2 und II-1.9 |
+
+Alle anderen Gefahren sind ungeprüft: erst belegen, sonst weglassen. Spiritus (Gemisch) braucht sein eigenes SDB.
 
 ### Stoffwerte: geprüft und Befunde
 
@@ -225,8 +237,8 @@ Je Seite (Einstieg · Wechsel · Belohnung · Geschichte, dann Übungen):
   Übungen: `geruch-pruefen` sc (Einstieg) · `szene-fehler` matching an `labelled-figure` · `piktogramm-bedeutung` matching · `regeln-waehlen` mc · `bekannt-ungefaehrlich` true-false.
 - **`stoffe/stoffeigenschaften`**: Einstieg: Drei weiße Pulver: Woran unterscheidest du sie? · Wechsel: Versuch, Tabelle, ordnen · Belohnung: erste Zeilen des Steckbriefs · Geschichte: Pulver ohne Etikett.
   Übungen: `pulver-unterscheiden` sc · `eigenschaft-untersuchung` matching · `haerte-ordnen` ordering (Ritzprobe) · `dichte-sinkt` generated (welcher von vier Stoffen sinkt).
-- **`stoffe/leitfaehigkeit`**: Gips fest: Lampe aus; Gips in destilliertem Wasser: Lampe an, "leuchtet schwach". Einstieg: Womit prüfst du, ob Strom fließt? · Wechsel: wählen, Versuch, Steckbrief · Belohnung: Zeile Leitet Strom? · Geschichte: Salz und Zucker sehen gleich aus.
-  Übungen: `geraet-waehlen` sc · `lampe-leuchtet` generated (welche von vier Proben; 5 leitende Proben, je höchstens 20 %) · `leiter-finden` mc · `wasser-leitet-immer` true-false.
+- **`stoffe/leitfaehigkeit`**: Gips fest: Lampe aus; Gips in destilliertem Wasser: Lampe `schwach`. Einstieg: Womit prüfst du, ob Strom fließt? · Wechsel: wählen, Versuch, Steckbrief · Belohnung: Zeile Leitet Strom? · Geschichte: Salz und Zucker sehen gleich aus.
+  Übungen: `lampe-leuchtet` generated (welches von vier Gläsern) · `leiter-finden` mc · `fehler-finden` sc · `wasser-leitet-immer` sc · `pruefen-ordnen` ordering.
 - **`stoffe/loeslichkeit`**: Einstieg: Ist das Salz nach dem Rühren weg? · Wechsel: Versuch, rechnen, ordnen · Belohnung: Zeile Löst sich in Wasser? · Geschichte: Salz aus dem Wasser zurückholen.
   Übungen: `salz-weg` sc · `rest-bleibt` generated number (Zugabe minus Löslichkeit) · `eindampfen-schritte` ordering · `beobachtung-loesen` mc.
 - **`stoffe/gasnachweise`**: Einstieg: Drei farblose Gase in drei Gläsern: wie unterscheiden? · Wechsel: Versuch, zuordnen · Belohnung: du weist drei Gase nach; Rückblick auf den Steckbrief · Geschichte: Was steckt im Glas?.
