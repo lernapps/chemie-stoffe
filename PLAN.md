@@ -111,3 +111,10 @@ Nie `--no-verify`. Die `lernapps-*`-Skills nie ändern.
 - Vor `lernapps create` auch `src/` und `komponenten/` beiseitelegen und danach zurücklegen.
 - Offen bis zur App: `lernapps check`, `vp build` mit `vue-component`-Block. Geprüft: Demo in Chromium, Unit-Test und
   `vue-tsc` in einem Wegwerfordner, `readComponents` des Explainers ohne Befund.
+
+## C-02 `VersuchAnzeige` (gebaut ohne App-Gerüst)
+
+- `src/components/VersuchAnzeige.{vue,ts,test.ts}`, `VersuchZeichen.ts`; README, Demo, Prüfung in
+  `komponenten/versuch-anzeige/`. Vom Komponenten-Leser des Builds ohne Fehler gelesen; `lernapps check` steht aus.
+- Offen mit der App: vor `create` auch `src/` und `komponenten/` beiseitelegen; danach Test mit `vite-plus`,
+  `vp check --fix`, `lernapps check`; GESTIS je Versuch prüfen; prüfen, ob `lernapps check` `komponenten/` mag.
