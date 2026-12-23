@@ -1,37 +1,497 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: &id001
+title:
   de: Zustände im Teilchenmodell
   en: States in the particle model
-description: *id001
+description:
+  de: "Fest, flüssig, gasförmig: Du erklärst die Zustände und ihre Übergänge mit Teilchen."
+  en: "Solid, liquid, gas: explain the states and the changes between them with particles."
 competencies:
   - aggregatzustaende-mit-teilchenmodell
 blocks:
+  - type: section
+    id: warum
+    title:
+      de: Eis, Wasser, Dampf
+      en: Ice, water, steam
+    blocks:
+      - type: text
+        text:
+          de: "Du hast gesehen: Eis schmilzt, Wasser siedet. Was tun dabei die Teilchen? Die Lupe schaut in denselben Versuch hinein."
+          en: "You have seen it: ice melts, water boils. What do the particles do meanwhile? The magnifier looks into the same experiment."
+      - type: single-choice
+        id: vermuten-schmelzen
+        text:
+          de: "Vermute zuerst: Was ändert sich an den Wasser-Teilchen, wenn Eis schmilzt?"
+          en: "Guess first: what changes about the water particles when ice melts?"
+        options:
+          - text:
+              de: Sie werden selbst flüssig und weich.
+              en: They become liquid and soft themselves.
+            correct: false
+            info:
+              de: "Idee: „Teilchen sind kleine Stoffstücke.“ Vergleiche die Kugeln in beiden Bildern."
+              en: "Idea: “particles are tiny pieces of the substance”. Compare the balls in both pictures."
+          - text:
+              de: Sie verlassen ihre festen Plätze.
+              en: They leave their fixed places.
+            correct: true
+            info:
+              de: Die Lupe zeigt es.
+              en: The magnifier shows it.
+          - text:
+              de: Sie werden größer und rücken weit auseinander.
+              en: They grow bigger and move far apart.
+            correct: false
+            info:
+              de: "Idee: „Wärme macht Teilchen groß.“ Vergleiche Größe und Abstand in den Bildern."
+              en: "Idea: “warmth makes particles big”. Compare size and spacing in the pictures."
+        explanation:
+          de: Vergleiche die Bilder „fest“ und „flüssig“.
+          en: Compare the pictures “solid” and “liquid”.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete:
+            - brenner
+            - thermometer
+          sicherheit:
+            - schutzbrille
+          schritte:
+            - satz:
+                de: Im Becherglas ist Eis. Das Thermometer zeigt −10 °C.
+                en: There is ice in the beaker. The thermometer shows −10 °C.
+              inhalt:
+                fluessig: 0.75
+                farbe: farblos
+                eis: viel
+              stand:
+                thermometer: -10
+                brenner: false
+            - satz:
+                de: Der Brenner ist an. Das Eis schmilzt. Das Thermometer bleibt bei 0 °C stehen.
+                en: The burner is on. The ice melts. The thermometer stays at 0 °C.
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+                eis: wenig
+              stand:
+                thermometer: 0
+                brenner: true
+            - satz:
+                de: Alles ist flüssig. Das Thermometer steigt auf 50 °C.
+                en: Everything is liquid. The thermometer rises to 50 °C.
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+              stand:
+                thermometer: 50
+                brenner: true
+            - satz:
+                de: Im Wasser steigen große Blasen auf. Das Thermometer bleibt bei 100 °C stehen.
+                en: Large bubbles rise in the water. The thermometer stays at 100 °C.
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                blasen: true
+              stand:
+                thermometer: 100
+                brenner: true
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            thermometer:
+              de: "Thermometer: {t} °C"
+              en: "Thermometer: {t} °C"
+            brennerAn:
+              de: Brenner an
+              en: Burner on
+            brennerAus:
+              de: Brenner aus
+              en: Burner off
+        nojs:
+          de: Eis wird im Becherglas erhitzt. Bei −10 °C ist es fest, bei 0 °C schmilzt es, bei 50 °C ist alles flüssig, bei 100 °C steigen große Blasen auf.
+          en: Ice is heated in a beaker. At −10 °C it is solid, at 0 °C it melts, at 50 °C everything is liquid, at 100 °C large bubbles rise.
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: kugel
+          texte:
+            ebene:
+              de: Teilchen
+              en: Particles
+            wahl:
+              de: Zustand
+              en: State
+            pause:
+              de: Pause
+              en: Pause
+            weiter:
+              de: Bewegen
+              en: Move
+          arten:
+            - id: wasser
+              name:
+                de: Wasser-Teilchen
+                en: water particles
+          szenen:
+            - id: fest
+              name:
+                de: fest
+                en: solid
+              anordnung: fest
+              satz:
+                de: Die Teilchen liegen eng und geordnet. Jedes schwingt an seinem Platz.
+                en: The particles are close together and in order. Each vibrates in its place.
+              teilchen:
+                - art: wasser
+                  anzahl: 24
+            - id: fluessig
+              name:
+                de: flüssig
+                en: liquid
+              anordnung: fluessig
+              satz:
+                de: Die Teilchen liegen eng, aber ungeordnet. Sie gleiten aneinander vorbei.
+                en: The particles are close together but not in order. They slide past each other.
+              teilchen:
+                - art: wasser
+                  anzahl: 24
+            - id: gas
+              name:
+                de: gasförmig
+                en: gas
+              anordnung: gas
+              satz:
+                de: Die Teilchen sind weit voneinander entfernt und fliegen frei. Dazwischen ist nichts.
+                en: The particles are far apart and fly freely. There is nothing between them.
+              teilchen:
+                - art: wasser
+                  anzahl: 24
+        nojs:
+          de: "Teilchenbild mit immer 24 gleich großen Kugeln. Fest: eng und geordnet. Flüssig: eng und ungeordnet. Gasförmig: weit auseinander."
+          en: "Particle picture with always 24 balls of the same size. Solid: close and in order. Liquid: close and not in order. Gas: far apart."
+      - type: note
+        title:
+          de: "Gefahr: Hitze"
+          en: "Danger: heat"
+        blocks:
+          - type: text
+            text:
+              de: Erhitze nur im Unterricht mit deiner Lehrkraft und trage eine Schutzbrille.
+              en: Only heat things in class with your teacher and wear safety goggles.
+  - type: section
+    id: regel
+    title:
+      de: So erklärst du es
+      en: How to explain it
+    blocks:
+      - type: text
+        text:
+          de: Die Teilchen **ziehen sich an**. Sie bewegen sich aber auch, und zwar umso stärker, je wärmer der Stoff ist. Der Zustand hängt davon ab, was stärker ist. Die Zahl und die Größe der Teilchen bleiben gleich.
+          en: The particles **attract each other**. But they also move, and the warmer the substance, the more strongly. The state depends on which is stronger. The number and size of the particles stay the same.
+      - type: table
+        caption:
+          de: Die drei Zustände im Teilchenmodell
+          en: The three states in the particle model
+        header:
+          - de: Zustand
+            en: State
+          - de: Lage
+            en: Arrangement
+          - de: Bewegung
+            en: Movement
+        rowHeaders: true
+        rows:
+          - - de: fest
+              en: solid
+            - de: eng, geordnet
+              en: close, in order
+            - de: wackeln am Platz
+              en: vibrate in place
+          - - de: flüssig
+              en: liquid
+            - de: eng, ungeordnet
+              en: close, mixed up
+            - de: gleiten vorbei
+              en: slide past
+          - - de: gasförmig
+              en: gas
+            - de: weit auseinander
+              en: far apart
+            - de: fliegen frei
+              en: fly freely
+      - type: text
+        text:
+          de: "**Schmelzen:** Die Teilchen schwingen so stark, dass sie ihre Plätze verlassen.
+
+
+            **Sieden:** Überall im Stoff reißen sich Teilchen voneinander los. So entstehen Blasen aus Wasserdampf, also aus Wasser-Teilchen, nicht aus Luft.
+
+
+            Während des Schmelzens und Siedens dient die Wärme dazu, Teilchen voneinander zu trennen. Deshalb steigt die Temperatur solange nicht."
+          en: "**Melting:** the particles vibrate so strongly that they leave their places.
+
+
+            **Boiling:** everywhere in the substance particles break free from each other. This forms bubbles of steam, that is, of water particles, not of air.
+
+
+            While melting and boiling, the heat is used to separate particles from each other. That is why the temperature does not rise meanwhile."
+      - type: text
+        text:
+          de: "**Verdunsten** geht auch ohne Sieden: An der Oberfläche sind einzelne Teilchen schnell genug, um die Flüssigkeit zu verlassen. **Kondensieren** und **Erstarren** laufen umgekehrt: Die Teilchen werden langsamer und halten wieder zusammen."
+          en: "**Evaporating** also happens without boiling: at the surface, some particles are fast enough to leave the liquid. **Condensing** and **freezing** run the other way: the particles slow down and hold together again."
   - type: section
     id: uebung
     title:
       de: Übung
       en: Practice
     blocks:
-      - type: single-choice
-        id: platzhalter
+      - type: matching
+        id: zustand-beschreibung
         text:
-          de: Diese Seite ist im Aufbau. Was stimmt?
-          en: This page is under construction. What is true?
+          de: Ordne jedem Zustand die passende Beschreibung im Teilchenmodell zu.
+          en: Match each state with the fitting description in the particle model.
+        pairs:
+          - left:
+              de: fest
+              en: solid
+            right:
+              de: Teilchen dicht an dicht, schwingen an ihrem Platz
+              en: particles close together, vibrate in place
+          - left:
+              de: flüssig
+              en: liquid
+            right:
+              de: Teilchen dicht beieinander, wechseln ihre Plätze
+              en: particles close together, change places
+          - left:
+              de: gasförmig
+              en: gaseous
+            right:
+              de: Teilchen weit auseinander, frei beweglich
+              en: particles far apart, free to move
         explanation:
-          de: Platzhalter, wird ersetzt.
-          en: Placeholder, will be replaced.
+          de: Vergleiche, wie nah die Teilchen sind und ob sie feste Plätze haben.
+          en: Compare how close the particles are and whether they have fixed places.
+        links:
+          - title:
+              de: Aggregatzustand (Wikipedia)
+              en: State of matter (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Aggregatzustand
+      - type: single-choice
+        id: wasser-fliesst
+        text:
+          de: Warum fließt Wasser?
+          en: Why does water flow?
         options:
           - text:
-              de: Die Seite ist im Aufbau.
-              en: The page is under construction.
-            correct: true
-            info:
-              de: Richtig, der Inhalt folgt.
-              en: Right, the content follows.
-          - text:
-              de: Die Seite ist fertig.
-              en: The page is finished.
+              de: Die Teilchen sitzen fest an einem Platz.
+              en: The particles sit fixed in one place.
             correct: false
             info:
-              de: Nein, hier fehlt noch der Inhalt.
-              en: No, the content is still missing.
+              de: Feste Plätze haben die Teilchen in einem festen Stoff, zum Beispiel in Eis. Darum behält Eis seine Form.
+              en: Particles have fixed places in a solid, for example in ice. That is why ice keeps its shape.
+          - text:
+              de: Die Teilchen sind dicht beieinander, wechseln aber ihre Plätze.
+              en: The particles are close together but change places.
+            correct: true
+            info:
+              de: In einer Flüssigkeit können Teilchen aneinander vorbeigleiten.
+              en: In a liquid particles can slide past each other.
+          - text:
+              de: Die Teilchen sind weit auseinander.
+              en: The particles are far apart.
+            correct: false
+            info:
+              de: Weit auseinander sind die Teilchen in einem Gas, zum Beispiel in Wasserdampf.
+              en: Particles are far apart in a gas, for example in steam.
+          - text:
+              de: Die Teilchen selbst sind flüssig.
+              en: The particles themselves are liquid.
+            correct: false
+            info:
+              de: Flüssig kann nur der Stoff sein, also viele Teilchen zusammen.
+              en: Only the substance can be liquid, that is, many particles together.
+        explanation:
+          de: Denke daran, was die Teilchen in der Flüssigkeit tun.
+          en: Think of what the particles do in the liquid.
+        links:
+          - title:
+              de: Aggregatzustand (Wikipedia)
+              en: State of matter (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Aggregatzustand
+      - type: single-choice
+        id: teilchen-groesser
+        text:
+          de: Ein Stab aus Eisen wird heiß und dabei ein wenig länger. Was ist mit seinen Teilchen passiert?
+          en: An iron rod gets hot and a little longer. What has happened to its particles?
+        options:
+          - text:
+              de: Jedes Teilchen ist etwas größer geworden.
+              en: Each particle has become a little bigger.
+            correct: false
+            info:
+              de: Teilchen wachsen nicht. Was ändert sich durch Wärme?
+              en: Particles do not grow. What does warmth change?
+          - text:
+              de: Zwischen die Teilchen ist Luft geströmt.
+              en: Air has flowed between the particles.
+            correct: false
+            info:
+              de: Zwischen den Teilchen ist nichts, auch keine Luft.
+              en: There is nothing between the particles, not even air.
+          - text:
+              de: Sie schwingen stärker und brauchen mehr Platz.
+              en: They vibrate more strongly and need more room.
+            correct: true
+            info:
+              de: Der Abstand wächst, nicht das Teilchen.
+              en: The distance grows, not the particle.
+          - text:
+              de: Neue Eisen-Teilchen sind dazugekommen.
+              en: New iron particles have been added.
+            correct: false
+            info:
+              de: "Beim Erwärmen kommt nichts hinzu: Die Zahl bleibt gleich."
+              en: "Heating adds nothing: the number stays the same."
+        explanation:
+          de: Größe und Zahl der Teilchen bleiben gleich.
+          en: The size and number of particles stay the same.
+        links:
+          - title:
+              de: Aggregatzustand (Wikipedia)
+              en: State of matter (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Aggregatzustand
+      - type: text
+        text:
+          de: "**Zum Bild:** Vor dem Sieden sah der Ausschnitt aus der Flüssigkeit so aus wie im Kasten ganz oben. Die vier Kästen A bis D zeigen Vorschläge für den Dampf."
+          en: "**About the picture:** before boiling, the piece of liquid looked like the box at the top. The four boxes A to D are suggestions for the steam."
+      - type: figure
+        image: images/teilchen-dampf.svg
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+        alt:
+          de: "Teilchenbilder. Oben die Flüssigkeit: 12 gleiche Kugeln dicht beieinander. A: 12 größere Kugeln mit Abstand. B: 12 gleiche Kugeln dicht beieinander am Boden. C: 12 gleiche Kugeln weit verteilt. D: 12 gleiche Kugeln weit verteilt, dazwischen lauter kleine Punkte als Luft."
+          en: "Particle pictures. At the top the liquid: 12 equal balls close together. A: 12 bigger balls with gaps. B: 12 equal balls close together at the bottom. C: 12 equal balls spread far apart. D: 12 equal balls spread far apart with many small dots as air between them."
+        caption:
+          de: "Teilchen: oben die Flüssigkeit, darunter vier Vorschläge A bis D."
+          en: "Particles: the liquid at the top, four suggestions A to D below."
+      - type: single-choice
+        id: bild-nach-verdampfen
+        text:
+          de: Welcher Kasten zeigt den Wasserdampf richtig?
+          en: Which box shows the steam correctly?
+        options:
+          - text:
+              de: Kasten A
+              en: Box A
+            correct: false
+            info:
+              de: Vergleiche die Größe der Kugeln mit der Flüssigkeit oben.
+              en: Compare the size of the balls with the liquid at the top.
+          - text:
+              de: Kasten B
+              en: Box B
+            correct: false
+            info:
+              de: So eng liegen Teilchen in einem Gas nicht.
+              en: Particles in a gas are not this close.
+          - text:
+              de: Kasten C
+              en: Box C
+            correct: true
+            info:
+              de: Gleich viele, gleich große Teilchen mit großem Abstand.
+              en: Equally many particles of equal size, far apart.
+          - text:
+              de: Kasten D
+              en: Box D
+            correct: false
+            info:
+              de: Zwischen den Teilchen ist nichts. Die kleinen Punkte gehören nicht hinein.
+              en: There is nothing between particles. The small dots do not belong there.
+        explanation:
+          de: Prüfe Zahl, Größe, Abstand und was dazwischen ist.
+          en: Check number, size, distance and what is in between.
+      - type: single-choice
+        id: pfuetze-teilchen
+        text:
+          de: Eine Pfütze ist am Nachmittag verschwunden. Es war nicht heiß. Wo sind ihre Wasser-Teilchen?
+          en: A puddle has disappeared by the afternoon. It was not hot. Where are its water particles?
+        options:
+          - text:
+              de: Sie sind zerstört, weil das Wasser weg ist.
+              en: They are destroyed because the water is gone.
+            correct: false
+            info:
+              de: Teilchen verschwinden nicht. Sie können aber den Ort wechseln.
+              en: Particles do not vanish. But they can change place.
+          - text:
+              de: Einzeln in der Luft verteilt, weit auseinander.
+              en: Spread one by one in the air, far apart.
+            correct: true
+            info:
+              de: Das Wasser ist verdunstet.
+              en: The water has evaporated.
+          - text:
+              de: Sie sind zu Luft-Teilchen geworden.
+              en: They have turned into air particles.
+            correct: false
+            info:
+              de: Ein Wasser-Teilchen bleibt ein Wasser-Teilchen.
+              en: A water particle stays a water particle.
+          - text:
+              de: Sie können nicht weg, weil Wasser erst bei 100 °C siedet.
+              en: They cannot leave because water only boils at 100 °C.
+            correct: false
+            info:
+              de: Verdunsten geht auch unter der Siedetemperatur.
+              en: Evaporation also happens below the boiling temperature.
+        explanation:
+          de: Beim Verdunsten verlassen Teilchen die Oberfläche.
+          en: In evaporation particles leave the surface.
+        links:
+          - title:
+              de: Aggregatzustand (Wikipedia)
+              en: State of matter (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Aggregatzustand
+      - type: ordering
+        id: erwaermen-ordnen
+        text:
+          de: Ein Stück Eis wird immer weiter erhitzt. Ordne, was die Teilchen nacheinander tun.
+          en: A piece of ice is heated further and further. Put what the particles do in order.
+        items:
+          - de: Sanft schwingen
+            en: Gentle shaking
+          - de: Platz verlassen
+            en: Leave place
+          - de: Eng gleiten
+            en: Slide closely
+          - de: Frei fliegen
+            en: Fly freely
+        explanation:
+          de: Je wärmer, desto stärker die Bewegung.
+          en: The warmer, the stronger the movement.
+        hint:
+          de: Was braucht am wenigsten Bewegung, was am meisten?
+          en: What needs the least movement, what the most?
