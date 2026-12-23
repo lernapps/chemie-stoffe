@@ -16,16 +16,53 @@ blocks:
     blocks:
       - type: "text"
         text:
-          de: "Vor dir stehen zwei Gläser ohne Etikett. In beiden sind weiße Kristalle: In einem ist Kochsalz (Natriumchlorid), im anderen Zucker.\n\nSehen hilft nicht, und im Labor wird **nichts probiert**. Du brauchst eine andere Eigenschaft: Lässt der Stoff Strom durch? Dann heißt er **elektrisch leitfähig**."
-          en: "In front of you are two jars without labels. Both hold white crystals: one holds table salt (sodium chloride), the other sugar.\n\nLooking does not help, and in the lab you **never taste anything**. You need another property: does the substance let electricity through? Then it is **electrically conductive**."
+          de: "Zwei Gläser ohne Etikett, beide mit weißen Kristallen: In einem ist Kochsalz (Natriumchlorid), im anderen Zucker. Im Labor wird **nichts probiert**. Vielleicht hilft Strom: Lässt ein Stoff Strom durch, ist er **elektrisch leitfähig**."
+          en: "Two jars without labels, both with white crystals: one holds table salt (sodium chloride), the other sugar. In the lab you **never taste anything**. Electricity may help: if a substance lets it through, it is **electrically conductive**."
       - type: "text"
         text:
-          de: "Du prüfst die Stoffe trocken und in Wasser gelöst. **Gelöst** heißt: Der Stoff ist noch da, aber so fein verteilt, dass die Flüssigkeit klar bleibt. Dafür nimmst du **destilliertes Wasser**. Aus ihm sind die gelösten Stoffe fast ganz entfernt."
-          en: "You test the substances dry and dissolved in water. **Dissolved** means: the substance is still there, spread so finely that the liquid stays clear. For this you use **distilled water**. Almost all dissolved substances have been removed from it."
+          de: "Du prüfst trocken und in Wasser gelöst. **Gelöst** heißt: Der Stoff ist noch da, aber so fein verteilt, dass die Flüssigkeit klar bleibt. Du nimmst **destilliertes Wasser**. Es ist gereinigt: Darin ist fast nichts gelöst."
+          en: "You test dry and dissolved in water. **Dissolved** means: the substance is still there, spread so finely that the liquid stays clear. You use **distilled water**. It has been cleaned: almost nothing is dissolved in it."
+      - type: "single-choice"
+        id: "vermuten-loesung"
+        text:
+          de: "Vermute zuerst: Bei welcher Probe leuchtet die Lampe?"
+          en: "Guess first: with which sample does the lamp light up?"
+        options:
+          - text:
+              de: "Trockenes Kochsalz"
+              en: "Dry table salt"
+            correct: false
+            info:
+              de: "Idee: „Salz leitet immer.“ Schritt 1 prüft das."
+              en: "Idea: “salt always conducts”. Step 1 tests it."
+          - text:
+              de: "Zucker in destilliertem Wasser"
+              en: "Sugar in distilled water"
+            correct: false
+            info:
+              de: "Idee: „Gelöstes leitet.“ Schritt 5 prüft das."
+              en: "Idea: “what is dissolved conducts”. Step 5 tests it."
+          - text:
+              de: "Kochsalz in destilliertem Wasser"
+              en: "Table salt in distilled water"
+            correct: true
+            info:
+              de: "Schritt 4 zeigt es."
+              en: "Step 4 shows it."
+          - text:
+              de: "Destilliertes Wasser allein"
+              en: "Distilled water alone"
+            correct: false
+            info:
+              de: "Idee: „Wasser leitet immer.“ Schritt 3 prüft das."
+              en: "Idea: “water always conducts”. Step 3 tests it."
+        explanation:
+          de: "Der Versuch zeigt, was stimmt."
+          en: "The experiment shows what is right."
       - type: "text"
         text:
-          de: "**Das siehst du:** ein Becherglas mit zwei Stäben. Der Kasten ist die Stromquelle, der Kreis mit dem Kreuz ist die Lampe. Sie braucht nur wenig Strom. **Das bedienst du:** Mit „Nächster Schritt“ kommt die nächste Probe, immer in ein sauberes Glas mit sauberen Stäben."
-          en: "**What you see:** a beaker with two rods. The box is the power source, the circle with the cross is the lamp. It needs only a little current. **What you do:** press “Next step” for the next sample, always in a clean beaker with clean rods."
+          de: "**Im Bild:** zwei Stäbe im Becherglas. Der Kasten ist ein Netzgerät für **Wechselspannung** (Zeichen „~“), der Kreis mit dem Kreuz die Lampe. Sie braucht nur wenig Strom. „Nächster Schritt“ bringt die nächste Probe."
+          en: "**In the picture:** two rods in a beaker. The box is a power supply for **alternating voltage** (sign “~”), the circle with the cross is the lamp. It needs only a little current. “Next step” brings the next sample."
       - type: "vue-component"
         component: "VersuchAnzeige"
         props:
@@ -139,9 +176,6 @@ blocks:
             lampeSchwach:
               de: "Lampe schwach"
               en: "Lamp dim"
-            quelle:
-              de: "6 V"
-              en: "6 V"
         nojs:
           de: "Leitfähigkeitsprüfer im Becherglas. Trockenes Kochsalz, trockener Zucker, trockener Gips und destilliertes Wasser: Lampe aus. Kochsalz in destilliertem Wasser: Lampe an. Zucker in destilliertem Wasser: Lampe aus. Gips in destilliertem Wasser: Lampe leuchtet schwach."
           en: "Conductivity tester in a beaker. Dry table salt, dry sugar, dry gypsum and distilled water: lamp off. Table salt in distilled water: lamp on. Sugar in distilled water: lamp off. Gypsum in distilled water: lamp glows weakly."
@@ -183,7 +217,7 @@ blocks:
           - - de: "Gips in Wasser"
               en: "Gypsum in water"
             - de: "schwach"
-              en: "weak"
+              en: "dim"
   - type: "section"
     id: "regel"
     title:
@@ -199,8 +233,8 @@ blocks:
           de: "Leiter"
           en: "Conductor"
         explanation:
-          de: "Einen Stoff oder eine Flüssigkeit, die elektrischen Strom durchlässt, nennt man Leiter. Er ist elektrisch leitfähig."
-          en: "A substance or liquid that lets electric current through is called a conductor. It is electrically conductive."
+          de: "Was elektrischen Strom durchlässt, heißt Leiter. Man sagt auch: Es ist elektrisch leitfähig."
+          en: "Something that lets electric current through is called a conductor. We also say: it is electrically conductive."
       - type: "text"
         text:
           de: "Vom Gips löst sich nur wenig. Deshalb leuchtet die Lampe nur schwach."
@@ -215,6 +249,36 @@ blocks:
         text:
           de: "Muss ein Stoff gelöst sein, damit er leitet?"
           en: "Does a substance have to be dissolved to conduct?"
+      - type: "single-choice"
+        id: "vermuten-fest"
+        text:
+          de: "Vermute zuerst: Bei welchem festen Ding leuchtet die Lampe?"
+          en: "Guess first: with which solid thing does the lamp light up?"
+        options:
+          - text:
+              de: "Eine Bleistiftmine aus Graphit"
+              en: "A pencil lead made of graphite"
+            correct: true
+            info:
+              de: "Schritt 3 zeigt es."
+              en: "Step 3 shows it."
+          - text:
+              de: "Ein Stück weißer Kunststoff"
+              en: "A piece of white plastic"
+            correct: false
+            info:
+              de: "Fest heißt nicht leitend. Schritt 4 prüft Kunststoff."
+              en: "Solid does not mean conducting. Step 4 tests plastic."
+          - text:
+              de: "Ein trockener Zuckerwürfel"
+              en: "A dry sugar cube"
+            correct: false
+            info:
+              de: "Trockener Zucker steht schon in der ersten Ergebnistabelle."
+              en: "Dry sugar is already in the first results table."
+        explanation:
+          de: "Der Versuch zeigt, was stimmt."
+          en: "The experiment shows what is right."
       - type: "vue-component"
         component: "VersuchAnzeige"
         props:
@@ -297,9 +361,6 @@ blocks:
             lampeSchwach:
               de: "Lampe schwach"
               en: "Lamp dim"
-            quelle:
-              de: "6 V"
-              en: "6 V"
         nojs:
           de: "Leitfähigkeitsprüfer an festen Dingen. Kupfer, Eisen und Graphit: Lampe an. Kunststoff: Lampe aus."
           en: "Conductivity tester on solid things. Copper, iron and graphite: lamp on. Plastic: lamp off."
@@ -332,42 +393,48 @@ blocks:
               en: "off"
       - type: "text"
         text:
-          de: "**Metalle** wie Kupfer und Eisen leiten auch als feste Stücke, ebenso **Graphit**. Deshalb sind Stromkabel innen aus Metall. Außen sind sie aus Kunststoff, der nicht leitet und dich schützt.\n\nWas du herausgefunden hast, kommt in den **Steckbrief**. Er sammelt die Eigenschaften eines Stoffs."
-          en: "**Metals** such as copper and iron conduct as solid pieces, and so does **graphite**. That is why electric cables are metal inside. Outside they are plastic, which does not conduct and protects you.\n\nWhat you have found out goes into the **fact file**. It collects the properties of a substance."
+          de: "Kupfer, Eisen und Messing sind **Metalle**. Messing ist eine Mischung aus Kupfer und Zink. Metalle leiten auch als feste Stücke, ebenso **Graphit**. Deshalb sind Stromkabel innen aus Metall. Außen sind sie aus Kunststoff, der nicht leitet und dich schützt.\n\nWas du herausgefunden hast, kommt in den **Steckbrief**. Er sammelt die Eigenschaften eines Stoffs."
+          en: "Copper, iron and brass are **metals**. Brass is a mixture of copper and zinc. Metals conduct as solid pieces, and so does **graphite**. That is why electric cables are metal inside. Outside they are plastic, which does not conduct and protects you.\n\nWhat you have found out goes into the **fact file**. It collects the properties of a substance."
       - type: "table"
         caption:
-          de: "Steckbrief: Wodurch unterscheiden sich die beiden weißen Stoffe?"
-          en: "Fact file: what sets the two white substances apart?"
+          de: "Steckbrief: Leitet der Stoff Strom?"
+          en: "Fact file: does the substance conduct?"
         header:
           - de: "Eigenschaft"
             en: "Property"
           - de: "Kochsalz"
-            en: "Table salt"
+            en: "Salt"
           - de: "Zucker"
             en: "Sugar"
         rowHeaders: true
         rows:
           - - de: "Aussehen"
-              en: "Appearance"
+              en: "Looks"
             - de: "weiße Kristalle"
               en: "white crystals"
             - de: "weiße Kristalle"
               en: "white crystals"
-          - - de: "Leitet Strom?"
-              en: "Conducts?"
-            - de: "fest: nein · gelöst: ja"
-              en: "solid: no · dissolved: yes"
-            - de: "fest: nein · gelöst: nein"
-              en: "solid: no · dissolved: no"
+          - - de: "Strom trocken?"
+              en: "Conducts dry?"
+            - de: "nein"
+              en: "no"
+            - de: "nein"
+              en: "no"
+          - - de: "Strom in Wasser?"
+              en: "In water?"
+            - de: "ja"
+              en: "yes"
+            - de: "nein"
+              en: "no"
       - type: "note"
         title:
-          de: "So prüfst du sauber"
-          en: "How to test cleanly"
+          de: "Gilt das Ergebnis?"
+          en: "Does the result count?"
         blocks:
           - type: "text"
             text:
-              de: "Am Stab kann Salz von der letzten Probe hängen. Dann leuchtet die Lampe, obwohl die neue Probe vielleicht gar nicht leitet. Deshalb spült man Stäbe und Glas mit destilliertem Wasser. Ob wirklich alles sauber ist, zeigt nur ein Test mit einer Probe, deren Ergebnis du schon kennst."
-              en: "Salt from the last sample may stick to a rod. Then the lamp lights up although the new sample may not conduct at all. That is why you rinse rods and beaker with distilled water. Whether everything really is clean, only a test with a sample whose result you already know can show."
+              de: "Ein Ergebnis gilt nur für das, was wirklich im Glas ist. Frag dich bei jeder Messung: Berührt außer der Probe noch etwas die Stäbe?"
+              en: "A result only counts for what is really in the beaker. Ask yourself at every test: does anything besides the sample touch the rods?"
       - type: "note"
         title:
           de: "Gefahr: Strom"
@@ -375,8 +442,8 @@ blocks:
         blocks:
           - type: "text"
             text:
-              de: "Prüfe nur im Unterricht mit deiner Lehrkraft, mit Batterie oder Schülernetzgerät (hier 6 Volt). Baue den Prüfer nicht zu Hause nach. **Prüfe nie mit Strom aus der Steckdose.** Wasser aus dem Hahn enthält gelöste Stoffe und leitet deshalb viel besser als destilliertes Wasser. Halte darum Elektrogeräte von Wasser fern."
-              en: "Test only in class with your teacher, using a battery or a school power supply (here 6 volts). Do not build the tester at home. **Never test with electricity from a wall socket.** Tap water contains dissolved substances and therefore conducts far better than distilled water. So keep electrical devices away from water."
+              de: "Prüfe nur im Unterricht mit deiner Lehrkraft, mit einem Schülernetzgerät für **Wechselspannung** (hier 6 Volt), nicht mit einer Batterie. Bei Gleichspannung, wie sie eine Batterie liefert, entsteht in Salzwasser an einem Stab giftiges Chlor. Baue den Prüfer nicht zu Hause nach.\n\n**Prüfe nie mit Strom aus der Steckdose.** Wasser aus dem Hahn enthält gelöste Stoffe und leitet deshalb viel besser als destilliertes Wasser. Halte darum Elektrogeräte von Wasser fern."
+              en: "Test only in class with your teacher, using a school power supply for **alternating voltage** (here 6 volts), not a battery. With direct voltage, as from a battery, poisonous chlorine forms at one rod in salt water. Do not build the tester at home.\n\n**Never test with electricity from a wall socket.** Tap water contains dissolved substances and therefore conducts far better than distilled water. So keep electrical devices away from water."
   - type: "section"
     id: "uebung"
     title:
@@ -394,41 +461,41 @@ blocks:
             pick: 1
             from:
               data: "stoffe-leit-zucker"
-          plastik:
+          fest:
             pick: 1
             from:
-              data: "stoffe-leit-kunststoff"
-          nichts:
+              data: "stoffe-leit-ungeloest"
+          gemisch:
             pick: 1
             from:
-              data: "stoffe-leit-nichts"
+              data: "stoffe-leit-gemisch"
         task:
           text:
-            de: "Vier Gläser mit destilliertem Wasser. In jedes rührst du etwas anderes ein. In welchem Glas leuchtet die Lampe, auch wenn nur schwach?"
+            de: "Vier Gläser mit destilliertem Wasser. In jedes rührst du etwas anderes. In welchem Glas leuchtet die Lampe, auch wenn nur schwach?"
             en: "Four beakers with distilled water. You stir something different into each. In which beaker does the lamp light up, even if only weakly?"
         answer:
           value: "an.name"
           compare:
-            choice: "map(sortBy([an, zucker, plastik, nichts], rang), name)"
+            choice: "map(sortBy([an, zucker, fest, gemisch], rang), name)"
         mistakes:
           - value: "zucker.name"
             message:
-              de: "Du hast „{{zucker.name}}“ gewählt. Lösen allein genügt nicht. Sieh in der Ergebnistabelle bei Zucker in Wasser nach."
-              en: "You chose “{{zucker.name}}”. Dissolving alone is not enough. Look up sugar in water in the results table."
-          - value: "plastik.name"
+              de: "„{{zucker.name}}“: Lösen allein genügt nicht, siehe Zucker in Wasser. Wo kommt Salz dazu?"
+              en: "“{{zucker.name}}”: dissolving alone is not enough, see sugar in water. Where is salt added?"
+          - value: "fest.name"
             message:
-              de: "Du hast „{{plastik.name}}“ gewählt. Prüfe jeden Stoff darin einzeln: Welche Zeile der Ergebnistabellen passt?"
-              en: "You chose “{{plastik.name}}”. Check each substance in it on its own: which row of the results tables fits?"
-          - value: "nichts.name"
+              de: "„{{fest.name}}“ löst sich nicht und leitet nicht. Was löst sich und leitet?"
+              en: "“{{fest.name}}” neither dissolves nor conducts. What dissolves and conducts?"
+          - value: "gemisch.name"
             message:
-              de: "In diesem Glas ist nur destilliertes Wasser. Sieh in der Ergebnistabelle nach."
-              en: "This beaker holds only distilled water. Check the results table."
+              de: "„{{gemisch.name}}“: Zwei Dinge leiten nicht von selbst. Prüfe jedes einzeln."
+              en: "“{{gemisch.name}}”: two things do not conduct by themselves. Check each one."
         hint:
-          de: "Geh jedes Glas einzeln durch: Welche Stoffe sind darin? Suche jeden in der Ergebnistabelle zum ersten Versuch."
-          en: "Go through the beakers one by one: which substances are in it? Look each up in the results table of the first experiment."
+          de: "Was löst sich? Was davon ist salzig?"
+          en: "What dissolves? Which of it is salty?"
         steps:
-          - de: "Zucker, Kunststoff und destilliertes Wasser allein bringen die Lampe nicht zum Leuchten. Kochsalz und Gips in Wasser schon."
-            en: "Sugar, plastic and distilled water alone do not light the lamp. Table salt and gypsum in water do."
+          - de: "Zucker, Sand, Glas, Kunststoff und Öl lassen die Lampe aus. Salziges, das sich im Wasser verteilt, bringt Salz hinein."
+            en: "Sugar, sand, glass, plastic and oil leave the lamp off. Something salty that mixes into the water brings salt with it."
           - de: "Die Lampe leuchtet in diesem Glas: {{an.name}}."
             en: "The lamp lights up in this beaker: {{an.name}}."
       - type: "multiple-choice"
@@ -442,36 +509,36 @@ blocks:
               en: "Rock candy dissolved in distilled water"
             correct: false
             info:
-              de: "Kandiszucker ist Zucker. Vergleiche mit Zucker in der Ergebnistabelle."
-              en: "Rock candy is sugar. Compare with sugar in the results table."
+              de: "Gelöst allein genügt nicht: Das ist Zucker."
+              en: "Dissolved alone is not enough: this is sugar."
           - text:
               de: "Zuckerwasser mit einer Prise Kochsalz"
               en: "Sugar water with a pinch of table salt"
             correct: true
             info:
-              de: "Hier sind zwei Stoffe gelöst. Jeder zählt einzeln."
-              en: "Two substances are dissolved here. Each one counts on its own."
+              de: "Jeder gelöste Stoff zählt einzeln."
+              en: "Each dissolved substance counts."
           - text:
               de: "Ein Schlüssel aus Messing"
               en: "A brass key"
             correct: true
             info:
-              de: "Messing besteht aus Kupfer und Zink, zwei Metallen."
-              en: "Brass is made of copper and zinc, two metals."
+              de: "Messing ist ein Metall."
+              en: "Brass is a metal."
           - text:
               de: "Ein großer, ganz trockener Salzkristall"
               en: "A large, completely dry salt crystal"
             correct: false
             info:
-              de: "Ein Kristall ist fest, auch wenn er aus Kochsalz ist."
-              en: "A crystal is solid, even if it is made of table salt."
+              de: "Für Trockenes zählt „Kochsalz, trocken“."
+              en: "For dry salt, see “Table salt, dry”."
           - text:
               de: "Ein Kamm aus Kunststoff"
               en: "A plastic comb"
             correct: false
             info:
-              de: "Die Form ändert den Stoff nicht."
-              en: "The shape does not change the material."
+              de: "Die Form ändert den Stoff nicht: Kunststoff."
+              en: "Shape does not change the material: plastic."
           - text:
               de: "Destilliertes Wasser mit eingerührtem Meersalz"
               en: "Distilled water with sea salt stirred in"
@@ -480,8 +547,11 @@ blocks:
               de: "Meersalz ist vor allem Kochsalz."
               en: "Sea salt is mainly table salt."
         explanation:
-          de: "Frag bei jeder Probe: Ist sie ein Metall oder Graphit? Wenn nicht: Ist in Wasser ein Stoff gelöst, bei dem die Lampe im Versuch leuchtete?"
-          en: "For each sample ask: is it a metal or graphite? If not: is a substance dissolved in water for which the lamp lit up in the experiment?"
+          de: "Metall oder Graphit? Oder ein passender Stoff in Wasser gelöst?"
+          en: "Metal or graphite? Or a suitable substance dissolved in water?"
+        hint:
+          de: "Etwas fehlt. Prüfe jede Probe ohne Haken: Metall? Oder Salz gelöst, auch neben anderem?"
+          en: "Something is missing. Check each unticked sample: a metal? Or dissolved salt, even with other things?"
       - type: "single-choice"
         id: "fehler-finden"
         text:
@@ -493,29 +563,29 @@ blocks:
               en: "One rod hangs in the air instead of the water."
             correct: false
             info:
-              de: "Verfolge den Weg des Stroms: Was passiert mit ihm in der Luft?"
-              en: "Follow the path of the current: what happens to it in the air?"
+              de: "Das unterbricht den Weg des Stroms."
+              en: "That breaks the path of the current."
           - text:
               de: "Nichts: Jedes Wasser bringt die Lampe zum Leuchten."
               en: "Nothing: any water makes the lamp light up."
             correct: false
             info:
-              de: "Sieh in der Ergebnistabelle beim destillierten Wasser nach."
-              en: "Look up distilled water in the results table."
+              de: "Destilliertes Wasser steht in der ersten Ergebnistabelle."
+              en: "Distilled water is in the first results table."
           - text:
               de: "An den Stäben hängt Salz von der letzten Probe."
               en: "Salt from the last sample sticks to the rods."
             correct: true
             info:
-              de: "Überlege, was mit dem Salz im Wasser geschieht."
-              en: "Think about what happens to the salt in the water."
+              de: "Das Salz gelangt mit ins Wasser."
+              en: "The salt gets into the water."
           - text:
               de: "An den Stäben hängt Zucker von der letzten Probe."
               en: "Sugar from the last sample sticks to the rods."
             correct: false
             info:
-              de: "Vergleiche mit Zucker in Wasser in der Ergebnistabelle."
-              en: "Compare with sugar in water in the results table."
+              de: "Hier zählt „Zucker in Wasser“."
+              en: "Here “Sugar in water” counts."
         explanation:
           de: "Leitet die Probe allein nicht, ist noch etwas anderes im Glas."
           en: "If the sample does not conduct on its own, something else is in the beaker."
@@ -530,46 +600,49 @@ blocks:
               en: "It is pure, distilled water."
             correct: false
             info:
-              de: "Vergleiche mit dem destillierten Wasser im ersten Versuch."
-              en: "Compare with the distilled water in the first experiment."
+              de: "Destilliertes Wasser steht im ersten Versuch."
+              en: "Distilled water alone was in the first experiment."
           - text:
               de: "In ihr ist etwas gelöst, zum Beispiel ein Salz."
               en: "Something is dissolved in it, for example a salt."
             correct: true
             info:
-              de: "Denk daran, wie ein gelöster Stoff aussieht."
-              en: "Remember what a dissolved substance looks like."
+              de: "Ein gelöster Stoff ist da, aber unsichtbar."
+              en: "A dissolved substance is there but unseen."
           - text:
               de: "Es ist Zuckerwasser, denn Zucker sieht man darin nicht."
               en: "It is sugar water, because you cannot see sugar in it."
             correct: false
             info:
-              de: "Unsichtbar sein genügt nicht. Was zeigte die Lampe beim Zucker?"
-              en: "Being invisible is not enough. What did the lamp show with sugar?"
+              de: "Unsichtbar heißt nicht leitend: siehe Zucker in Wasser."
+              en: "Unseen does not mean conducting: see sugar in water."
           - text:
               de: "In ihr ist nichts gelöst, sonst würde man es sehen."
               en: "Nothing is dissolved in it, or you would see it."
             correct: false
             info:
-              de: "Denk an das Salzwasser: Was hast du darin gesehen?"
-              en: "Think of the salt water: what did you see in it?"
+              de: "Auch im Salzwasser sah man kein Salz."
+              en: "No salt was visible in salt water either."
         explanation:
-          de: "Am Aussehen erkennst du nicht, was in einer Flüssigkeit gelöst ist. Die Lampe verrät mehr als deine Augen."
-          en: "Looking at a liquid does not tell you what is dissolved in it. The lamp tells you more than your eyes."
+          de: "Die Lampe verrät mehr als deine Augen."
+          en: "The lamp tells you more than your eyes."
       - type: "ordering"
         id: "pruefen-ordnen"
         text:
           de: "Du willst wissen, ob ein weißes Pulver in Wasser gelöst leitet. Ordne die Schritte so, dass das Ergebnis nur vom Pulver abhängen kann."
           en: "You want to know whether a white powder conducts when dissolved in water. Put the steps in order so that the result can only depend on the powder."
         items:
-          - de: "Stäbe und Glas gut abspülen"
-            en: "Rinse rods and beaker well"
-          - de: "Nur Wasser prüfen: Lampe aus?"
-            en: "Test water alone: lamp off?"
+          - de: "Stäbe und Glas spülen"
+            en: "Rinse rods and glass"
+          - de: "Nur Wasser testen"
+            en: "Test water only"
           - de: "Pulver einrühren"
-            en: "Stir in the powder"
-          - de: "Stäbe eintauchen, Lampe ansehen"
-            en: "Dip the rods, watch the lamp"
+            en: "Stir in powder"
+          - de: "Lampe ansehen"
+            en: "Watch the lamp"
         explanation:
-          de: "Was könnte außer dem Pulver die Lampe zum Leuchten bringen? Schließ das zuerst aus."
-          en: "What else could light the lamp apart from the powder? Rule that out first."
+          de: "Erst ausschließen, dann prüfen."
+          en: "Rule out first, then test."
+        hint:
+          de: "Was muss vor jedem Schritt ausgeschlossen sein?"
+          en: "What must be ruled out before each step?"

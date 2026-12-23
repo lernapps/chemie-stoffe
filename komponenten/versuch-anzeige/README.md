@@ -1,13 +1,81 @@
 # VersuchAnzeige (C-02 Versuch)
 
 Ein Versuch in Schritten: Sicherheit, Aufbau, „Schritt 2 von 4“ mit einem Satz, „Zurück“ und „Nächster Schritt“.
-Nur Anzeige, keine Übung. Herkunft: lernapps/chemie-stoffe (#418).
+Nur Anzeige, keine Übung. Herkunft: lernapps/chemie-stoffe (#418). Waage, Ballon, Stopfen, Erlenmeyerkolben und `glut`
+stammen aus #419 (lernapps/chemie-reaktionen) und sind hier übernommen.
+
+Es fehlen noch Schale, Eisbad, Voltmeter, Stoppuhr, Niederschlag und die Zeichen `ghs01`, `ghs04`, `ghs06`, `ghs08`,
+`ghs09`. Der Abgleich der Versuche (auch der Demo) mit Sicherheitsdatenblatt, ECHA oder RiSU ist offen. Die Prüfung
+`pruefen.mjs` braucht auch `axe-core`.
 
 ## Kopieren
 
 Diese vier Dateien nach `src/components/` der App (dort sind keine anderen Dateien erlaubt, darum liegt die README hier):
 
 `src/components/VersuchAnzeige.vue` · `VersuchAnzeige.ts` · `VersuchAnzeige.test.ts` · `VersuchZeichen.ts`
+
+In eine App kopieren (im Ordner der App, die Vorgaben liegen auf `origin/vorgaben`):
+
+```sh
+git fetch origin vorgaben
+mkdir -p src/components
+for f in VersuchAnzeige.vue VersuchAnzeige.ts VersuchAnzeige.test.ts VersuchZeichen.ts; do
+  git show origin/vorgaben:konzepte/komponenten/C-02/$f > src/components/$f
+done
+```
+
+## Waage und Ballon einbinden
+
+Stahlwolle im geschlossenen Kolben (`texte`: dazu die Pflichtwörter wie im Beispiel unten):
+
+```yaml
+- type: vue-component
+  component: VersuchAnzeige
+  props:
+    gefaess: erlenmeyerkolben
+    geraete: [waage]
+    sicherheit: [schutzbrille]
+    texte:
+      bild: { de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.", en: "Set-up of the experiment. The sentence below says what you see." }
+      ebene: { de: Stoff, en: Substance }
+      schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" }
+      zurueck: { de: Zurück, en: Back }
+      weiter: { de: Nächster Schritt, en: Next step }
+      sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } }
+      waage: { de: "Die Waage zeigt {m} g", en: "The balance shows {m} g" }
+      dezimal: { de: ",", en: "." }
+      offen: { de: Der Kolben ist offen, en: The flask is open }
+      ballonSchlaff: { de: Der Ballon ist schlaff, en: The balloon is limp }
+      ballonPrall: { de: Der Ballon ist aufgeblasen, en: The balloon is blown up }
+    schritte:
+      - satz: { de: "Ein Ballon verschließt den Kolben. Die Waage zeigt 121,5 g.", en: "A balloon closes the flask. The balance shows 121.5 g." }
+        inhalt: { feststoff: grau }
+        stand: { waage: 121.5, ballon: schlaff }
+      - satz: { de: Die Stahlwolle glüht. Der Ballon bläht sich auf., en: The steel wool glows. The balloon blows up. }
+        inhalt: { feststoff: grau, glut: true }
+        stand: { waage: 121.5, ballon: prall }
+  nojs:
+    de: "Bild: Ein Kolben mit Stahlwolle steht auf einer Waage, ein Ballon verschließt ihn. Die Stahlwolle glüht, der Ballon bläht sich auf."
+    en: "Picture: a flask with steel wool stands on a balance, closed by a balloon. The steel wool glows, the balloon blows up."
+```
+
+Für den offenen Versuch lässt du `ballon` in allen Schritten weg. Beide Versuche stehen in [`versuche.js`](versuche.js).
+
+- Die Waage zeigt eine Nachkommastelle. Ohne `stand.waage` bleibt die Anzeige leer. Nicht mit `brenner` kombinieren: die Waage
+  steht, wo sonst Dreibein und Brenner sind.
+- Ein Ballon passt auf `erlenmeyerkolben` und `reagenzglas`, nicht auf `becherglas`. Nicht mit Glimmspan, Gasrohr oder
+  Thermometer im selben Schritt: sie gingen durch den Ballon.
+- Fachlich: Ein aufgeblasener Ballon bekommt Auftrieb, eine echte Waage zeigt dann etwas weniger. Die Demo vereinfacht das.
+  Lass die Massen bei schlaffem Ballon vergleichen.
+
+## Stopfen: starres, geschlossenes Gefäß (#419)
+
+`stand: { stopfen: true }` setzt einen Stopfen in Erlenmeyerkolben oder Reagenzglas (nicht Becherglas; ein `ballon`
+im selben Schritt geht vor). Wort in `texte`: `stopfen`, z. B. `{ de: "Ein Stopfen verschließt den Kolben", en: "A stopper closes the flask" }`;
+es wird statt `offen` vorgelesen. Damit zeigst du gleiche Masse im geschlossenen System (Stahlwolle): das Volumen bleibt,
+also auch der Auftrieb. Beispiel `stahlwolle-stopfen` in [`versuche.js`](versuche.js). Ein Stopfen auf einem
+erhitzten Gefäß ist im echten Versuch gefährlich (Druck): je Versuch mit Sicherheitsdatenblatt, ECHA oder RiSU
+und in der Fachprüfung abgleichen (noch offen).
 
 ## Einbinden
 
@@ -46,8 +114,8 @@ Leitfähigkeit, Glimmspan-, Kalkwasser- und Knallgasprobe.
 
 | Prop | Werte |
 |---|---|
-| `gefaess` | `becherglas`, `reagenzglas` |
-| `geraete` | `brenner`, `thermometer`, `leitfaehigkeit`, `glimmspan`, `kalkwasser` (Gasrohr), `knallgas` (Glas mit Öffnung nach unten, Knall); höchstens zwei Messgeräte |
+| `gefaess` | `becherglas`, `reagenzglas`, `erlenmeyerkolben` |
+| `geraete` | `brenner`, `thermometer`, `leitfaehigkeit`, `glimmspan`, `kalkwasser` (Gasrohr), `knallgas` (Glas mit Öffnung nach unten, Knall), `waage`; höchstens zwei Messgeräte |
 | `sicherheit` | `schutzbrille`, `handschuhe`, `abzug`, `ghs02`, `ghs03`, `ghs05`, `ghs07`; auch `[]` |
 | `schritte` | `{ satz, inhalt, stand }[]` |
 | `texte` | `bild`, `ebene`, `schritt` (mit `{n}`, `{m}`), `zurueck`, `weiter`, `sicherheit` (je Zeichen ein Wort); dazu die Wörter der genutzten Geräte, Tabelle unten |
@@ -55,7 +123,7 @@ Leitfähigkeit, Glimmspan-, Kalkwasser- und Knallgasprobe.
 
 `inhalt` (alles optional): `fluessig` 0–1 (Füllhöhe), `farbe` (`farblos`, `wasser`, `blau`, `gelb`, `rot`, `violett`,
 `gruen`), `feststoff` (`weiss`, `grau`, `schwarz`, `braun`; liegt am Boden), `eis` (`viel`, `wenig`; nur Becherglas),
-`blasen`, `trueb`,
+`blasen`, `trueb`, `glut` (der Feststoff glüht),
 `stueck: true` (Feststoff als ein Stück statt Pulver, die Stäbe liegen oben auf), `name` (Beschriftung der Probe unter
 dem Gefäß, de/en).
 
@@ -70,6 +138,8 @@ Ergänzt am 2026-12-23, rückwärtskompatibel (alles optional): `lampe: "schwach
 | `glimmspan` | `span: glimmt/flammt/aus`, `spanOben: true` (noch über dem Glas) | `spanGlimmt`, `spanFlammt`, `spanAus` |
 | `kalkwasser` | `gas: true/false`, Trübung über `inhalt.trueb` | `kalkwasser`, `gas`, `klar`, `trueb` |
 | `knallgas` | `knall: true/false` | `knall` |
+| `waage` | `waage: 121.5` (Gramm) | `waage` (mit `{m}`), `dezimal` |
+| (Ballon, kein Gerät) | `ballon: schlaff/prall`; ohne: offen | `ballonSchlaff`, `ballonPrall`, `offen` (nur Kolben) |
 
 - Der Satz nennt nur, was man sieht (oder hört). Die Deutung steht auf der Seite.
 - Screenreader lesen Satz und Stand der Geräte (`aria-live`). Ein fehlendes Wort lässt das Gerät dort aus.
@@ -78,7 +148,7 @@ Ergänzt am 2026-12-23, rückwärtskompatibel (alles optional): `lampe: "schwach
   bei `prefers-reduced-motion` gar nicht.
 - Braucht vom Explainer: `--page-text`, `--page-muted`, `--page-background`, `--page-surface`, `--page-border`,
   `--page-accent`, `--page-on-accent`.
-- Größe: etwa 14 kB gzip (Grenze 20 kB), davon gut die Hälfte Sicherheitszeichen.
+- Größe: etwa 16 kB gzip (Quelltext ohne Test, Grenze 20 kB), davon gut die Hälfte Sicherheitszeichen.
 
 ## Herkunft der Zeichen
 
@@ -92,12 +162,11 @@ Pfaddaten sind unverändert, nur in TypeScript übertragen:
 [GHS07](https://commons.wikimedia.org/wiki/File:GHS-pictogram-exclam.svg).
 Das Zeichen `abzug` (in `VersuchAnzeige.vue`) ist selbst gezeichnet und kein genormtes Zeichen.
 
-## Erweitern (Waage, Ballon, Erlenmeyerkolben: #419)
+## Erweitern
 
 1. Gerät: Name in `Geraet`, Feld in `Stand`, Wörter in `Texte`, Zeile in `ablesungen` (`VersuchAnzeige.ts`, mit Test).
 2. Dieselben Namen und Felder in `defineProps` der `.vue` (der Build liest die Typen nur dort) und eine `<g>`-Schicht im
-   SVG (`viewBox` 340 × 260; Boden des Becherglases bei y = 182, darunter das Dreibein). Die Waage ersetzt das Dreibein
-   und zeigt Ziffern.
+   SVG (`viewBox` 340 × 260; Boden des Becherglases bei y = 182, darunter Dreibein oder Waage).
 3. Gefäß: Name in `Gefaess`, Maße in `gefaessMasse`, Pfade für Flüssigkeit, Feststoff und Glas.
 4. Weiteres Zeichen: Pfade in `VersuchZeichen.ts`, Name in `sicherheit` und `texte.sicherheit`; Größe prüfen.
 

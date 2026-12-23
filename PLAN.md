@@ -15,16 +15,23 @@ Lies diese Datei, `/home/user/vorgaben/konzepte/epic/regeln.md` (gilt vor dem Is
 
 Aufbau und Darstellung:
 
-- `warum` (Fall, neue Wörter wie „gelöst“ und „destilliertes Wasser“, „Das siehst du / Das bedienst du“, Versuch,
-  Ergebnistabelle) → `regel` → `beispiel` (zweite Frage, Versuch, Ergebnistabelle, Deutung, Steckbrief, Kästen) →
-  `uebung`. Wörter erklären, **bevor** der Versuch sie braucht.
+- `warum` (Fall in zwei kurzen Absätzen, **Vermutung**, „Im Bild“, Versuch, Ergebnistabelle) → `regel` → `beispiel`
+  (zweite Frage, **Vermutung**, Versuch, Ergebnistabelle, Deutung, Steckbrief, Kästen) → `uebung`. Wörter erklären,
+  **bevor** der Versuch sie braucht, in einfachen Sätzen.
+- **Vor jedem Versuch eine Vorhersagefrage** (`single-choice`, id `vermuten-…`), die der Versuch auflöst. `info` nennt
+  die Idee hinter der falschen Vermutung und welche Probe sie prüft, nicht das Ergebnis.
 - Versuch: Sätze nennen nur Sichtbares; Bild und Satz zeigen dasselbe (schwach ist `lampe: "schwach"`, nicht an);
   jede Probe trägt `inhalt.name`; feste Stücke mit `stueck: true`; alle Zeichen im Bild werden in einem Satz erklärt
   (Kasten = Stromquelle, Kreis mit Kreuz = Lampe); `nojs` nennt alle Ergebnisse; Texte unter der Lampe kurz.
 - Nach jedem Versuch eine Ergebnistabelle: Niemand muss sich Ergebnisse merken. Rückmeldungen verweisen auf sie.
 - Steckbrief: nur Zeilen, die die Seite erklärt (keine Dichte, solange Dichte nicht eingeführt ist).
+- Leitfähigkeit: **Wechselspannung** aus dem Schülernetzgerät nennen, keine Batterie (bei Gleichspannung entsteht in
+  Salzwasser Chlor). Im Bild steht „6 V ~“, der Text erklärt das Zeichen.
+- Was eine Übung voraussetzt, vorher nennen (Messing ist ein Metall, bevor nach dem Messingschlüssel gefragt wird).
+- Steckbrief und Tabellen: kurze Zeilenköpfe, bei 320 px ohne Wischen.
 - „Gelöst“ heißt: noch da, fein verteilt, Flüssigkeit klar. Nie „bis man es nicht mehr sieht“.
-- Kein Kasten sagt die Reihenfolge oder Antwort einer Übung fast wörtlich.
+- Kein Kasten und kein Bildtext sagt die Reihenfolge oder Antwort einer Übung, auch nicht sinngemäß („sauberes Glas,
+  saubere Stäbe“ verriet die Fehlersuche). Die Seite nennt den Grundsatz, die Übung wendet ihn an.
 
 Übungen:
 
@@ -35,14 +42,18 @@ Aufbau und Darstellung:
   denen man eine Beobachtung der Seite anwenden muss.
 - Eine Frage nach Aufbau oder Vorgehen steht nicht vor einem Bild, das die Antwort zeigt: als Fehlersuche in `uebung`.
 - Kein `true-false`, wenn die falsche Antwort einen eigenen Weg braucht: `single-choice` mit Meldung je Option.
-- `info` sind Aussagen (Tatsache oder wo sie steht), keine Aufträge wie „Überlege, zu welcher Gruppe …“, und nennen
-  nicht, ob die Option richtig ist. Nach falscher Antwort sieht man alle.
+- `info` sind Aussagen, keine Aufträge wie „Überlege, zu welcher Gruppe …“: bei falschen Optionen **Denkfehler und
+  Weg** (wo die Tatsache steht). Nach der Lösung sieht man alle.
+- `multiple-choice` und `ordering` bekommen `hint`: bei Mehrfachwahl, was noch fehlt und wie man es findet; beim
+  Ordnen der Weg, nicht nur „Lies nach“. Der `hint` erscheint nur, wenn keine falsche Option angekreuzt ist.
+- Richtige Werte eines Generators nicht an einem Wort erkennbar (früher immer „Gips“ oder „Salz“); Falschantworten je
+  Fehlvorstellung eine Datei. Ab fünf richtigen Werten bleibt jeder unter 30 %.
+- `ordering`: kurze Einträge ohne Komma (bei 360 px bricht die schmale Spalte sonst falsch um).
 - `generated` mit Auswahl: je Rolle eine Datei (`src/data/<kapitel>-…`, Feld `rang`, gemischt vergeben), Optionen
   `map(sortBy([…], rang), name)`, je falscher Rolle eine `mistakes`-Meldung; `test/naiv/<id>.ts` spielt die
   naheliegende Strategie ohne die Seite (Alltagswissen und die Fehlvorstellung), geprüft über 67 Seeds
   (`npx vp test run`).
-- `explanation` nennt den Weg, nie die Antwort. `ordering`: kurze Einträge.
-
+- `explanation` nennt den Weg, nie die Antwort. 
 Sicherheit, Belege, Ablauf:
 
 - Gefahr-Kasten zu Versuchen: nur im Unterricht mit Lehrkraft, nicht zu Hause nachbauen, wo das gilt.
@@ -52,10 +63,17 @@ Sicherheit, Belege, Ablauf:
 - Ansehen: `LERNAPPS_CHROMIUM=/opt/pw-browsers/chromium npx playwright test --trace off`.
 - Textmenge: höchstens 350 Wörter und wenige Textblöcke am Stück (Hinweis `explainer-text-load`).
 - Belege der Musterseite: RiSU 2023 (keine Geschmacksproben; bis 25 V AC / 60 V DC nicht berührungsgefährlich;
-  Batterie oder Netzgerät mit Sicherheitstransformator); gesättigtes Gipswasser etwa 2,2 dS/m
+  Netzgerät mit Sicherheitstransformator); gesättigtes Gipswasser etwa 2,2 dS/m
   (https://raw.githack.com/ANZSoilData/def-au-scma/master/html/03/03A1.html).
-- **Ungeprüft:** dass eine Lampe bei Gipswasser sichtbar schwach leuchtet (nicht gemessen; eine übliche Glühlampe bliebe
-  wohl dunkel, die Seite sagt „braucht nur wenig Strom“); Zuckerlösung und Gips mit Zucker (Grundwissen).
+
+## Ungeprüft, im PR nennen
+
+- Dass die Lampe bei Gipswasser sichtbar schwach leuchtet: nicht gemessen, kein Beleg. Gesättigtes Gipswasser leitet
+  (2,2 dS/m), eine übliche Glühlampe bliebe wohl dunkel; denkbar ist eine sehr sparsame Lampe (LED).
+- Dass ein Löffel Brühwürfel, Meerwasser, Lake oder Suppenbrühe die Lampe sichtbar leuchten lässt (Übung
+  `lampe-leuchtet`): Grundwissen (enthält Kochsalz), nicht gemessen.
+- Chlorbildung bei Gleichspannung in Salzwasser, Zuckerlösung und Gips mit Zucker: Grundwissen, nicht an SDB/RiSU geprüft.
+- Abgleich der Versuche (auch der Demo C-02) mit Sicherheitsdatenblatt, ECHA oder RiSU.
 
 ## Befehle
 

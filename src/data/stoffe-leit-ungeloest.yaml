@@ -1,0 +1,9 @@
+# Löst sich nicht und leitet nicht.
+- name: { de: "Weißer Sand", en: "White sand" }
+  rang: 3
+- name: { de: "Glasperlen", en: "Glass beads" }
+  rang: 8
+- name: { de: "Kunststoffkrümel", en: "Plastic crumbs" }
+  rang: 13
+- name: { de: "Ein Löffel Speiseöl", en: "A spoonful of cooking oil" }
+  rang: 17

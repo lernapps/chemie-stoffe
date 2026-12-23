@@ -5,6 +5,7 @@ import { computed, ref } from "vue";
 import {
   ablesungen,
   begrenzt,
+  masse,
   lampenText,
   schrittText,
   skalaY,
@@ -18,8 +19,8 @@ import { zeichen } from "./VersuchZeichen.ts";
 
 // declared here, not imported: the explainer's build reads the types of the props from this file
 const props = defineProps<{
-  gefaess: "becherglas" | "reagenzglas";
-  geraete: ("brenner" | "thermometer" | "leitfaehigkeit" | "glimmspan" | "kalkwasser" | "knallgas")[];
+  gefaess: "becherglas" | "reagenzglas" | "erlenmeyerkolben";
+  geraete: ("brenner" | "thermometer" | "leitfaehigkeit" | "glimmspan" | "kalkwasser" | "knallgas" | "waage")[];
   sicherheit: ("schutzbrille" | "handschuhe" | "abzug" | "ghs02" | "ghs03" | "ghs05" | "ghs07")[];
   schritte: {
     satz: string;
@@ -30,6 +31,7 @@ const props = defineProps<{
       eis?: "viel" | "wenig";
       blasen?: boolean;
       trueb?: boolean;
+      glut?: boolean;
       stueck?: boolean;
       name?: string;
     };
@@ -41,6 +43,9 @@ const props = defineProps<{
       spanOben?: boolean;
       gas?: boolean;
       knall?: boolean;
+      waage?: number;
+      ballon?: "schlaff" | "prall";
+      stopfen?: boolean;
     };
   }[];
   texte: {
@@ -73,6 +78,12 @@ const props = defineProps<{
     klar?: string;
     trueb?: string;
     knall?: string;
+    waage?: string;
+    dezimal?: string;
+    offen?: string;
+    ballonSchlaff?: string;
+    ballonPrall?: string;
+    stopfen?: string;
   };
   skala?: { von: number; bis: number };
 }>();
@@ -87,7 +98,7 @@ const lampenKlasse = computed(() => ({
   "v-an": stand.value.lampe === true,
   "v-schwach": stand.value.lampe === "schwach",
 }));
-const gelesen = computed(() => ablesungen(props.geraete, schritt.value, props.texte));
+const gelesen = computed(() => ablesungen(props.geraete, schritt.value, props.texte, props.gefaess));
 const skala = computed(() => props.skala ?? STANDARD_SKALA);
 
 // buttons stay focusable at the ends (aria-disabled), else the keyboard focus would be lost
@@ -112,22 +123,45 @@ const FESTSTOFFE: Record<Feststoff, string> = {
 };
 
 // inside of the vessel
-const gefaessMasse = computed(() =>
-  props.gefaess === "becherglas"
-    ? { links: 112, rechts: 208, oben: 92, boden: 180, hoch: 80 }
-    : { links: 142, rechts: 178, oben: 56, boden: 182, hoch: 116 },
+const gefaessMasse = computed(
+  () =>
+    ({
+      becherglas: { links: 112, rechts: 208, boden: 180, hoch: 80 },
+      reagenzglas: { links: 142, rechts: 178, boden: 182, hoch: 116 },
+      erlenmeyerkolben: { links: 108, rechts: 212, boden: 180, hoch: 80 },
+    })[props.gefaess],
 );
+/** Half the inner width of the Erlenmeyer flask at height y: neck down to 94, then the cone. */
+const kolbenHalb = (y: number): number => Math.min(52, 14 + Math.max(0, y - 94) / 2);
+// half the width of the mouth that the balloon is pulled over
+const muendung = computed(() => (props.gefaess === "reagenzglas" ? 20 : 14));
+const ballon = computed(() => (props.gefaess === "becherglas" ? undefined : stand.value.ballon));
+const ballonPfad = computed(() => {
+  const l = 160 - muendung.value;
+  const r = 160 + muendung.value;
+  return ballon.value === "prall"
+    ? `M${l} 62 V54 C112 40 122 3 160 3 C198 3 208 40 ${r} 54 V62 Z`
+    : `M${l} 62 V52 Q${l} 45 160 46 C190 46 202 62 196 88 Q188 96 184 84 Q188 62 ${r} 56 V62 Z`;
+});
+// a rigid stopper in the mouth; a balloon takes its place
+const stopfen = computed(() => props.gefaess !== "becherglas" && !ballon.value && stand.value.stopfen);
 const kopfueber = computed(() => hat("knallgas"));
 const spiegel = computed(() => gefaessMasse.value.boden - (inhalt.value.fluessig ?? 0) * gefaessMasse.value.hoch);
 const fluessigPfad = computed(() => {
   const { links, rechts, boden } = gefaessMasse.value;
   const y = spiegel.value;
+  if (props.gefaess === "erlenmeyerkolben") {
+    const b = kolbenHalb(y);
+    const wand = y < 170 ? "L212 170" : "";
+    return `M${160 - b} ${y} H${160 + b} ${wand} Q214 180 206 180 H114 Q106 180 ${y < 170 ? "108 170" : `${160 - b} ${y}`} Z`;
+  }
   return props.gefaess === "becherglas"
     ? `M${links} ${y} H${rechts} V${boden} H${links} Z`
     : `M${links} ${y} H${rechts} V${boden - 18} A18 18 0 0 1 ${links} ${boden - 18} Z`;
 });
 const bodenPfad = computed(() => {
   const { links, rechts, boden } = gefaessMasse.value;
+  if (props.gefaess === "erlenmeyerkolben") return "M110 180 V172 Q132 148 160 152 Q190 146 210 172 V180 Z";
   return props.gefaess === "becherglas"
     ? `M${links} ${boden} V${boden - 14} Q160 ${boden - 30} ${rechts} ${boden - 14} V${boden} Z`
     : `M${links} ${boden - 18} Q160 ${boden - 26} ${rechts} ${boden - 18} A18 18 0 0 1 ${links} ${boden - 18} Z`;
@@ -136,11 +170,13 @@ const bodenPfad = computed(() => {
 const punkte = (anzahl: number) => {
   const { links, rechts, boden } = gefaessMasse.value;
   const hoehe = Math.max(8, boden - spiegel.value - 14);
-  return Array.from({ length: anzahl }, (_, i) => ({
-    x: links + 8 + ((i * 29) % (rechts - links - 16)),
-    y: boden - 10 - ((i * 37) % hoehe),
-    r: 2 + (i % 3),
-  }));
+  return Array.from({ length: anzahl }, (_, i) => {
+    const y = boden - 10 - ((i * 37) % hoehe);
+    const halb = props.gefaess === "erlenmeyerkolben" ? kolbenHalb(y) : undefined;
+    const von = halb === undefined ? links : 160 - halb;
+    const breite = halb === undefined ? rechts - links : 2 * halb;
+    return { x: von + 8 + ((i * 29) % (breite - 16)), y, r: 2 + (i % 3) };
+  });
 };
 const eiswuerfel = computed(() => {
   const alle = [
@@ -180,8 +216,17 @@ const eiswuerfel = computed(() => {
     </ul>
 
     <svg class="versuch-bild" viewBox="0 0 340 260" role="img" :aria-label="texte.bild">
-      <!-- stand: tripod for the beaker, clamp for the test tube -->
-      <path v-if="gefaess === 'becherglas'" class="v-strich" d="M90 184H230M102 184V246M218 184V246" />
+      <!-- stand: a balance, else a tripod (beaker, flask) or a clamp (test tube) -->
+      <g v-if="hat('waage')">
+        <path class="v-strich" d="M104 184H216M160 185V196" />
+        <path v-if="gefaess === 'reagenzglas'" class="v-strich" d="M134 182V140H139M186 182V140H181" />
+        <rect x="96" y="196" width="128" height="50" rx="8" class="v-kasten" />
+        <rect x="112" y="207" width="96" height="28" rx="3" class="v-display" />
+        <text v-if="stand.waage !== undefined" x="202" y="227" text-anchor="end" class="v-ziffern">
+          {{ masse(stand.waage, texte.dezimal) }} g
+        </text>
+      </g>
+      <path v-else-if="gefaess !== 'reagenzglas'" class="v-strich" d="M90 184H230M102 184V246M218 184V246" />
       <path v-else class="v-strich" d="M262 246V92H182M240 246H286" />
 
       <!-- burner -->
@@ -190,8 +235,8 @@ const eiswuerfel = computed(() => {
         <path v-if="stand.brenner" class="v-flamme" d="M160 188Q174 210 160 223Q146 210 160 188Z" />
         <text
           v-if="stand.brenner ? texte.brennerAn : texte.brennerAus"
-          :x="gefaess === 'becherglas' ? 232 : 182"
-          :y="gefaess === 'becherglas' ? 222 : 234"
+          :x="gefaess === 'reagenzglas' ? 182 : 232"
+          :y="gefaess === 'reagenzglas' ? 234 : 222"
         >
           {{ stand.brenner ? texte.brennerAn : texte.brennerAus }}
         </text>
@@ -230,6 +275,15 @@ const eiswuerfel = computed(() => {
           rx="3"
           class="v-eis"
         />
+        <g v-if="inhalt.glut" class="v-glutnester">
+          <circle
+            v-for="x in [-30, -12, 6, 24]"
+            :key="x"
+            :cx="160 + x * (gefaess === 'reagenzglas' ? 0.4 : 1)"
+            :cy="gefaessMasse.boden - 14 - (x % 4)"
+            r="4"
+          />
+        </g>
         <g v-if="inhalt.blasen" :key="nummer" class="v-blasen">
           <circle v-for="(p, i) in punkte(10)" :key="i" :cx="p.x" :cy="p.y" :r="p.r" />
         </g>
@@ -237,8 +291,23 @@ const eiswuerfel = computed(() => {
 
       <!-- vessel -->
       <path v-if="gefaess === 'becherglas'" class="v-glas" d="M104 84L110 90V182H210V90L216 84" />
+      <path
+        v-else-if="gefaess === 'erlenmeyerkolben'"
+        class="v-glas"
+        d="M142 56H146V94L106 170Q102 182 114 182H206Q218 182 214 170L174 94V56H178"
+      />
       <path v-else-if="!kopfueber" class="v-glas" d="M136 56H140V164A20 20 0 0 0 180 164V56H184" />
       <path v-else class="v-glas" d="M136 172H140V64A20 20 0 0 1 180 64V172H184" />
+
+      <!-- rigid stopper in the mouth -->
+      <path
+        v-if="stopfen"
+        class="v-stopfen"
+        :d="`M${160 - muendung - 2} 44H${160 + muendung + 2}L${160 + muendung - 4} 68H${160 - muendung + 4}Z`"
+      />
+
+      <!-- balloon over the mouth -->
+      <path v-if="ballon" :d="ballonPfad" class="v-ballon" />
 
       <!-- thermometer -->
       <g v-if="hat('thermometer') && stand.thermometer !== undefined">
@@ -278,11 +347,11 @@ const eiswuerfel = computed(() => {
         <g v-else-if="stand.lampe" class="v-strahlen">
           <path d="M318 90h12M311 71l9-9M311 109l9 9M292 64V52M292 116v12M266 90h-10" />
         </g>
-        <text x="292" y="146" text-anchor="middle">{{ lampenText(stand.lampe, texte) }}</text>
+        <text x="338" y="146" text-anchor="end">{{ lampenText(stand.lampe, texte) }}</text>
       </g>
 
-      <!-- label of the sample, between the legs of the tripod -->
-      <text v-if="inhalt.name" x="160" y="206" text-anchor="middle">{{ inhalt.name }}</text>
+      <!-- label of the sample, below the stand: long names fit here -->
+      <text v-if="inhalt.name" x="160" y="257" text-anchor="middle">{{ inhalt.name }}</text>
 
       <!-- glowing splint -->
       <g
@@ -437,6 +506,33 @@ const eiswuerfel = computed(() => {
 .v-kohle {
   fill: #1f2937;
   stroke: var(--page-text);
+}
+.v-stopfen {
+  fill: #a16207;
+  stroke: var(--page-text);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+.v-ballon {
+  fill: #f87171;
+  stroke: var(--page-text);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+}
+.v-display {
+  fill: #d9f99d;
+  stroke: #111111;
+}
+.versuch-bild .v-ziffern {
+  fill: #111111;
+  font:
+    700 18px ui-monospace,
+    monospace;
+}
+.v-glutnester circle {
+  fill: #ea580c;
+  stroke: #fbbf24;
+  stroke-width: 2.5;
 }
 .v-fest {
   stroke: #475569;

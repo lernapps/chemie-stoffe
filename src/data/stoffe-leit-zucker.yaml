@@ -1,7 +1,9 @@
-# Nur Zucker: Lampe aus.
-- name: { de: Zucker, en: Sugar }
+# Nur Zucker: löst sich, Lampe aus.
+- name: { de: "Traubenzucker", en: "Glucose" }
   rang: 1
-- name: { de: Puderzucker, en: Icing sugar }
+- name: { de: "Puderzucker", en: "Icing sugar" }
   rang: 6
-- name: { de: Kandiszucker, en: Rock candy }
+- name: { de: "Kandiszucker", en: "Rock candy" }
   rang: 10
+- name: { de: "Würfelzucker", en: "Sugar cubes" }
+  rang: 16

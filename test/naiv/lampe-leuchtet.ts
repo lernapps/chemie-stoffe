@@ -1,5 +1,3 @@
-// Ohne die Seite: "Salz leitet", sonst "was sich löst, leitet" (die Fehlvorstellung): Dann wählt es den reinen Zucker.
-export const naiv = (optionen: string[]): number => {
-  const salz = optionen.findIndex((o) => o.includes("salz"));
-  return salz >= 0 ? salz : optionen.findIndex((o) => ["Zucker", "Puderzucker", "Kandiszucker"].includes(o));
-};
+// Ohne die Seite: die Fehlvorstellung "was sich löst, leitet". Dann wählt es den reinen Zucker.
+export const naiv = (optionen: string[]): number =>
+  optionen.findIndex((o) => ["Traubenzucker", "Puderzucker", "Kandiszucker", "Würfelzucker"].includes(o));

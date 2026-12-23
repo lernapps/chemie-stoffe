@@ -1,13 +1,13 @@
-# Gläser, in denen die Lampe leuchtet. `rang` ordnet die vier Optionen; alle Ränge der vier Dateien sind verschieden.
-- name: { de: Gips, en: Gypsum }
+# Gläser, in denen die Lampe leuchtet: Salziges. `rang` ordnet die vier Optionen; alle Ränge der vier Dateien sind verschieden.
+- name: { de: "Ein Brühwürfel", en: "A stock cube" }
   rang: 0
-- name: { de: Gips und Zucker, en: Gypsum and sugar }
-  rang: 13
-- name: { de: Gips und Kunststoffkrümel, en: Gypsum and plastic crumbs }
+- name: { de: "Ein Löffel Meerwasser", en: "A spoonful of seawater" }
+  rang: 15
+- name: { de: "Ein Löffel Gurkenwasser aus dem Glas", en: "A spoonful of pickle brine" }
   rang: 5
-- name: { de: Kochsalz und Zucker, en: Table salt and sugar }
-  rang: 8
-- name: { de: Gips und Kandiszucker, en: Gypsum and rock candy }
-  rang: 2
-- name: { de: Gips und Würfelzucker, en: Gypsum and sugar cubes }
+- name: { de: "Ein Löffel Sauerkrautsaft", en: "A spoonful of sauerkraut juice" }
+  rang: 9
+- name: { de: "Ein Löffel Wasser aus dem Olivenglas", en: "A spoonful of liquid from an olive jar" }
   rang: 12
+- name: { de: "Ein Löffel Suppenbrühe", en: "A spoonful of soup broth" }
+  rang: 4
