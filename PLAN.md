@@ -103,3 +103,11 @@ Nie `--no-verify`. Die `lernapps-*`-Skills nie ändern.
 - Ein Kapitelbauer ändert nur seinen Ordner (und eigene Dateien in `src/data/`, `src/images/`). `src/app.yaml`,
   Komponenten und PLAN.md bleiben beim Koordinator. Ungeklärtes ins PR.
 - Lernlandkarte nicht ändern; Funde sammeln.
+
+## C-01 TeilchenAnzeige (gebaut, `modell: kugel`)
+
+- `src/components/TeilchenAnzeige.vue/.ts/.test.ts`; Schnittstelle, Demo und Browserprüfung: `komponenten/teilchen-anzeige/`
+  (README dort, weil `src/components/` keine anderen Dateien erlaubt).
+- Vor `lernapps create` auch `src/` und `komponenten/` beiseitelegen und danach zurücklegen.
+- Offen bis zur App: `lernapps check`, `vp build` mit `vue-component`-Block. Geprüft: Demo in Chromium, Unit-Test und
+  `vue-tsc` in einem Wegwerfordner, `readComponents` des Explainers ohne Befund.
