@@ -5,6 +5,7 @@ import { computed, ref } from "vue";
 import {
   ablesungen,
   begrenzt,
+  bildMasse,
   masse,
   lampenText,
   schrittText,
@@ -21,7 +22,7 @@ import { zeichen } from "./VersuchZeichen.ts";
 const props = defineProps<{
   gefaess: "becherglas" | "reagenzglas" | "erlenmeyerkolben";
   geraete: ("brenner" | "thermometer" | "leitfaehigkeit" | "glimmspan" | "kalkwasser" | "knallgas" | "waage")[];
-  sicherheit: ("schutzbrille" | "handschuhe" | "abzug" | "ghs02" | "ghs03" | "ghs05" | "ghs07")[];
+  sicherheit: ("schutzbrille" | "handschuhe" | "abzug" | "ghs02" | "ghs03" | "ghs05" | "ghs07" | "ghs08")[];
   schritte: {
     satz: string;
     inhalt: {
@@ -62,6 +63,7 @@ const props = defineProps<{
       ghs03?: string;
       ghs05?: string;
       ghs07?: string;
+      ghs08?: string;
     };
     thermometer?: string;
     brennerAn?: string;
@@ -100,6 +102,7 @@ const lampenKlasse = computed(() => ({
 }));
 const gelesen = computed(() => ablesungen(props.geraete, schritt.value, props.texte, props.gefaess));
 const skala = computed(() => props.skala ?? STANDARD_SKALA);
+const bild = computed(() => bildMasse(props.schritte));
 
 // buttons stay focusable at the ends (aria-disabled), else the keyboard focus would be lost
 function gehe(d: number): void {
@@ -215,7 +218,7 @@ const eiswuerfel = computed(() => {
       </li>
     </ul>
 
-    <svg class="versuch-bild" viewBox="0 0 340 260" role="img" :aria-label="texte.bild">
+    <svg class="versuch-bild" :viewBox="`0 0 340 ${bild.hoehe}`" role="img" :aria-label="texte.bild">
       <!-- stand: a balance, else a tripod (beaker, flask) or a clamp (test tube) -->
       <g v-if="hat('waage')">
         <path class="v-strich" d="M104 184H216M160 185V196" />
@@ -351,7 +354,7 @@ const eiswuerfel = computed(() => {
       </g>
 
       <!-- label of the sample, below the stand: long names fit here -->
-      <text v-if="inhalt.name" x="160" y="257" text-anchor="middle">{{ inhalt.name }}</text>
+      <text v-if="inhalt.name" x="160" :y="bild.nameY" text-anchor="middle">{{ inhalt.name }}</text>
 
       <!-- glowing splint -->
       <g
@@ -438,6 +441,10 @@ const eiswuerfel = computed(() => {
   align-items: center;
   gap: 0.35rem;
   margin: 0;
+}
+/* The signs keep their size next to a long text. */
+.versuch-sicherheit svg {
+  flex-shrink: 0;
 }
 .versuch-abzug {
   fill: none;

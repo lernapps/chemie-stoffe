@@ -110,6 +110,9 @@ und in der Fachprüfung abgleichen (noch offen).
 Alle Texte für alle Teile in de und en: `texte` in [`versuche.js`](versuche.js), dort auch je ein Beispiel für Erhitzen,
 Leitfähigkeit, Glimmspan-, Kalkwasser- und Knallgasprobe.
 
+Ergänzt, rückwärtskompatibel (Props gleich): Hat ein Schritt `inhalt.name`, ist das Bild in allen Schritten 340 × 272
+statt 340 × 260 und der Name steht bei y = 266, unter den Füßen von Brenner, Stativ und Waage (`bildMasse`).
+
 ## Props
 
 | Prop | Werte |

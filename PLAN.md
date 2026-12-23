@@ -82,7 +82,19 @@ Kapitel `stoffe` (Seiten sicherheit, stoffeigenschaften, loeslichkeit, gasnachwe
   https://produkte.linde-gas.at/sdb_konform/H2_10021694DE.pdf. Stoffwerte, Glimmspan- und Kalkwasserprobe: Wikipedia.
 - Ungeprüft: Gefahren beim Eindampfen und bei Kohlenstoffdioxid (kein SDB geöffnet); Versuchsbilder (Mengen 10 g und 40 g
   Salz, Rest am Boden, „Plopp“) nicht nachgemessen; Laborszene und Zeichen-Zuordnung ohne Lernenden-Prüfung.
-- Komponente (Meldung): `inhalt.name` überdeckt in `VersuchAnzeige` den Brenner; bei Brenner steht deshalb kein Name.
+- Komponente, behoben: `inhalt.name` berührte den Fuß von Brenner, Stativ und Waage. Jetzt ist das Bild mit Probenname
+  höher (`bildMasse`). Die Brenner-Seiten in `stoffe` haben weiter keinen Namen.
+
+Aus den Kapitelberichten:
+
+- Gefahren beim Eindampfen und bei Kohlenstoffdioxid: ohne Sicherheitsdatenblatt.
+- Stoffwerte, Glimmspan- und Kalkwasserprobe: nur Wikipedia.
+- Zucker zerfällt beim Erhitzen in Kohlenstoff und Wasser: nur Suchauszug.
+- 102 °C und 104 °C: Beispielwerte, nicht gemessen.
+- Werte zu Quecksilber, Aluminium und Stickstoff: aus der alten App übernommen.
+- Brenner- und Verbrühungswarnung: ohne Beleg.
+- Versuchsbeobachtungen: nicht nachgemessen.
+- `VersuchAnzeige` kann weder teilweise gefärbtes Wasser noch einen blauen Feststoff zeigen.
 
 ## Befehle
 
