@@ -214,30 +214,22 @@ blocks:
         header:
           - de: Zustand
             en: State
-          - de: Lage
-            en: Arrangement
-          - de: Bewegung
-            en: Movement
+          - de: Die Teilchen
+            en: The particles
         rowHeaders: true
         rows:
           - - de: fest
               en: solid
-            - de: eng, geordnet
-              en: close, in order
-            - de: wackeln am Platz
-              en: vibrate in place
+            - de: liegen eng und geordnet und schwingen am Platz
+              en: are close, in order, and vibrate in place
           - - de: flüssig
               en: liquid
-            - de: eng, ungeordnet
-              en: close, mixed up
-            - de: gleiten vorbei
-              en: slide past
+            - de: liegen eng, aber ungeordnet und gleiten vorbei
+              en: are close, not in order, and slide past
           - - de: gasförmig
               en: gas
-            - de: weit auseinander
-              en: far apart
-            - de: fliegen frei
-              en: fly freely
+            - de: sind weit auseinander und fliegen frei
+              en: are far apart and fly freely
       - type: text
         text:
           de: "**Schmelzen:** Die Teilchen schwingen so stark, dass sie ihre Plätze verlassen.
