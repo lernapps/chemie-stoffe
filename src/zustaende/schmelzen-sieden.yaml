@@ -3,8 +3,8 @@ title:
   de: Schmelz- und Siedetemperatur
   en: Melting and boiling temperature
 description:
-  de: "Eine Erwärmungskurve aufnehmen und deuten: Beim Schmelzen und Sieden bleibt die Temperatur stehen."
-  en: "Record and read a heating curve: during melting and boiling the temperature stands still."
+  de: "Eine Erwärmungskurve aufnehmen und deuten: Was die Temperatur beim Schmelzen und Sieden tut."
+  en: "Record and read a heating curve: what the temperature does during melting and boiling."
 competencies:
   - schmelz-und-siedetemperatur
 blocks:
@@ -21,11 +21,11 @@ blocks:
       - type: text
         text:
           de:
-            Du erhitzt Eis und liest dabei immer wieder ein Thermometer ab. So entsteht eine **Messreihe**. Wird es immer
-            heißer, solange der Brenner an ist?
+            Du erhitzt Eis und liest dabei immer wieder ein Thermometer ab. So entsteht eine **Messreihe**. Was zeigt es nach und
+            nach, solange der Brenner an ist?
           en:
-            You heat ice and keep reading a thermometer. This gives you a **series of measurements**. Does it keep getting
-            hotter as long as the burner is on?
+            You heat ice and keep reading a thermometer. This gives you a **series of measurements**. What does it show bit by
+            bit while the burner is on?
       - type: single-choice
         id: vermuten-schmelzen
         text:
@@ -47,8 +47,8 @@ blocks:
               de: "Idee: „Wärme macht immer heißer.“ Schritt 2 und 3 prüfen das."
               en: "Idea: “heat always makes things hotter”. Steps 2 and 3 test it."
           - text:
-              de: Es sinkt, weil das Eis kühlt.
-              en: It falls, because the ice cools.
+              de: Es sinkt eine Zeit lang wieder.
+              en: It falls again for a while.
             correct: false
             info:
               de: "Idee: „Eis macht beim Schmelzen kälter.“ Schritt 3 prüft das."
@@ -230,8 +230,8 @@ blocks:
             waagerecht."
           en: "Heating curve of water: it rises from −10 to 0 °C, stays flat, rises to 100 °C and stays flat again."
         caption:
-          de: "Ebene Stoff. Vereinfachte Kurve: Die Zeiten hängen von Menge und Brenner ab."
-          en: "Substance level. Simplified curve: the times depend on amount and burner."
+          de: "Ebene Stoff. Vereinfachte Kurve: Die Zeitachse ist nicht maßstäblich."
+          en: "Level: substance. Simplified curve: the time axis is not to scale."
         source:
           de: eigene Zeichnung
           en: own drawing

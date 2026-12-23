@@ -29,22 +29,22 @@ blocks:
           en: "Guess first: you heat ice for a long time in an open beaker. What happens in the end?"
         options:
           - text:
-              de: Das Wasser bleibt gleich viel und wird nur immer heißer.
-              en: The amount of water stays the same and it just gets hotter.
+              de: Das Wasser bleibt gleich viel und wird immer heißer.
+              en: The water stays the same amount and gets ever hotter.
             correct: false
             info:
               de: "Idee: „Wärme ändert nur die Temperatur.“ Schritt 4 prüft die Menge."
               en: "Idea: “heat only changes the temperature”. Step 4 tests the amount."
           - text:
-              de: Im Wasser steigen Blasen auf und das Wasser wird weniger.
-              en: Bubbles rise in the water and there is less and less water.
+              de: Das Wasser bildet Blasen und wird immer weniger.
+              en: The water forms bubbles and gets ever less.
             correct: true
             info:
               de: Schritt 4 zeigt es.
               en: Step 4 shows it.
           - text:
-              de: Das Eis wird zu Rauch, ohne vorher nass zu werden.
-              en: The ice turns into smoke without getting wet first.
+              de: Das Eis verbrennt zu Rauch und wird nie flüssig.
+              en: The ice burns to smoke and never gets liquid.
             correct: false
             info:
               de: "Idee: „Hitze verbrennt das Eis.“ Schritt 2 prüft das."

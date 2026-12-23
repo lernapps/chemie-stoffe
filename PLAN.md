@@ -121,7 +121,10 @@ Nicht behoben, im PR nennen:
   als Reihenfolge).
 - Komponente `VersuchAnzeige`: neue Felder `stand.filter`, `texte.filter`, Gerät `elektrolyse` mit `inhalt.rohre`,
   `stand.strom`, `texte.stromAn/stromAus`; Eiswürfel bleiben im Glas. Alles rückwärtskompatibel, Kopien neu übernehmen.
-- Die Funde aus `.vibe/pruefung-lernbarkeit.md` („muss“) sind behoben, die Nachprüfung nach Nachtrag 3 steht aus.
+- Lernbarkeit: Die „muss“-Funde aus `.vibe/pruefung-lernbarkeit.md` und M1, M2 samt K1 bis K8 aus
+  `.vibe/pruefung-lernbarkeit-2.md` sind behoben, alle 19 Vermutungen durchgesehen (auch Seitenbeschreibungen). Diese
+  letzten Änderungen hat kein neuer Prüfer nachgeprüft. Die Ergebnistabellen stehen offen unter jedem Versuch: Wer vor
+  dem Tippen weiterscrollt, sieht sie.
 
 ## Befehle
 

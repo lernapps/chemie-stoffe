@@ -21,11 +21,11 @@ blocks:
       - type: text
         text:
           de:
-            Auf der **Zugspitze**, fast 3000 m hoch, will jemand Nudeln kochen. Das Wasser siedet, und doch dauert es länger als
-            zu Hause.
+            Auf der **Zugspitze**, fast 3000 m hoch, will jemand Nudeln kochen. Die Luft ist dort dünner als zu Hause. Ist beim
+            Kochen alles wie sonst?
           en:
-            On the **Zugspitze**, almost 3000 m high, someone wants to cook pasta. The water boils, and still it takes longer
-            than at home.
+            On the **Zugspitze**, almost 3000 m high, someone wants to cook pasta. The air is thinner there than at home. Is
+            cooking the same as usual?
       - type: single-choice
         id: vermuten-berg
         text:
@@ -33,8 +33,8 @@ blocks:
           en: "Guess first: the water on the Zugspitze is boiling. What does the thermometer show?"
         options:
           - text:
-              de: Genau 100 °C, wie überall auf der Erde.
-              en: Exactly 100 °C, as everywhere on Earth.
+              de: Genau 100 °C, weil Wasser immer so siedet.
+              en: Exactly 100 °C, as water always boils like that.
             correct: false
             info:
               de: "Idee: „Wasser siedet immer bei 100 °C.“ Schritt 2 prüft das."

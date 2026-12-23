@@ -508,12 +508,12 @@ blocks:
       - type: single-choice
         id: neues-modell
         text:
-          de: Du schüttelst eine Dose mit Murmeln, um ein Gas zu zeigen. Welche Beschreibung stimmt ganz?
-          en: You shake a tin of marbles to show a gas. Which description is completely right?
+          de: Ein Gebläse wirbelt Tischtennisbälle in einem Kasten herum, um ein Gas zu zeigen. Welche Beschreibung stimmt ganz?
+          en: A blower whirls table tennis balls around in a box to show a gas. Which description is completely right?
         options:
           - text:
-              de: "Sachmodell: Man kann die Murmeln anfassen, so sehen Teilchen aus."
-              en: "Physical model: you can touch the marbles, so this is what particles look like."
+              de: "Sachmodell: Man kann die Bälle anfassen, so sehen Teilchen aus."
+              en: "Physical model: you can touch the balls, so this is what particles look like."
             correct: false
             info:
               de: Hat jemand ein Teilchen gesehen und nachgebaut?
@@ -523,22 +523,22 @@ blocks:
               en: "Representation of a mental model: gas particles are hard and smooth."
             correct: false
             info:
-              de: Was davon ist nur Eigenschaft der Murmel?
-              en: Which of this is only a property of the marble?
+              de: Was davon ist nur Eigenschaft des Balls?
+              en: Which of this is only a property of the ball?
           - text:
-              de: "Darstellung eines Denkmodells: Teilchen kommen nie zur Ruhe, Murmeln schon."
-              en: "Representation of a mental model: particles never come to rest, marbles do."
+              de: "Darstellung eines Denkmodells: Teilchen kommen nie zur Ruhe, Bälle schon."
+              en: "Representation of a mental model: particles never come to rest, balls do."
             correct: true
             info:
-              de: "Die Grenze: Ohne dein Schütteln liegen die Murmeln still."
-              en: "The limit: without your shaking the marbles lie still."
+              de: "Die Grenze: Ohne das Gebläse liegen die Bälle still."
+              en: "The limit: without the blower the balls lie still."
           - text:
-              de: "Sachmodell: Es zeigt auch, dass Teilchen nur beim Schütteln fliegen."
-              en: "Physical model: it also shows that particles only fly when shaken."
+              de: "Sachmodell: Es zeigt auch, dass Teilchen nur durch Luftstoß fliegen."
+              en: "Physical model: it also shows that particles only fly when blown."
             correct: false
             info:
-              de: Bewegen sich Teilchen nur, wenn jemand schüttelt?
-              en: Do particles only move when someone shakes them?
+              de: Bewegen sich Teilchen nur, wenn etwas sie antreibt?
+              en: Do particles only move when something drives them?
         explanation:
           de: "Prüfe zwei Dinge: die Art des Modells und die Stelle, an der die Darstellung nicht passt."
           en: "Check two things: the kind of model and the point where the representation does not fit."

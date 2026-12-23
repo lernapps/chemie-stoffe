@@ -3,8 +3,8 @@
   "title": { "de": "Elemente und Verbindungen", "en": "Elements and compounds" },
   "description":
     {
-      "de": "Zucker und Wasser zerlegen und Reinstoffe in Elemente und Verbindungen ordnen.",
-      "en": "Split sugar and water and sort pure substances into elements and compounds.",
+      "de": "Zucker erhitzen, Strom durch Wasser leiten und Reinstoffe in Elemente und Verbindungen ordnen.",
+      "en": "Heat sugar, pass current through water and sort pure substances into elements and compounds.",
     },
   "competencies": ["elemente-und-verbindungen"],
   "blocks":
@@ -27,8 +27,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Zucker ist ein Reinstoff. Lässt er sich trotzdem in andere Stoffe zerlegen?",
-                  "en": "Sugar is a pure substance. Can it still be split into other substances?",
+                  "de": "Zucker ist ein Reinstoff. Was wird aus ihm in großer Hitze?",
+                  "en": "Sugar is a pure substance. What becomes of it in strong heat?",
                 },
             },
             {
@@ -44,8 +44,8 @@
                   {
                     "text":
                       {
-                        "de": "Geschmolzener Zucker, der beim Abkühlen wieder weiß wird",
-                        "en": "Melted sugar that turns white again on cooling",
+                        "de": "Ein weißer Stoff: Zucker, der nur geschmolzen war",
+                        "en": "A white substance: sugar that has only melted",
                       },
                     "correct": false,
                     "info":
@@ -57,8 +57,8 @@
                   {
                     "text":
                       {
-                        "de": "Nichts, der Zucker verbrennt und ist weg",
-                        "en": "Nothing, the sugar burns and is gone",
+                        "de": "Kein Stoff: Der Zucker ist ganz verbrannt",
+                        "en": "No substance: the sugar has burnt up completely",
                       },
                     "correct": false,
                     "info":
@@ -70,8 +70,8 @@
                   {
                     "text":
                       {
-                        "de": "Ein schwarzer Stoff, ganz anders als Zucker",
-                        "en": "A black substance, quite unlike sugar",
+                        "de": "Ein schwarzer Stoff: etwas anderes als Zucker",
+                        "en": "A black substance: something other than sugar",
                       },
                     "correct": true,
                     "info": { "de": "Schritt 3 zeigt es.", "en": "Step 3 shows it." },
@@ -184,12 +184,8 @@
               "term": { "de": "Verbindung", "en": "Compound" },
               "explanation":
                 {
-                  "de":
-                    "Ein Reinstoff, der sich durch chemische Verfahren in andere Stoffe zerlegen lässt. Beispiele: Wasser, Zucker,
-                    Kochsalz.",
-                  "en":
-                    "A pure substance that can be split into other substances by chemical methods. Examples: water, sugar, table
-                    salt.",
+                  "de": "Ein Reinstoff, der sich durch chemische Verfahren in andere Stoffe zerlegen lässt. Beispiele: Zucker, Kochsalz.",
+                  "en": "A pure substance that can be split into other substances by chemical methods. Examples: sugar, table salt.",
                 },
             },
             {
@@ -198,11 +194,11 @@
               "explanation":
                 {
                   "de":
-                    "Ein Reinstoff, der sich durch chemische Verfahren nicht weiter zerlegen lässt. Beispiele: Sauerstoff,
-                    Wasserstoff, Kohlenstoff, Kupfer, Eisen.",
+                    "Ein Reinstoff, der sich durch chemische Verfahren nicht weiter zerlegen lässt. Beispiele: Kohlenstoff, Kupfer,
+                    Eisen, Schwefel.",
                   "en":
-                    "A pure substance that cannot be split further by chemical methods. Examples: oxygen, hydrogen, carbon, copper,
-                    iron.",
+                    "A pure substance that cannot be split further by chemical methods. Examples: carbon, copper, iron,
+                    sulfur.",
                 },
             },
             {
@@ -238,7 +234,7 @@
       {
         "type": "section",
         "id": "beispiel",
-        "title": { "de": "Wasser zerlegen", "en": "Splitting water" },
+        "title": { "de": "Strom durch Wasser", "en": "Current through water" },
         "blocks":
           [
             {
@@ -252,7 +248,11 @@
               options:
                 [
                   {
-                    text: { de: "Nur ein Gas: Wasserdampf", en: "Only one gas: water vapour" },
+                    text:
+                      {
+                        de: "Wasserdampf, weil der Strom das Wasser heizt",
+                        en: "Water vapour, because the current heats the water",
+                      },
                     correct: false,
                     info:
                       {
@@ -261,7 +261,11 @@
                       },
                   },
                   {
-                    text: { de: Zwei verschiedene Gase, en: Two different gases },
+                    text:
+                      {
+                        de: "Zwei neue Gase, weil der Strom das Wasser verändert",
+                        en: "Two new gases, because the current changes the water",
+                      },
                     correct: true,
                     info:
                       {
@@ -270,7 +274,11 @@
                       },
                   },
                   {
-                    text: { de: "Nur ein Gas: Luft aus Wasser", en: "Only one gas: air from the water" },
+                    text:
+                      {
+                        de: "Luft, weil der Strom sie aus dem Wasser treibt",
+                        en: "Air, because the current drives it out of the water",
+                      },
                     correct: false,
                     info:
                       {
@@ -695,8 +703,8 @@
               steps:
                 [
                   {
-                    de: "Trennen ohne neue Stoffe zeigt ein Gemisch, neue Stoffe durch Hitze oder Strom zeigen eine Verbindung.",
-                    en: "Separating without new substances shows a mixture, new substances through heat or current show a compound.",
+                    de: "Trennen ohne neue Stoffe zeigt ein Gemisch, neue Stoffe durch Hitze oder Strom zeigen eine Verbindung. Entsteht nie etwas Neues, passt das zu einem Element.",
+                    en: "Separating without new substances shows a mixture, new substances through heat or current show a compound. If nothing new ever forms, that fits an element.",
                   },
                   { de: "Passend ist: {{s.r}}", en: "The fitting one: {{s.r}}" },
                 ],

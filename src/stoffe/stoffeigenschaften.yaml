@@ -3,8 +3,8 @@ title:
   de: Stoffeigenschaften
   en: Properties of substances
 description:
-  de: "Farbe, Geruch, Härte und Dichte: Daran unterscheidest du Stoffe, auch wenn sie gleich aussehen."
-  en: "Colour, smell, hardness and density: how you tell substances apart, even if they look alike."
+  de: "Farbe, Geruch, Härte und Dichte: Daran unterscheidest du Stoffe."
+  en: "Colour, smell, hardness and density: how you tell substances apart."
 competencies:
   - stoffeigenschaften-beschreiben
 blocks:
@@ -47,8 +47,8 @@ blocks:
               de: "Idee: „Verschiedene Stoffe sehen verschieden aus.“ Schau im Versuch nach."
               en: "Idea: “different substances look different”. Check the experiment."
           - text:
-              de: Eines ist durchsichtig wie Wasser, zwei sind weiß.
-              en: One is clear like water, two are white.
+              de: Eines ist klar wie Wasser, die Farbe hilft bei einem.
+              en: One is clear like water, colour helps with one.
             correct: false
             info:
               de: "Idee: „Salz ist wie Wasser.“ Schau im Versuch nach."
@@ -186,6 +186,13 @@ blocks:
             info:
               de: "Idee: „Klein ist leicht.“ Schritt 2 prüft ein kleines Stück."
               en: "Idea: “small is light”. Step 2 tests a small piece."
+          - text:
+              de: Das Eis geht unter, das Kupfer schwimmt.
+              en: The ice sinks, the copper floats.
+            correct: false
+            info:
+              de: "Idee: „Kaltes ist schwer.“ Schritt 1 und 2 prüfen das."
+              en: "Idea: “cold things are heavy”. Steps 1 and 2 test it."
           - text:
               de: Das Eis schwimmt, das Kupfer geht unter.
               en: The ice floats, the copper sinks.

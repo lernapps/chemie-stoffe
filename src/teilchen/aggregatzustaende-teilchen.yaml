@@ -330,8 +330,8 @@ blocks:
       - type: single-choice
         id: wasser-fliesst
         text:
-          de: Warum fließt Wasser?
-          en: Why does water flow?
+          de: Was tun die Wasser-Teilchen, sodass Wasser fließt?
+          en: What do the water particles do so that water flows?
         options:
           - text:
               de: Sie liegen eng, doch jedes kann am Nachbarn vorbeigleiten.

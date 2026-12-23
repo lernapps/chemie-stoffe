@@ -78,6 +78,19 @@
                         en: "Idea: “one substance stands out when dry”. Step 1 tests it.",
                       },
                   },
+                  {
+                    text:
+                      {
+                        de: "Nein, auch in Wasser verhalten sich alle gleich.",
+                        en: "No, in water they all behave the same, too.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: "Idee: „Wasser ändert daran nichts.“ Schritt 2 prüft das.",
+                        en: "Idea: “water changes nothing”. Step 2 tests it.",
+                      },
+                  },
                 ],
               explanation: { de: "Der Versuch zeigt, was stimmt.", en: The experiment shows what is right. },
             },

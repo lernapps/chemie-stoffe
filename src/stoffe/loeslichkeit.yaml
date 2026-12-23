@@ -3,8 +3,8 @@ title:
   de: Löslichkeit in Wasser
   en: Solubility in water
 description:
-  de: "Gelöst heißt nicht weg: Wie viel Stoff sich in Wasser löst und wie du ihn zurückholst."
-  en: "Dissolved does not mean gone: how much dissolves in water and how to get it back."
+  de: "Wie viel Stoff sich in Wasser löst und was beim Verdampfen passiert."
+  en: "How much of a substance dissolves in water and what happens when you boil it down."
 competencies:
   - loeslichkeit
 blocks:
@@ -16,16 +16,12 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "*Danach kannst du sagen, wie viel von einem Stoff sich löst, und ihn zurückholen.*"
-          en: "*After this page you can say how much of a substance dissolves and get it back.*"
+          de: "*Danach kannst du sagen, wie viel von einem Stoff sich löst, und was beim Verdampfen passiert.*"
+          en: "*After this page you can say how much of a substance dissolves and what happens when you boil it down.*"
       - type: text
         text:
-          de:
-            "Du rührst Kochsalz (Natriumchlorid) in Wasser, bis nichts mehr zu sehen ist. **Gelöst** heißt: Der Stoff ist noch
-            da, aber so fein verteilt, dass die Flüssigkeit klar bleibt. Stimmt das?"
-          en:
-            "You stir table salt (sodium chloride) into water until nothing can be seen. **Dissolved** means: the substance is
-            still there, spread so finely that the liquid stays clear. Is that true?"
+          de: "Du rührst Kochsalz (Natriumchlorid) in Wasser, bis nichts mehr zu sehen ist. Ist es noch da?"
+          en: "You stir table salt (sodium chloride) into water until nothing can be seen. Is it still there?"
       - type: single-choice
         id: vermuten-eindampfen
         text:
@@ -33,26 +29,33 @@ blocks:
           en: "Guess first: what remains when the salt water is boiled down completely?"
         options:
           - text:
-              de: Ein weißer Stoff bleibt am Boden zurück.
-              en: A white substance stays at the bottom.
+              de: Ein weißer Stoff, denn das Salz ist noch da.
+              en: A white substance, because the salt is still there.
             correct: true
             info:
               de: Schritt 5 zeigt es.
               en: Step 5 shows it.
           - text:
-              de: Nichts, denn das Salz ist vorher verschwunden.
+              de: Gar nichts, denn das Salz ist vorher verschwunden.
               en: Nothing, because the salt vanished before.
             correct: false
             info:
               de: "Idee: „Unsichtbar heißt weg.“ Schritt 5 prüft das."
               en: "Idea: “invisible means gone”. Step 5 tests it."
           - text:
-              de: Nichts, denn das Salz verdampft mit dem Wasser.
+              de: Gar nichts, denn das Salz verdampft mit dem Wasser.
               en: Nothing, because the salt boils away with the water.
             correct: false
             info:
               de: "Idee: „Alles geht mit in die Luft.“ Schritt 5 prüft das."
               en: "Idea: “everything goes into the air”. Step 5 tests it."
+          - text:
+              de: Eine Flüssigkeit, denn das Salz ist flüssig geworden.
+              en: A liquid, because the salt has turned liquid.
+            correct: false
+            info:
+              de: "Idee: „Gelöst heißt geschmolzen.“ Schritt 5 prüft das."
+              en: "Idea: “dissolved means melted”. Step 5 tests it."
         explanation:
           de: Der Versuch zeigt, was stimmt.
           en: The experiment shows what is right.
@@ -172,10 +175,12 @@ blocks:
       - type: text
         text:
           de:
-            "Beim Verdampfen kommt das Kochsalz zurück. Es war also die ganze Zeit da. Trotzdem passt nicht beliebig viel Salz
+            "Beim Verdampfen kommt das Kochsalz zurück. Es war also die ganze Zeit da, nämlich **gelöst**: noch da, aber so
+            fein verteilt, dass die Flüssigkeit klar bleibt. Trotzdem passt nicht beliebig viel Salz
             ins Wasser: Irgendwann bleibt ein Rest liegen."
           en:
-            "When the water is boiled down the salt comes back. So it was there all the time. Still, the water cannot take any
+            "When the water is boiled down the salt comes back. So it was there all the time, namely **dissolved**: still
+            there, but spread so finely that the liquid stays clear. Still, the water cannot take any
             amount of salt: at some point some stays at the bottom."
       - type: definition
         term:

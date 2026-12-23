@@ -60,10 +60,7 @@
       en: "Here substances are only separated that were already in it.",
     }
   x2:
-    {
-      de: "Kein chemisches Verfahren zerlegt es in andere Stoffe.",
-      en: "No chemical method splits it into other substances.",
-    }
+    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
   m2:
     {
       de: "Hier entsteht nie etwas Neues: Lässt sich der Stoff zerlegen?",
@@ -86,10 +83,7 @@
       en: "A substance turns into a metal and oxygen when heated.",
     }
   o3:
-    {
-      de: "Kein chemisches Verfahren zerlegt es in andere Stoffe.",
-      en: "No chemical method splits it into other substances.",
-    }
+    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
   o4:
     {
       de: "Siedet bei gleicher Temperatur; mehr weiß man noch nicht.",
@@ -156,10 +150,7 @@
     }
   m1: { de: "Hier entstehen neue Stoffe: Das ist Zerlegen.", en: "New substances form here: that is splitting." }
   x2:
-    {
-      de: "Kein chemisches Verfahren zerlegt es in andere Stoffe.",
-      en: "No chemical method splits it into other substances.",
-    }
+    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
   m2:
     {
       de: "Hier entsteht nie etwas Neues: Lässt sich der Stoff zerlegen?",
@@ -172,8 +163,8 @@
     }
   m3:
     {
-      de: "Damit weiß man noch nicht, ob man den Stoff zerlegen kann.",
-      en: "That does not yet tell whether the substance can be split.",
+      de: "Eine gleichbleibende Siedetemperatur spricht gegen ein Gemisch.",
+      en: "A steady boiling temperature speaks against a mixture.",
     }
   o1:
     {
@@ -181,10 +172,7 @@
       en: "A substance turns into a metal and oxygen when heated.",
     }
   o2:
-    {
-      de: "Kein chemisches Verfahren zerlegt es in andere Stoffe.",
-      en: "No chemical method splits it into other substances.",
-    }
+    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
   o3:
     {
       de: "Siedet bei gleicher Temperatur; mehr weiß man noch nicht.",
@@ -357,10 +345,7 @@
     }
 - frage: { de: "Welche passt zu einem Element?", en: "Which one fits an element?" }
   r:
-    {
-      de: "Kein chemisches Verfahren zerlegt es in andere Stoffe.",
-      en: "No chemical method splits it into other substances.",
-    }
+    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
   x1:
     {
       de: "Ein Stoff wird beim Erhitzen zu Metall und Sauerstoff.",
@@ -388,10 +373,7 @@
       en: "That does not yet tell whether the substance can be split.",
     }
   o1:
-    {
-      de: "Kein chemisches Verfahren zerlegt es in andere Stoffe.",
-      en: "No chemical method splits it into other substances.",
-    }
+    { de: "Jedes Verfahren liefert nur wieder diesen Stoff.", en: "Every method only gives this same substance again." }
   o2:
     {
       de: "Ein Stoff wird beim Erhitzen zu Metall und Sauerstoff.",

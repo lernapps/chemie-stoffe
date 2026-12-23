@@ -3,8 +3,8 @@
   "title": { "de": "Reinstoffe und Gemische", "en": "Pure substances and mixtures" },
   "description":
     {
-      "de": "Reinstoffe und Gemische unterscheiden: Aussehen täuscht, der Siedeverlauf verrät mehr.",
-      "en": "Tell pure substances from mixtures: looks deceive, the boiling curve tells more.",
+      "de": "Reinstoffe und Gemische unterscheiden: mit den Augen und mit dem Thermometer.",
+      "en": "Tell pure substances from mixtures: with your eyes and with a thermometer.",
     },
   "competencies": ["reinstoffe-und-gemische"],
   "blocks":
@@ -70,8 +70,8 @@
                   {
                     "text":
                       {
-                        "de": "Sie können sich unterscheiden, obwohl beide klar sind.",
-                        "en": "They may differ although both are clear.",
+                        "de": "Beide sieden, aber bei verschiedenen Temperaturen.",
+                        "en": "Both boil, but at different temperatures.",
                       },
                     "correct": true,
                     "info": { "de": "Schritt 4 bis 6 zeigen es.", "en": "Steps 4 to 6 show it." },

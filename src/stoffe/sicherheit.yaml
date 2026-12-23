@@ -33,21 +33,21 @@ blocks:
           en: "Guess first: what happens to clear water that stays over the flame for a long time?"
         options:
           - text:
-              de: Große Blasen steigen auf und wirbeln es durcheinander.
-              en: Large bubbles rise and churn it up.
+              de: Es wirft große Blasen und wirbelt durcheinander.
+              en: It throws up large bubbles and churns.
             correct: true
             info:
               de: Schritt 3 zeigt es.
               en: Step 3 shows it.
           - text:
-              de: Es liegt ruhig da und wird nur heiß.
+              de: Es bleibt ganz ruhig und wird nur heiß.
               en: It lies still and only gets hot.
             correct: false
             info:
               de: "Idee: „Von außen ruhig, also harmlos.“ Schritt 3 prüft das."
               en: "Idea: “calm on the outside, so harmless”. Step 3 tests it."
           - text:
-              de: Es fängt selbst an zu brennen wie ein Brennstoff.
+              de: Es fängt Feuer und brennt wie ein Brennstoff.
               en: It catches fire itself like a fuel.
             correct: false
             info:
@@ -340,7 +340,7 @@ blocks:
               de: Wenig oder kein Geruch heißt nicht harmlos. Wovor schützt der Abstand?
               en: Little or no smell does not mean harmless. What does the distance protect you from?
           - text:
-              de: "Abstand halten: Auch Geruchloses schadet."
+              de: "Abstand halten: Auch Geruchloses kann schaden."
               en: "Keep your distance: odourless can harm too."
             correct: true
             info:
@@ -572,12 +572,12 @@ blocks:
               de: Ein verunreinigter Vorrat verfälscht alle späteren Versuche.
               en: A contaminated stock spoils all later experiments.
           - text:
-              de: Zurück ins Glas, weil man im Labor Stoffe sparen soll.
-              en: Back into the jar, because you should not waste things.
+              de: Nicht zurück, denn Kochsalz ist an der Luft giftig geworden.
+              en: Not back, because salt has become poisonous in the air.
             correct: false
             info:
-              de: "Sparen heißt: von Anfang an wenig nehmen."
-              en: Saving means taking little from the start.
+              de: Salz wird an der Luft nicht giftig. Überlege, was vom Papier daran sein kann.
+              en: Salt does not turn poisonous in air. Think about what it may have picked up from the paper.
         explanation:
           de: "Was einmal draußen war, bleibt draußen: Der Vorrat muss rein bleiben."
           en: "What has been out stays out: the stock must stay pure."

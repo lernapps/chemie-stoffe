@@ -514,12 +514,11 @@ blocks:
       - type: single-choice
         id: drei-glaeser
         text:
-          de:
-            Drei Gläser mit Sauerstoff, Wasserstoff und Kohlenstoffdioxid, keines beschriftet. Du hast nur Glimmspan und
-            Kalkwasser. Was stimmt?
+          de: Drei Gläser mit Sauerstoff, Wasserstoff und Kohlenstoffdioxid, keines beschriftet. Deine Lehrkraft hat nur
+            Glimmspan und Kalkwasser. Was stimmt?
           en:
-            Three jars with oxygen, hydrogen and carbon dioxide, none labelled. You only have a splint and limewater. What is
-            true?
+            Three jars with oxygen, hydrogen and carbon dioxide, none labelled. Your teacher only has a splint and limewater. What
+            is true?
         options:
           - text:
               de: Kalkwasser allein genügt, um alle drei Gläser zu erkennen.
