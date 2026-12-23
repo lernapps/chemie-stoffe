@@ -163,7 +163,7 @@ In the next chapter solids turn into liquids and gases.
 
 ### Exercise drei-glaeser
 
-- Task: Three jars with oxygen, hydrogen and carbon dioxide, none labelled. Your teacher only has a splint and limewater. What is true?
+- Task: Three jars with oxygen, hydrogen and carbon dioxide, none labelled. There is only a splint and limewater. Only the teacher may test, because a glowing splint can ignite hydrogen. What is true?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Limewater alone is enough to identify all three jars. – Only one gas turns it cloudy. Two jars stay alike.

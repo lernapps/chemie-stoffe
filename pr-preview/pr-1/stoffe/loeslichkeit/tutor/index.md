@@ -41,11 +41,11 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Wie viel Stoff sich in Wasser löst und was beim Verdampfen passiert.
 
-### Ist das Salz weg?
+### Wie viel Salz passt ins Wasser?
 
 *Danach kannst du sagen, wie viel von einem Stoff sich löst, und was beim Verdampfen passiert.*
 
-Du rührst Kochsalz (Natriumchlorid) in Wasser, bis nichts mehr zu sehen ist. Ist es noch da?
+Du rührst Kochsalz (Natriumchlorid) in Wasser. Dann rührst du immer mehr dazu.
 
 - Aufgabe `vermuten-eindampfen` (unten)
 
@@ -104,14 +104,14 @@ Als Nächstes unterscheidest du drei unsichtbare Gase.
 
 ### Aufgabe vermuten-eindampfen
 
-- Aufgabe: Vermute zuerst: Was bleibt, wenn das Salzwasser ganz verdampft?
+- Aufgabe: Vermute zuerst: Was passiert, wenn du immer mehr Salz in 100 mL Wasser rührst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein weißer Stoff, denn das Salz ist noch da. – Schritt 5 zeigt es.
-  - ✗ Gar nichts, denn das Salz ist vorher verschwunden. – Idee: „Unsichtbar heißt weg.“ Schritt 5 prüft das.
-  - ✗ Gar nichts, denn das Salz verdampft mit dem Wasser. – Idee: „Alles geht mit in die Luft.“ Schritt 5 prüft das.
-  - ✗ Eine Flüssigkeit, denn das Salz ist flüssig geworden. – Idee: „Gelöst heißt geschmolzen.“ Schritt 5 prüft das.
-- Lösung: Ein weißer Stoff, denn das Salz ist noch da.
+  - ✗ Es löst sich alles, egal wie viel. – Idee: „Wasser nimmt alles auf.“ Schritt 3 prüft das.
+  - ✓ Irgendwann bleibt ein Rest am Boden. – Schritt 3 zeigt es.
+  - ✗ Die Flüssigkeit wird nach und nach weiß. – Idee: „Viel Salz färbt das Wasser.“ Schritt 3 prüft das.
+  - ✗ Das zuerst gelöste Salz fällt wieder ganz aus. – Idee: „Zu viel verdrängt alles.“ Schritt 3 prüft das.
+- Lösung: Irgendwann bleibt ein Rest am Boden.
 - Erklärung: Der Versuch zeigt, was stimmt.
 - Link: [../?via=tutor#vermuten-eindampfen](../?via=tutor#vermuten-eindampfen)
 

@@ -41,11 +41,11 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 How much of a substance dissolves in water and what happens when you boil it down.
 
-### Is the salt gone?
+### How much salt fits into water?
 
 *After this page you can say how much of a substance dissolves and what happens when you boil it down.*
 
-You stir table salt (sodium chloride) into water until nothing can be seen. Is it still there?
+You stir table salt (sodium chloride) into water. Then you keep stirring in more.
 
 - Exercise `vermuten-eindampfen` (below)
 
@@ -104,14 +104,14 @@ Next you tell apart three invisible gases.
 
 ### Exercise vermuten-eindampfen
 
-- Task: Guess first: what remains when the salt water is boiled down completely?
+- Task: Guess first: what happens when you keep stirring more salt into 100 mL of water?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A white substance, because the salt is still there. – Step 5 shows it.
-  - ✗ Nothing, because the salt vanished before. – Idea: “invisible means gone”. Step 5 tests it.
-  - ✗ Nothing, because the salt boils away with the water. – Idea: “everything goes into the air”. Step 5 tests it.
-  - ✗ A liquid, because the salt has turned liquid. – Idea: “dissolved means melted”. Step 5 tests it.
-- Solution: A white substance, because the salt is still there.
+  - ✗ All of it dissolves, however much. – Idea: “water takes up anything”. Step 3 tests it.
+  - ✓ At some point some stays at the bottom. – Step 3 shows it.
+  - ✗ The liquid gradually turns white. – Idea: “lots of salt colours the water”. Step 3 tests it.
+  - ✗ All the salt dissolved first comes out again. – Idea: “too much pushes everything out”. Step 3 tests it.
+- Solution: At some point some stays at the bottom.
 - Explanation: The experiment shows what is right.
 - Link: [../?via=tutor#vermuten-eindampfen](../?via=tutor#vermuten-eindampfen)
 

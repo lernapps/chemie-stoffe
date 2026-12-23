@@ -163,7 +163,7 @@ Im nächsten Kapitel wird aus festen Stoffen Flüssigkeit und Gas.
 
 ### Aufgabe drei-glaeser
 
-- Aufgabe: Drei Gläser mit Sauerstoff, Wasserstoff und Kohlenstoffdioxid, keines beschriftet. Deine Lehrkraft hat nur Glimmspan und Kalkwasser. Was stimmt?
+- Aufgabe: Drei Gläser mit Sauerstoff, Wasserstoff und Kohlenstoffdioxid, keines beschriftet. Es gibt nur Glimmspan und Kalkwasser. Prüfen darf nur die Lehrkraft, denn ein Glimmspan kann Wasserstoff entzünden. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Kalkwasser allein genügt, um alle drei Gläser zu erkennen. – Es wird nur bei einem Gas trüb. Zwei Gläser bleiben gleich.

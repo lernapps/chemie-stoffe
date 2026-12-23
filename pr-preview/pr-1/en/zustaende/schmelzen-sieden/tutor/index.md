@@ -103,7 +103,7 @@ Fact file: the white substances:
 - Melting temp. | 801 °C | decomposes
 - Boiling temp. | 1461 °C | decomposes
 
-“Decomposes” means: when heated, the substance does not simply turn liquid and stay the same. Sugar turns brown and changes before it could melt and boil.
+“Decomposes” means: the substance does not stay the same when heated. Sugar does turn liquid, but it decomposes while doing so. It has no melting temperature at which it stays the same substance.
 
 ### Practice
 

@@ -103,7 +103,7 @@ Steckbrief: die weißen Stoffe:
 - Schmelz­temperatur | 801 °C | zersetzt sich
 - Siede­temperatur | 1461 °C | zersetzt sich
 
-„Zersetzt sich“ heißt: Beim Erhitzen wird der Stoff nicht flüssig und bleibt nicht derselbe. Zucker wird braun und verändert sich, bevor er schmelzen und sieden könnte.
+„Zersetzt sich“ heißt: Der Stoff bleibt beim Erhitzen nicht derselbe. Zucker wird zwar flüssig, zersetzt sich dabei aber. Eine Schmelztemperatur, bei der er derselbe bleibt, hat er nicht.
 
 ### Übung
 
