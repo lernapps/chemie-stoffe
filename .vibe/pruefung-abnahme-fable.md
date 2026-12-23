@@ -73,3 +73,25 @@ Das Zeichen GHS03 mit dem Wort „brandfördernd“ steht an zwei Versuchen, bei
   Dass zwei neue Gase entstehen, sagt dann der Text nach dem Versuch wie bisher.
 - Nach der Änderung beide Stellen noch einmal in beiden Sprachen ansehen (Regel `feedback-applied-everywhere`: Das
   gleiche Muster, Zeichen unter Vermutung, an allen Versuchen mit Gefahrzeichen prüfen).
+
+## Nachprüfung der zwei Vermutungen (Commit 9541c6d)
+
+Geprüft: ein eingefrorener Build von 9541c6d (Arbeitsbaum vor und nach dem Build sauber), Chromium, 360 px, Deutsch
+und Englisch. Jede Option einmal gewählt, den Versuch Schritt für Schritt durchgegangen, alle Seiten nach
+verratenden Wörtern durchsucht.
+
+| Stelle | Urteil |
+|---|---|
+| `vermuten-gase` (`stoffe/gasnachweise`) | **behoben** |
+| `vermuten-wasser` (`ordnen/elemente-verbindungen`) | **behoben** |
+
+- **`vermuten-gase`** fragt jetzt nach dem Kalkwasser bei Gas B. Vor der Frage steht in beiden Sprachen kein Wort
+  über Trübung; Schritt 1 des Versuchs zeigt nur „klar“ und das Zeichen „ätzend“, das zum Kalkwasser gehört. Schritt 2
+  löst auf („wird trüb“). Keine frühere Seite nennt die Kalkwasserprobe. Das Zeichen „brandfördernd“ steht weiter an
+  Gas A; der neue Satz davor nutzt es offen, dort wird nichts mehr vermutet.
+- **`vermuten-wasser`** fragt jetzt, in welchem Rohr sich mehr Gas sammelt. Dass A am Minuspol steht, sagt der Text
+  vor der Frage. Die Zeichen „entzündbar“ und „brandfördernd“ gehören zu keinem Rohr und sagen nichts über die Menge.
+  Schritt 1 zeigt zwei volle Rohre, erst Schritt 3 löst auf. Keine andere Seite nennt das Verhältnis.
+- Rückmeldungen der falschen Optionen nennen die Idee und den Schritt, nicht das Ergebnis. Kein Überlauf bei 360 px.
+- Kleinigkeit, kein Hindernis: Bei `vermuten-wasser` enden die Optionen ohne Punkt, die Rückmeldung zeigt deshalb
+  „In beiden Rohren gleich viel: Idee: …“ mit zwei Doppelpunkten.
