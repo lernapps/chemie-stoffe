@@ -11,3 +11,11 @@ pages:
   - leitfaehigkeit
   - loeslichkeit
   - gasnachweise
+selfAssessment:
+  pages:
+    - exercises:
+        - /stoffe/sicherheit/#regeln-waehlen
+        - /stoffe/leitfaehigkeit/#lampe-leuchtet
+    - exercises:
+        - /stoffe/loeslichkeit/#beobachtung-loesen
+        - /stoffe/gasnachweise/#zwei-befunde

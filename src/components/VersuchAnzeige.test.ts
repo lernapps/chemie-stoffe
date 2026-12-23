@@ -168,3 +168,9 @@ test("a screen reader reads the filter, with and without residue", () => {
   expect(ablesungen([], schritt({ filter: "grau" }), texte)).toEqual(["Filter"]);
   expect(ablesungen([], schritt({ filter: false }), texte)).toEqual([]);
 });
+
+test("a screen reader reads whether the current of the electrolysis is on", () => {
+  const worte = { ...texte, stromAn: "Strom an", stromAus: "Strom aus" };
+  expect(ablesungen(["elektrolyse"], schritt({ strom: true }), worte)).toEqual(["Strom an"]);
+  expect(ablesungen(["elektrolyse"], schritt({ strom: false }), worte)).toEqual(["Strom aus"]);
+});

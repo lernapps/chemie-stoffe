@@ -119,6 +119,10 @@ für das Becherglas, nicht zusammen mit Stäben, Thermometer, Glimmspan oder Gas
 bei wenig oder keiner Flüssigkeit nicht mehr unter den Glasboden, sie stehen dann auf dem Boden (`eisPositionen`).
 Wer die Komponente kopiert hat, übernimmt `VersuchAnzeige.vue`, `.ts` und `.test.ts` neu.
 
+Ergänzt, rückwärtskompatibel (alles optional): Gerät `elektrolyse` (zwei Rohre A und B über zwei Elektroden im
+Becherglas), `inhalt.rohre` (Gas in Rohr A, 0–1; in B die Hälfte), `stand.strom`, `texte.stromAn` und `stromAus`.
+Wer die Komponente kopiert hat, übernimmt `VersuchAnzeige.vue`, `.ts` und `.test.ts` neu.
+
 ## Props
 
 | Prop | Werte |

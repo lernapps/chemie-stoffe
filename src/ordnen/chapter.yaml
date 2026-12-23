@@ -10,3 +10,12 @@ pages:
   - reinstoffe-gemische
   - trennverfahren
   - elemente-verbindungen
+selfAssessment:
+  pages:
+    - exercises:
+        - /ordnen/reinstoffe-gemische/#gemische-finden
+        - /ordnen/trennverfahren/#verfahren-waehlen
+        - /ordnen/trennverfahren/#destillat
+    - exercises:
+        - /ordnen/elemente-verbindungen/#verbindung-finden
+        - /ordnen/elemente-verbindungen/#verbindung-finden

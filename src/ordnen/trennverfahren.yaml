@@ -16,56 +16,62 @@
         "blocks":
           [
             {
-              "type": "text",
-              "text":
+              type: text,
+              text:
                 {
-                  "de": "**Steinsalz** kommt aus dem Bergwerk. Oft ist es grau, weil zwischen dem Kochsalz auch Ton und andere Mineralien stecken. Wie holst du das Salz heraus?",
-                  "en": "**Rock salt** comes from the mine. It is often grey because clay and other minerals are mixed with the salt. How do you get the salt out?",
+                  de: "*Danach kannst du zu einem Gemisch das passende Trennverfahren wählen.*",
+                  en: "*After this page you can choose the right separation method for a mixture.*",
                 },
             },
             {
-              "type": "single-choice",
-              "id": "vermuten-filter",
+              "type": "text",
               "text":
                 {
-                  "de": "Vermute zuerst: Du rührst Steinsalz in Wasser und gießt es durch einen Filter. Was bleibt im Filter?",
-                  "en": "Guess first: you stir rock salt into water and pour it through a filter. What stays in the filter?",
+                  "de":
+                    "**Steinsalz** kommt aus dem Bergwerk. Oft ist es grau, weil zwischen dem Kochsalz auch Ton und andere Mineralien
+                    stecken. Wie holst du das Salz heraus?",
+                  "en":
+                    "**Rock salt** comes from the mine. It is often grey because clay and other minerals are mixed with the salt. How
+                    do you get the salt out?",
                 },
-              "options":
+            },
+            {
+              type: single-choice,
+              id: vermuten-filter,
+              text:
+                {
+                  de: "Vermute zuerst: Du rührst Steinsalz in Wasser und gießt es durch einen Filter. Was bleibt im Filter?",
+                  en: "Guess first: you stir rock salt into water and pour it through a filter. What stays in the filter?",
+                },
+              options:
                 [
                   {
-                    "text":
-                      {
-                        "de": "Der Schmutz, das gelöste Salz läuft mit durch.",
-                        "en": "The dirt; the dissolved salt runs through.",
-                      },
-                    "correct": true,
-                    "info": { "de": "Schritt 3 und 4 zeigen es.", "en": "Steps 3 and 4 show it." },
+                    text:
+                      { de: "Nur der Schmutz, das Salz läuft mit durch.", en: "Only the dirt, the salt runs through." },
+                    correct: true,
+                    info: { de: Schritt 3 und 4 zeigen es., en: Steps 3 and 4 show it. },
                   },
                   {
-                    "text": { "de": "Das Salz, der Rest läuft durch.", "en": "The salt; the rest runs through." },
-                    "correct": false,
-                    "info":
+                    text:
+                      { de: "Nur das Salz, der Schmutz läuft mit durch.", en: "Only the salt, the dirt runs through." },
+                    correct: false,
+                    info:
                       {
-                        "de": "Idee: „Der Filter fängt das Wichtige.“ Schritt 3 und 4 prüfen das.",
-                        "en": "Idea: “the filter catches what matters”. Steps 3 and 4 test it.",
+                        de: "Idee: „Der Filter fängt das Wichtige.“ Schritt 3 und 4 prüfen das.",
+                        en: "Idea: “the filter catches what matters”. Steps 3 and 4 test it.",
                       },
                   },
                   {
-                    "text":
+                    text: { de: "Beides, Salz und Schmutz bleiben hängen.", en: "Both, salt and dirt get caught." },
+                    correct: false,
+                    info:
                       {
-                        "de": "Alles: Salz und Schmutz bleiben hängen.",
-                        "en": "Everything: salt and dirt both get stuck.",
-                      },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Idee: „Filter trennen alles.“ Schritt 4 prüft das.",
-                        "en": "Idea: “filters separate everything”. Step 4 tests it.",
+                        de: "Idee: „Filter trennen alles.“ Schritt 4 prüft das.",
+                        en: "Idea: “filters separate everything”. Step 4 tests it.",
                       },
                   },
                 ],
-              "explanation": { "de": "Der Versuch zeigt, was stimmt.", "en": "The experiment shows what is right." },
+              explanation: { de: "Der Versuch zeigt, was stimmt.", en: The experiment shows what is right. },
             },
             {
               "type": "vue-component",
@@ -181,11 +187,27 @@
           [
             {
               "type": "text",
-              "text":
-                {
-                  "de": "Ein **Trennverfahren** nutzt, dass sich die Stoffe in einer Eigenschaft unterscheiden.\n\n- **Absetzen:** Ein ungelöster Stoff mit größerer Dichte sinkt nach unten.\n- **Filtrieren:** Ungelöste Körnchen bleiben im Filter, Gelöstes läuft durch.\n- **Eindampfen:** Die Flüssigkeit verdampft, der gelöste Feststoff bleibt zurück.\n- **Destillieren:** Die Flüssigkeit verdampft und wird durch Abkühlen wieder aufgefangen.",
-                  "en": "A **separation method** uses that the substances differ in one property.\n\n- **Settling:** an undissolved substance with higher density sinks.\n- **Filtering:** undissolved grains stay in the filter, what is dissolved runs through.\n- **Boiling down:** the liquid evaporates, the dissolved solid stays behind.\n- **Distilling:** the liquid evaporates and is caught again by cooling.",
-                },
+              "text": { "de": "Ein **Trennverfahren** nutzt, dass sich die Stoffe in einer Eigenschaft unterscheiden.
+
+
+                    - **Absetzen:** Ein ungelöster Stoff mit größerer Dichte sinkt nach unten.
+
+                    - **Filtrieren:** Das Papier hat winzige Löcher, die **Poren**. Ungelöste Körnchen passen nicht
+                    durch, Gelöstes läuft durch.
+
+                    - **Eindampfen:** Die Flüssigkeit verdampft, der gelöste Feststoff bleibt zurück.
+
+                    - **Destillieren:** Die Flüssigkeit verdampft und wird durch Abkühlen wieder aufgefangen.", "en": "A **separation method** uses that substances differ in a property.
+
+
+                    - **Settling:** an undissolved substance with a higher density sinks to the bottom.
+
+                    - **Filtering:** the paper has tiny holes, the **pores**. Undissolved grains do not fit through,
+                    dissolved matter runs through.
+
+                    - **Boiling down:** the liquid evaporates, the dissolved solid stays behind.
+
+                    - **Distilling:** the liquid evaporates and is collected again by cooling." },
             },
           ],
       },
@@ -199,8 +221,12 @@
               "type": "text",
               "text":
                 {
-                  "de": "Beim Eindampfen geht das Wasser in die Luft. Willst du es behalten, **destillierst** du: Das Gerät kühlt den Dampf, sodass er wieder flüssig wird.",
-                  "en": "When boiling down, the water goes into the air. If you want to keep it, you **distil**: the apparatus cools the vapour so that it turns liquid again.",
+                  "de":
+                    "Beim Eindampfen geht das Wasser in die Luft. Willst du es behalten, **destillierst** du: Das Gerät kühlt den
+                    Dampf, sodass er wieder flüssig wird.",
+                  "en":
+                    "When boiling down, the water goes into the air. If you want to keep it, you **distil**: the apparatus cools the
+                    vapour so that it turns liquid again.",
                 },
             },
             {
@@ -208,8 +234,12 @@
               "image": { "de": "images/ordnen-destillation-de.svg", "en": "images/ordnen-destillation-en.svg" },
               "alt":
                 {
-                  "de": "Destillation: A Kolben mit Salzwasser über dem Brenner, B Kühler am schrägen Rohr, C Tropfen fallen, D Glas mit klarem Wasser.",
-                  "en": "Distillation: A flask with salt water over the burner, B condenser around the slanted tube, C drops fall, D beaker with clear water.",
+                  "de":
+                    "Destillation: A Kolben mit Salzwasser über dem Brenner, B Kühler am schrägen Rohr, C Tropfen fallen, D Glas mit
+                    klarem Wasser.",
+                  "en":
+                    "Distillation: A flask with salt water over the burner, B condenser around the slanted tube, C drops fall, D
+                    beaker with clear water.",
                 },
               "caption":
                 {
@@ -260,8 +290,14 @@
                     "type": "text",
                     "text":
                       {
-                        "de": "Erhitze nur im Unterricht mit deiner Lehrkraft und baue die Versuche nicht zu Hause nach. Trage am Brenner immer eine Schutzbrille. Glas und Gestell sind auch nach dem Versuch noch heiß. Im Labor wird nichts probiert, auch nicht das gewonnene Salz oder Wasser.",
-                        "en": "Heat things only in class with your teacher and do not repeat the experiments at home. Always wear safety goggles at the burner. Glass and stand stay hot after the experiment. Nothing is tasted in the lab, not even the salt or water you got.",
+                        "de":
+                          "Erhitze nur im Unterricht mit deiner Lehrkraft und baue die Versuche nicht zu Hause nach. Trage am Brenner immer
+                          eine Schutzbrille. Glas und Gestell sind auch nach dem Versuch noch heiß. Im Labor wird
+                          nichts probiert, auch nicht das gewonnene Salz oder Wasser.",
+                        "en":
+                          "Heat things only in class with your teacher and do not repeat the experiments at home. Always wear safety goggles
+                          at the burner. Glass and stand stay hot after the experiment. Nothing is tasted in the
+                          lab, not even the salt or water you got.",
                       },
                   },
                 ],
@@ -275,50 +311,57 @@
         "blocks":
           [
             {
-              "type": "single-choice",
-              "id": "erster-schritt-salz",
-              "text":
+              type: single-choice,
+              id: erster-schritt-salz,
+              text:
                 {
-                  "de": "Du hast einen Brocken Steinsalz. Was tust du zuerst, um das Salz zu reinigen?",
-                  "en": "You have a lump of rock salt. What do you do first to clean the salt?",
+                  de: "Du hast einen Brocken Steinsalz. Was tust du zuerst, um das Salz zu reinigen?",
+                  en: You have a lump of rock salt. What do you do first to clean the salt?,
                 },
-              "options":
+              options:
                 [
                   {
-                    "text":
+                    text:
                       {
-                        "de": "Ich zerkleinere ihn und löse das Salz in Wasser.",
-                        "en": "I crush it and dissolve the salt in water.",
+                        de: Ich zerkleinere ihn und löse das Salz in Wasser.,
+                        en: I crush it and dissolve the salt in water.,
                       },
-                    "correct": true,
-                    "info":
+                    correct: true,
+                    info:
                       {
-                        "de": "Erst dann trennt der Filter Schmutz und Salzlösung.",
-                        "en": "Only then can the filter separate dirt from salt solution.",
-                      },
-                  },
-                  {
-                    "text":
-                      { "de": "Ich filtriere den ganzen, trockenen Brocken.", "en": "I filter the whole, dry lump." },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Durch einen Filter läuft nur etwas Flüssiges.",
-                        "en": "Only a liquid can run through a filter.",
+                        de: Erst dann trennt der Filter Schmutz und Salzlösung.,
+                        en: Only then can the filter separate dirt from salt solution.,
                       },
                   },
                   {
-                    "text":
+                    text:
                       {
-                        "de": "Ich dampfe den ganzen, trockenen Brocken ein.",
-                        "en": "I boil the whole, dry lump down.",
+                        de: "Ich filtriere ihn mit Wasser, ohne zu rühren.",
+                        en: I filter it with water without stirring.,
                       },
-                    "correct": false,
-                    "info": { "de": "Eindampfen setzt eine Flüssigkeit voraus.", "en": "Boiling down needs a liquid." },
+                    correct: false,
+                    info:
+                      {
+                        de: Dann bleibt fast das ganze Salz mit dem Brocken im Filter. Was muss vorher geschehen?,
+                        en: Then nearly all the salt stays in the filter with the lump. What has to happen first?,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: Ich rühre ihn in Wasser und dampfe alles ein.,
+                        en: I stir it into water and boil it all down.,
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Dann liegen Salz und Schmutz wieder zusammen im Gefäß.,
+                        en: Then salt and dirt end up together in the vessel again.,
+                      },
                   },
                 ],
-              "explanation":
-                { "de": "Überlege, was der nächste Schritt braucht.", "en": "Think about what the next step needs." },
+              explanation:
+                { de: "Überlege, was der nächste Schritt braucht.", en: Think about what the next step needs. },
             },
             {
               "type": "matching",
@@ -348,7 +391,9 @@
                 ],
               "hint":
                 {
-                  "de": "Überlege bei jedem Verfahren: Was bleibt zurück, was geht weiter? Die Liste im Abschnitt „Jedes Verfahren nutzt einen Unterschied“ hilft.",
+                  "de":
+                    "Überlege bei jedem Verfahren: Was bleibt zurück, was geht weiter? Die Liste im Abschnitt „Jedes Verfahren nutzt
+                    einen Unterschied“ hilft.",
                   "en": "For each method ask: what stays behind and what moves on? The list in “Each method uses a difference” helps.",
                 },
               "explanation":
@@ -445,26 +490,31 @@
                 },
             },
             {
-              "type": "generated",
-              "id": "verfahren-waehlen",
-              "given": { "a": { "pick": 1, "from": { "data": "ordnen-verfahren" } } },
-              "task":
-                {
-                  "text": { "de": "{{a.auftrag}} Welches Verfahren passt?", "en": "{{a.auftrag}} Which method fits?" },
-                },
-              "answer": { "value": "a.r", "compare": { "choice": "[a.o1, a.o2, a.o3, a.o4]" } },
-              "mistakes":
+              type: generated,
+              id: verfahren-waehlen,
+              given: { a: { pick: 1, from: { data: ordnen-verfahren } } },
+              task: { text: { de: "{{a.auftrag}} Welches Verfahren passt?", en: "{{a.auftrag}} Which method fits?" } },
+              answer: { value: a.r, compare: { choice: "[a.o1, a.o2, a.o3, a.o4]" } },
+              mistakes:
                 [
-                  { "value": "a.x1", "message": { "de": "{{a.m1}}", "en": "{{a.m1}}" } },
-                  { "value": "a.x2", "message": { "de": "{{a.m2}}", "en": "{{a.m2}}" } },
-                  { "value": "a.x3", "message": { "de": "{{a.m3}}", "en": "{{a.m3}}" } },
+                  { value: a.x1, message: { de: "{{a.m1}}", en: "{{a.m1}}" } },
+                  { value: a.x2, message: { de: "{{a.m2}}", en: "{{a.m2}}" } },
+                  { value: a.x3, message: { de: "{{a.m3}}", en: "{{a.m3}}" } },
                 ],
-              "hint":
+              hint:
                 {
-                  "de": "Frag zweimal: Ist der Stoff gelöst? Brauchst du am Ende den Feststoff oder die Flüssigkeit?",
-                  "en": "Ask twice: is the substance dissolved? Do you need the solid or the liquid at the end?",
+                  de: "Frag zweimal: Ist der Stoff gelöst? Brauchst du am Ende den Feststoff oder die Flüssigkeit?",
+                  en: "Ask twice: is the substance dissolved? Do you need the solid or the liquid at the end?",
                 },
-              "steps": [{ "de": "Passend ist: {{a.r}}.", "en": "The fitting method: {{a.r}}." }],
+              steps: [{ de: "Passend ist: {{a.r}}. {{a.warum}}", en: "The fitting method: {{a.r}}. {{a.warum}}" }],
+            },
+            {
+              type: text,
+              text:
+                {
+                  de: "Als Nächstes fragst du, ob man auch Reinstoffe zerlegen kann.",
+                  en: Next you ask whether pure substances can be split too.,
+                },
             },
           ],
       },

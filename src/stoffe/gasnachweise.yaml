@@ -16,44 +16,54 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Drei Gase stehen in drei Gläsern. Alle sind farblos. Du kannst sie nicht ansehen, aber du kannst prüfen,
-            was sie tun. Das heißt **Nachweis**.
-          en: Three gases stand in three jars. All are colourless. You cannot see them, but you can test what they do.
-            This is called a **test**.
+          de: "*Danach kannst du drei farblose Gase nachweisen und Befunde richtig deuten.*"
+          en: "*After this page you can test for three colourless gases and read the findings correctly.*"
+      - type: text
+        text:
+          de:
+            Drei Gase stehen in drei Gläsern. Alle sind farblos. Du kannst sie nicht am Aussehen unterscheiden, aber du kannst
+            prüfen, was sie tun. So eine Prüfung heißt **Nachweis**.
+          en:
+            Three gases stand in three jars. All are colourless. You cannot tell them apart by looking, but you can try out what
+            they do. Such a check is called a **chemical test**.
+      - type: text
+        text:
+          de:
+            "**Gas A:** Glimmspanprobe. Ein **Glimmspan** ist ein dünner Holzstab, der nicht mehr mit einer Flamme brennt,
+            sondern nur noch glimmt."
+          en:
+            "**Gas A:** glowing splint test. A **splint** is a thin strip of wood. A **glowing splint** no longer burns with a
+            flame, it only glows."
       - type: single-choice
         id: vermuten-gase
         text:
-          de: "Vermute zuerst: Womit unterscheidest du die drei Gase?"
-          en: "Guess first: how can you tell the three gases apart?"
+          de: "Vermute zuerst: Was tut der glimmende Span, wenn er in Gas A kommt?"
+          en: "Guess first: what does the glowing splint do when it enters gas A?"
         options:
           - text:
-              de: Mit der Farbe, wenn du lange genug hinschaust.
-              en: By colour, if you look long enough.
+              de: Er geht im Gas sofort ganz aus.
+              en: It goes out completely in the gas.
             correct: false
             info:
-              de: "Idee: „Irgendeine Farbe hat jedes Gas.“ Alle drei Versuche zeigen farblose Gase."
-              en: "Idea: “every gas has some colour”. All three experiments use colourless gases."
+              de: "Idee: „Gas erstickt jedes Feuer.“ Schritt 2 prüft das."
+              en: "Idea: “gas smothers every fire”. Step 2 tests it."
           - text:
-              de: Mit dem, was jedes Gas mit Feuer oder Kalkwasser tut.
-              en: By what each gas does with fire or limewater.
+              de: Er glimmt im Gas einfach weiter.
+              en: It simply keeps glowing in the gas.
+            correct: false
+            info:
+              de: "Idee: „Was man nicht sieht, tut nichts.“ Schritt 2 prüft das."
+              en: "Idea: “what you cannot see does nothing”. Step 2 tests it."
+          - text:
+              de: Er brennt im Gas mit Flamme auf.
+              en: It bursts into flame in the gas.
             correct: true
             info:
-              de: Die drei Versuche zeigen es.
-              en: The three experiments show it.
-          - text:
-              de: Mit dem Gewicht, wenn du die Gläser wiegst.
-              en: By weight, if you weigh the jars.
-            correct: false
-            info:
-              de: "Idee: „Schweres lässt sich leicht unterscheiden.“ Der Versuch nimmt andere Proben."
-              en: "Idea: “weight sorts things easily”. The experiment uses other tests."
+              de: Schritt 2 zeigt es.
+              en: Step 2 shows it.
         explanation:
           de: Die Versuche zeigen, was stimmt.
           en: The experiments show what is right.
-      - type: text
-        text:
-          de: "**Gas A:** Glimmspanprobe. Ein **Glimmspan** ist ein Holzspan, der nur noch glimmt."
-          en: "**Gas A:** glowing splint test. A **splint** is a thin piece of wood that only glows."
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -113,12 +123,11 @@ blocks:
           en: A glowing splint is held in gas A and bursts into flame.
       - type: text
         text:
-          de:
-            "**Gas B:** Kalkwasserprobe. **Kalkwasser** ist eine klare Flüssigkeit, in der etwas gelöschter Kalk (Calciumhydroxid) gelöst ist.
-            Sie ist ätzend."
+          de: "**Gas B:** Kalkwasserprobe. **Kalkwasser** ist eine klare Flüssigkeit, in der etwas gelöschter Kalk
+            (Calciumhydroxid) gelöst ist. Sie ist ätzend."
           en:
-            "**Gas B:** limewater test. **Limewater** is a clear liquid with a little slaked lime (calcium hydroxide) dissolved in it. It is
-            corrosive."
+            "**Gas B:** limewater test. **Limewater** is a clear liquid with a little slaked lime (calcium hydroxide) dissolved
+            in it. It is corrosive."
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -194,8 +203,12 @@ blocks:
           en: Gas B flows through clear limewater. It turns cloudy.
       - type: text
         text:
-          de: "**Gas C:** Knallgasprobe. Sie ist gefährlich, deshalb siehst du sie hier nur an."
-          en: "**Gas C:** squeaky pop test. It is dangerous, so you only watch it here."
+          de:
+            "**Gas C:** Knallgasprobe. **Knallgas** ist ein Gemisch aus Wasserstoff und Luft oder Sauerstoff: An einer Flamme
+            verbrennt es so schnell, dass es knallt. Die Probe ist gefährlich, deshalb siehst du sie hier nur an."
+          en:
+            "**Gas C:** squeaky pop test. A mix of hydrogen with air or oxygen is called **oxyhydrogen**: at a flame it burns so
+            fast that it goes bang. The test is dangerous, so you only watch it here."
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -286,11 +299,18 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
+          de: >-
             Jede Probe zeigt ein anderes Gas an, weil jedes Gas etwas anderes tut. Die Flamme allein sagt nicht, welches
             Gas es ist. Entscheidend ist, was passiert.
-          en: Each test points to a different gas because each gas does something else. A flame alone does not tell
-            which gas it is. What happens decides.
+
+
+            Bleibt das Zeichen aus, weißt du nur: Von diesem Gas ist nicht viel da. Es gibt noch viele andere Gase.
+          en: >-
+            Each test points to a different gas because each gas does something else. A flame alone does not tell which
+            gas it is. What happens decides.
+
+
+            If the sign stays away, you only know: there is not much of that gas. There are many other gases.
       - type: table
         caption:
           de: Welches Zeichen steht für welches Gas?
@@ -321,12 +341,14 @@ blocks:
         blocks:
           - type: text
             text:
-              de: Sauerstoff lässt Feuer stärker brennen. Wasserstoff ist extrem entzündbar. Kalkwasser reizt die Haut
-                und kann die Augen schwer schädigen. Diese Proben macht nur die Lehrkraft oder ihr gemeinsam unter Aufsicht.
-                Baue sie nie zu Hause nach.
-              en: Oxygen makes fires burn harder. Hydrogen is extremely flammable. Limewater irritates the skin and can
-                seriously damage the eyes. Only your teacher does these tests, or you do them under supervision. Never
-                copy them at home.
+              de:
+                Sauerstoff lässt Feuer stärker brennen. Wasserstoff ist extrem entzündbar. Kalkwasser reizt die Haut und kann die
+                Augen schwer schädigen. Diese Proben macht nur die Lehrkraft oder ihr gemeinsam unter Aufsicht. Baue sie
+                nie zu Hause nach.
+              en:
+                Oxygen makes fires burn harder. Hydrogen is extremely flammable. Limewater irritates the skin and can seriously
+                damage the eyes. Only your teacher does these tests, or you do them under supervision. Never copy them
+                at home.
   - type: section
     id: beispiel
     title:
@@ -336,14 +358,14 @@ blocks:
       - type: text
         text:
           de:
-            "Bei den weißen Pulvern half dir der Steckbrief: Strom, Löslichkeit und Dichte unterscheiden sie, obwohl alle
-            gleich aussehen.
+            "Bei den weißen Pulvern half dir der Steckbrief: Strom, Löslichkeit und Dichte unterscheiden sie, obwohl alle gleich
+            aussehen.
 
 
             Auch die drei Gase sehen gleich aus: Sie sind farblos. Deshalb prüfst du, was jedes Gas tut."
           en:
-            "With the white powders the fact file helped: current, solubility and density tell them apart, although they
-            all look alike.
+            "With the white powders the fact file helped: current, solubility and density tell them apart, although they all
+            look alike.
 
 
             The three gases look alike too: they are colourless. So you test what each gas does."
@@ -353,43 +375,6 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: single-choice
-        id: gase-gleich
-        text:
-          de: "Mia sagt: „Die drei Gläser sehen gleich aus, also ist es dasselbe Gas.“ Was stimmt?"
-          en: "Mia says: “The three jars look the same, so it is the same gas.” What is true?"
-        options:
-          - text:
-              de: Sie hat recht, denn farblose Gase sind immer Luft.
-              en: She is right, colourless gases are always air.
-            correct: false
-            info:
-              de: Farblos sind auch andere Gase als Luft.
-              en: Gases other than air are colourless too.
-          - text:
-              de: Erst eine Probe zeigt, ob die Gase verschieden sind.
-              en: Only a test shows whether the gases differ.
-            correct: true
-            info:
-              de: Ein Gas erkennst du an dem, was es tut.
-              en: You know a gas by what it does.
-          - text:
-              de: Sie hat recht, denn gleiches Aussehen bedeutet gleicher Stoff.
-              en: She is right, same looks means same substance.
-            correct: false
-            info:
-              de: Auch die weißen Pulver sahen gleich aus.
-              en: The white powders looked alike too.
-          - text:
-              de: Die Farbe zeigt den Unterschied, wenn man lange wartet.
-              en: The colour shows the difference if you wait long.
-            correct: false
-            info:
-              de: Warten macht farblose Gase nicht farbig.
-              en: Waiting does not colour a colourless gas.
-        explanation:
-          de: Aussehen reicht bei Gasen nicht.
-          en: Looks are not enough with gases.
       - type: single-choice
         id: probe-waehlen
         text:
@@ -479,3 +464,95 @@ blocks:
         hint:
           de: Woran merkst du, dass sich etwas geändert hat?
           en: How do you notice that something has changed?
+      - type: multiple-choice
+        id: zwei-befunde
+        text:
+          de: "Ein unbekanntes Gas: Der Glimmspan glimmt darin nur weiter. Das Kalkwasser bleibt klar. Was weißt du jetzt?"
+          en: "An unknown gas: the glowing splint just keeps glowing in it. The limewater stays clear. What do you know now?"
+        options:
+          - text:
+              de: In dem Glas ist sicher gar kein Sauerstoff.
+              en: There is surely no oxygen at all in the jar.
+            correct: false
+            info:
+              de: Auch Luft lässt den Span nur glimmen, und sie enthält Sauerstoff.
+              en: Air also lets the splint only glow, and it contains oxygen.
+          - text:
+              de: Viel Kohlenstoffdioxid kann es nicht enthalten.
+              en: It cannot contain much carbon dioxide.
+            correct: true
+            info:
+              de: Sonst wäre das Kalkwasser trüb geworden.
+              en: Otherwise the limewater would have turned cloudy.
+          - text:
+              de: Dann bleibt nur Wasserstoff als Gas übrig.
+              en: Then hydrogen is the only gas left.
+            correct: false
+            info:
+              de: Es gibt viele Gase, nicht nur diese drei.
+              en: There are many gases, not just these three.
+          - text:
+              de: Ein wenig Sauerstoff kann trotzdem darin sein.
+              en: There can still be a little oxygen in it.
+            correct: true
+            info:
+              de: "Wie in Luft: zu wenig zum Aufflammen."
+              en: "As in air: too little to flare up."
+          - text:
+              de: Für Wasserstoff fehlt noch eine eigene Probe.
+              en: Hydrogen still needs a test of its own.
+            correct: true
+            info:
+              de: Keine der zwei Proben sucht Wasserstoff.
+              en: Neither of the two tests looks for hydrogen.
+        explanation:
+          de: Jede Probe beantwortet nur die Frage nach ihrem Gas.
+          en: Each test only answers the question about its own gas.
+        hint:
+          de: "Etwas fehlt. Frage bei jedem der drei Gase: Welche Probe hätte es angezeigt?"
+          en: "Something is missing. For each of the three gases ask: which test would have shown it?"
+      - type: single-choice
+        id: drei-glaeser
+        text:
+          de:
+            Drei Gläser mit Sauerstoff, Wasserstoff und Kohlenstoffdioxid, keines beschriftet. Du hast nur Glimmspan und
+            Kalkwasser. Was stimmt?
+          en:
+            Three jars with oxygen, hydrogen and carbon dioxide, none labelled. You only have a splint and limewater. What is
+            true?
+        options:
+          - text:
+              de: Kalkwasser allein genügt, um alle drei Gläser zu erkennen.
+              en: Limewater alone is enough to identify all three jars.
+            correct: false
+            info:
+              de: Es wird nur bei einem Gas trüb. Zwei Gläser bleiben gleich.
+              en: Only one gas turns it cloudy. Two jars stay alike.
+          - text:
+              de: Der Glimmspan allein genügt, um alle drei Gläser zu erkennen.
+              en: The splint alone is enough to identify all three jars.
+            correct: false
+            info:
+              de: Aufflammen zeigt nur ein Gas. Was ist in den zwei anderen?
+              en: A flare shows only one gas. What is in the other two?
+          - text:
+              de: Erst den Sauerstoff suchen, dann ein Restglas mit Kalkwasser prüfen.
+              en: Find the oxygen first, then test one remaining jar with limewater.
+            correct: true
+            info:
+              de: Trüb oder klar entscheidet beide Restgläser.
+              en: Cloudy or clear decides both remaining jars.
+          - text:
+              de: Ohne Knallgasprobe bleibt das Glas mit Wasserstoff unbekannt.
+              en: Without the pop test the hydrogen jar stays unknown.
+            correct: false
+            info:
+              de: Du weißt, welche drei Gase es sind. Was bleibt nach zwei Treffern?
+              en: You know which three gases there are. What is left after two hits?
+        explanation:
+          de: Zwei sicher erkannte Gläser legen das dritte fest, weil du die drei Gase kennst.
+          en: Two identified jars settle the third, because you know the three gases.
+      - type: text
+        text:
+          de: Im nächsten Kapitel wird aus festen Stoffen Flüssigkeit und Gas.
+          en: In the next chapter solids turn into liquids and gases.

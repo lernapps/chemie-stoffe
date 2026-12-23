@@ -16,54 +16,81 @@
         "blocks":
           [
             {
+              type: text,
+              text:
+                {
+                  de: "*Danach kannst du Stoffe an ihren Eigenschaften erkennen und passend verwenden.*",
+                  en: "*After this page you can identify substances by their properties and use them suitably.*",
+                },
+            },
+            {
               "type": "text",
               "text":
                 {
-                  "de": "Im Schrank steht ein Glas mit weißem Pulver ohne Etikett. Darin ist **Kochsalz**, **Zucker** oder **Gips**. Probiert wird nichts.",
+                  "de":
+                    "Im Schrank steht ein Glas mit weißem Pulver ohne Etikett. Darin ist **Kochsalz**, **Zucker** oder **Gips**.
+                    Probiert wird nichts.",
                   "en": "A jar with white powder has no label. It holds **table salt**, **sugar** or **gypsum**. Nothing is tasted.",
                 },
             },
             {
-              "type": "single-choice",
-              "id": "vermuten-pulver",
-              "text":
+              type: single-choice,
+              id: vermuten-pulver,
+              text:
                 {
-                  "de": "Vermute zuerst: Reicht es, mit dem Prüfer das trockene Pulver zu testen?",
-                  "en": "Guess first: is it enough to test the dry powder with the tester?",
+                  de: "Vermute zuerst: Reicht es, mit dem Prüfer das trockene Pulver zu testen?",
+                  en: "Guess first: is it enough to test the dry powder with the tester?",
                 },
-              "options":
+              options:
                 [
                   {
-                    "text":
+                    text:
                       {
-                        "de": "Ja, die Lampe zeigt, welcher Stoff es ist.",
-                        "en": "Yes, the lamp shows which substance it is.",
+                        de: "Ja, die Lampe zeigt, welcher Stoff es ist.",
+                        en: "Yes, the lamp shows which substance it is.",
                       },
-                    "correct": false,
-                    "info":
+                    correct: false,
+                    info:
                       {
-                        "de": "Idee: „Jeder Stoff zeigt trocken etwas Eigenes.“ Schritt 1 prüft das.",
-                        "en": "Idea: “each substance behaves in its own way when dry”. Step 1 tests it.",
+                        de: "Idee: „Jeder Stoff zeigt trocken etwas Eigenes.“ Schritt 1 prüft das.",
+                        en: "Idea: “each substance behaves in its own way when dry”. Step 1 tests it.",
                       },
                   },
                   {
-                    "text":
+                    text:
                       {
-                        "de": "Nein, erst in Wasser zeigen sich Unterschiede.",
-                        "en": "No, differences only show up in water.",
+                        de: "Nein, erst in Wasser zeigen sich Unterschiede.",
+                        en: "No, differences only show up in water.",
                       },
-                    "correct": true,
-                    "info": { "de": "Schritt 2 zeigt es.", "en": "Step 2 shows it." },
+                    correct: true,
+                    info: { de: Schritt 2 zeigt es., en: Step 2 shows it. },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Ja, denn Gips leitet trocken als einziger.",
+                        en: "Yes, as only gypsum conducts when dry.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: "Idee: „Ein Stoff fällt schon trocken auf.“ Schritt 1 prüft das.",
+                        en: "Idea: “one substance stands out when dry”. Step 1 tests it.",
+                      },
                   },
                 ],
-              "explanation": { "de": "Der Versuch zeigt, was stimmt.", "en": "The experiment shows what is right." },
+              explanation: { de: "Der Versuch zeigt, was stimmt.", en: The experiment shows what is right. },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "**Im Bild:** zwei Stäbe im Becherglas. Der Kasten ist das Netzgerät für Wechselspannung (Zeichen „~“), der Kreis mit dem Kreuz die Lampe. Geprüft wird nur im Unterricht mit deiner Lehrkraft.",
-                  "en": "**In the picture:** two rods in a beaker. The box is the power supply for alternating voltage (sign “~”), the circle with the cross is the lamp. Testing is done only in class with your teacher.",
+                  "de":
+                    "**Im Bild:** zwei Stäbe im Becherglas. Der Kasten ist das Netzgerät für Wechselspannung (Zeichen „~“), der Kreis
+                    mit dem Kreuz die Lampe. Geprüft wird nur im Unterricht mit deiner Lehrkraft.",
+                  "en":
+                    "**In the picture:** two rods in a beaker. The box is the power supply for alternating voltage (sign “~”), the
+                    circle with the cross is the lamp. Testing is done only in class with your teacher.",
                 },
             },
             {
@@ -146,8 +173,12 @@
               "type": "text",
               "text":
                 {
-                  "de": "Ein **Steckbrief** sammelt, was du über einen Stoff weißt. Vergleiche deine Beobachtungen mit den Steckbriefen der drei Verdächtigen. Trocken leitet keiner der drei.",
-                  "en": "A **fact file** collects what you know about a substance. Compare your observations with the fact files of the three suspects. None of the three conducts when dry.",
+                  "de":
+                    "Ein **Steckbrief** sammelt, was du über einen Stoff weißt. Vergleiche deine Beobachtungen mit den Steckbriefen
+                    der drei Verdächtigen. Trocken leitet keiner der drei.",
+                  "en":
+                    "A **fact file** collects what you know about a substance. Compare your observations with the fact files of the
+                    three suspects. None of the three conducts when dry.",
                 },
             },
             {
@@ -187,8 +218,14 @@
               "type": "text",
               "text":
                 {
-                  "de": "Schließe nacheinander aus: Das Pulver löst sich ganz, also ist es nicht Gips. Die Lampe leuchtet, also ist es nicht Zucker. Übrig bleibt **Kochsalz**. Eine einzige Eigenschaft, etwa „weiß“, hätte nicht gereicht. Erst **mehrere Eigenschaften zusammen** verraten den Stoff.",
-                  "en": "Rule out one by one: the powder dissolves completely, so it is not gypsum. The lamp lights up, so it is not sugar. What is left is **table salt**. A single property such as “white” would not have been enough. Only **several properties together** reveal the substance.",
+                  "de":
+                    "Schließe nacheinander aus: Das Pulver löst sich ganz, also ist es nicht Gips. Die Lampe leuchtet, also ist es
+                    nicht Zucker. Übrig bleibt **Kochsalz**. Eine einzige Eigenschaft, etwa „weiß“, hätte nicht
+                    gereicht. Erst **mehrere Eigenschaften zusammen** verraten den Stoff.",
+                  "en":
+                    "Rule out one by one: the powder dissolves completely, so it is not gypsum. The lamp lights up, so it is not
+                    sugar. What is left is **table salt**. A single property such as “white” would not have been
+                    enough. Only **several properties together** reveal the substance.",
                 },
             },
           ],
@@ -203,16 +240,29 @@
               "type": "text",
               "text":
                 {
-                  "de": "Wer die Eigenschaften kennt, weiß auch, wofür ein Stoff taugt. Ein **Kabel** hat innen Kupfer, weil Kupfer als festes Stück Strom leitet. Außen ist es mit Kunststoff umhüllt, weil Kunststoff nicht leitet und dich schützt. **Aluminium** ist für leichte Teile beliebt: Ein Kubikzentimeter wiegt nur 2,70 g. **Wolfram** war lange der Draht in Glühlampen, weil es erst bei 3422 °C schmilzt.",
-                  "en": "If you know the properties, you also know what a substance is good for. A **cable** has copper inside, because copper conducts electricity as a solid piece. Outside it is covered with plastic, because plastic does not conduct and protects you. **Aluminium** is popular for light parts: one cubic centimetre has a mass of only 2.70 g. **Tungsten** was long used as the wire in light bulbs, because it only melts at 3422 °C.",
+                  "de":
+                    "Wer die Eigenschaften kennt, weiß auch, wofür ein Stoff taugt. Ein **Kabel** hat innen Kupfer, weil Kupfer als
+                    festes Stück Strom leitet. Außen ist es mit Kunststoff umhüllt, weil Kunststoff nicht leitet und
+                    dich schützt. **Aluminium** ist für leichte Teile beliebt: Ein Kubikzentimeter wiegt nur 2,70 g.
+                    **Wolfram** war lange der Draht in Glühlampen, weil es erst bei 3422 °C schmilzt.",
+                  "en":
+                    "If you know the properties, you also know what a substance is good for. A **cable** has copper inside, because
+                    copper conducts electricity as a solid piece. Outside it is covered with plastic, because
+                    plastic does not conduct and protects you. **Aluminium** is popular for light parts: one cubic
+                    centimetre has a mass of only 2.70 g. **Tungsten** was long used as the wire in light bulbs,
+                    because it only melts at 3422 °C.",
                 },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "Für Metalle gibt es eine **Kartei**. Du liest dort die **Schmelztemperatur** (ab ihr wird der Stoff flüssig) und die **Dichte** ab: So viel Gramm wiegt ein Kubikzentimeter.",
-                  "en": "For metals there is a **file**. It lists the **melting temperature** (from there on the substance is liquid) and the **density**: how many grams one cubic centimetre has.",
+                  "de":
+                    "Für Metalle gibt es eine **Kartei**. Du liest dort die **Schmelztemperatur** (ab ihr wird der Stoff flüssig) und
+                    die **Dichte** ab: So viel Gramm wiegt ein Kubikzentimeter.",
+                  "en":
+                    "For metals there is a **file**. It lists the **melting temperature** (from there on the substance is liquid) and
+                    the **density**: how many grams one cubic centimetre has.",
                 },
             },
             {
@@ -269,7 +319,9 @@
               "id": "erster-schritt",
               "text":
                 {
-                  "de": "Ein weißes Pulver löst sich in destilliertem Wasser klar auf. Die Lampe bleibt aus. Welcher der drei Verdächtigen ist es?",
+                  "de":
+                    "Ein weißes Pulver löst sich in destilliertem Wasser klar auf. Die Lampe bleibt aus. Welcher der drei Verdächtigen
+                    ist es?",
                   "en": "A white powder dissolves completely in distilled water. The lamp stays off. Which of the three suspects is it?",
                 },
               "options":
@@ -306,151 +358,175 @@
                 },
             },
             {
-              "type": "single-choice",
-              "id": "kupfer-kabel",
-              "text":
+              type: single-choice,
+              id: kupfer-kabel,
+              text:
                 {
-                  "de": "Der Draht in einem Stromkabel ist aus Kupfer. Welche Eigenschaft ist dafür entscheidend?",
-                  "en": "The wire in a power cable is made of copper. Which property matters for this?",
+                  de:
+                    Ein Gehäuseteil soll bei gleicher Größe möglichst leicht sein und bei 600 °C noch fest bleiben. Welches Metall aus
+                    der Kartei?,
+                  en: A casing part should be as light as possible for its size and still be solid at 600 °C. Which metal from the file?,
                 },
-              "options":
+              options:
                 [
                   {
-                    "text": { "de": "Kupfer löst sich nicht in Wasser.", "en": "Copper does not dissolve in water." },
-                    "correct": false,
-                    "info":
+                    text: { de: Aluminium, en: Aluminium },
+                    correct: false,
+                    info:
                       {
-                        "de": "Das stimmt, sagt aber nichts darüber, ob Strom durch den Draht kommt.",
-                        "en": "True, but it does not tell whether current gets through the wire.",
+                        de: "Es bleibt fest und ist leicht, aber in der Kartei gibt es ein leichteres.",
+                        en: "It stays solid and is light, but the file has a lighter one.",
                       },
                   },
                   {
-                    "text":
-                      { "de": "Kupfer leitet als festes Stück Strom.", "en": "Copper conducts as a solid piece." },
-                    "correct": true,
-                    "info":
+                    text: { de: Magnesium, en: Magnesium },
+                    correct: true,
+                    info:
                       {
-                        "de": "Ein Draht ist fest und muss Strom durchlassen.",
-                        "en": "A wire is solid and must let current through.",
+                        de: Es schmilzt erst bei 650 °C und hat die kleinste Dichte.,
+                        en: It only melts at 650 °C and has the lowest density.,
                       },
                   },
                   {
-                    "text": { "de": "Kupfer hat eine hohe Dichte.", "en": "Copper has a high density." },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Das macht den Draht schwer, aber leitet keinen Strom.",
-                        "en": "That makes the wire heavy but does not carry current.",
-                      },
+                    text: { de: Zinn, en: Tin },
+                    correct: false,
+                    info: { de: Bei welcher Temperatur wird es flüssig?, en: At what temperature does it turn liquid? },
                   },
                   {
-                    "text":
+                    text: { de: Eisen, en: Iron },
+                    correct: false,
+                    info:
                       {
-                        "de": "Kupfer leitet, wenn es in Wasser gelöst ist.",
-                        "en": "Copper conducts when dissolved in water.",
-                      },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Der Draht ist fest und wird nicht gelöst.",
-                        "en": "The wire is solid and is not dissolved.",
+                        de: "Es bleibt fest, aber wie viel wiegt 1 cm³?",
+                        en: "It stays solid, but how much does 1 cm³ weigh?",
                       },
                   },
                 ],
-              "links":
-                [
-                  {
-                    "title": { "de": "Kupfer (Wikipedia)", "en": "Copper (Wikipedia, German)" },
-                    "url": "https://de.wikipedia.org/wiki/Kupfer",
-                  },
-                ],
-              "explanation":
+              explanation:
                 {
-                  "de": "Frag immer: Was muss der Stoff an dieser Stelle können?",
-                  "en": "Always ask: what must the substance do here?",
+                  de: "Erst streichen, was bei 600 °C schmilzt, dann die Dichten vergleichen.",
+                  en: "First cross out what melts at 600 °C, then compare densities.",
+                },
+              links:
+                [
+                  {
+                    title: { de: Kupfer (Wikipedia), en: "Copper (Wikipedia, German)" },
+                    url: https://de.wikipedia.org/wiki/Kupfer,
+                  },
+                ],
+            },
+            {
+              type: single-choice,
+              id: eine-genuegt,
+              text:
+                {
+                  de: "Von einem silbrigen Metall der Kartei kennst du nur die Dichte: etwa 7,2 g je cm³. Reicht das, um es zu erkennen?",
+                  en: "You only know the density of a silvery metal from the file: about 7.2 g per cm³. Is that enough to identify it?",
+                },
+              options:
+                [
+                  {
+                    text:
+                      {
+                        de: "Ja, es ist Zinn, denn dessen Dichte passt gut.",
+                        en: "Yes, it is tin, because its density fits well.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Sieh dir alle Zeilen der Kartei an. Passt nur eine?,
+                        en: Look at all rows of the file. Does only one fit?,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Ja, es ist Zink, denn dessen Dichte passt gut.",
+                        en: "Yes, it is zinc, because its density fits well.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Sieh dir alle Zeilen der Kartei an. Passt nur eine?,
+                        en: Look at all rows of the file. Does only one fit?,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Nein, zwei passen, die Schmelztemperatur entscheidet.",
+                        en: "No, two fit; the melting temperature decides.",
+                      },
+                    correct: true,
+                    info:
+                      {
+                        de: Zinn und Zink liegen bei der Dichte dicht beisammen.,
+                        en: Tin and zinc are close in density.,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Nein, erst die Farbe kann die Frage entscheiden.",
+                        en: "No, only the colour can settle the question.",
+                      },
+                    correct: false,
+                    info: { de: Alle Metalle der Kartei sind silbrig., en: All metals in the file are silvery. },
+                  },
+                ],
+              explanation:
+                {
+                  de: "Je mehr Eigenschaften passen, desto sicherer ist die Antwort.",
+                  en: "The more properties fit, the surer the answer.",
                 },
             },
             {
-              "type": "single-choice",
-              "id": "eine-genuegt",
-              "text":
+              type: matching,
+              id: verwendung-eigenschaft,
+              text:
                 {
-                  "de": "Ein Pulver ist weiß und trocken leitet es nicht. Reicht das, um es zu erkennen?",
-                  "en": "A powder is white and does not conduct when dry. Is that enough to identify it?",
+                  de: Welches Metall aus der Kartei passt zu welchem Auftrag?,
+                  en: Which metal from the file suits which job?,
                 },
-              "options":
+              pairs:
                 [
                   {
-                    "text":
-                      {
-                        "de": "Ja, weiß und nicht leitend hat nur Kochsalz.",
-                        "en": "Yes, only salt is white and non-conducting.",
-                      },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Zucker und Gips leiten trocken auch nicht, das steht bei den Steckbriefen.",
-                        "en": "Sugar and gypsum do not conduct when dry either, see the fact files.",
-                      },
+                    left: { de: "Lot: soll schon unter 300 °C schmelzen", en: "Solder: should melt below 300 °C" },
+                    right: { de: Zinn, en: Tin },
                   },
                   {
-                    "text": { "de": "Ja, wenn man sehr genau hinsieht.", "en": "Yes, if you look very closely." },
-                    "correct": false,
-                    "info":
+                    left:
                       {
-                        "de": "Genaueres Ansehen liefert keine neue Eigenschaft wie Löslichkeit.",
-                        "en": "Looking closer gives no new property such as solubility.",
+                        de: "Gewicht: sehr schwer und unter 400 °C gießbar",
+                        en: "Weight: very heavy and pourable below 400 °C",
                       },
+                    right: { de: Blei, en: Lead },
                   },
                   {
-                    "text": { "de": "Nein, mehrere Stoffe passen dazu.", "en": "No, several substances fit this." },
-                    "correct": true,
-                    "info":
+                    left:
                       {
-                        "de": "Kochsalz, Zucker und Gips verhalten sich so.",
-                        "en": "Salt, sugar and gypsum behave like this.",
+                        de: "Rost über dem Feuer: fest auch bei 1200 °C",
+                        en: "Grate over a fire: solid even at 1200 °C",
                       },
+                    right: { de: Eisen, en: Iron },
+                  },
+                  {
+                    left:
+                      {
+                        de: "Schweres Teil, das erst zwischen 900 und 1000 °C schmilzt",
+                        en: Heavy part that melts only between 900 and 1000 °C,
+                      },
+                    right: { de: Silber, en: Silver },
                   },
                 ],
-              "explanation":
+              distractors: [{ de: Aluminium, en: Aluminium }, { de: Zink, en: Zinc }],
+              hint:
                 {
-                  "de": "Je mehr Eigenschaften passen, desto sicherer ist die Antwort.",
-                  "en": "The more properties fit, the surer the answer.",
+                  de: "Prüfe bei jedem Auftrag erst die Schmelztemperatur, dann, falls genannt, die Dichte.",
+                  en: "For each job check the melting temperature first, then the density if it matters.",
                 },
-            },
-            {
-              "type": "matching",
-              "id": "verwendung-eigenschaft",
-              "text": { "de": "Welche Eigenschaft braucht man wofür?", "en": "Which property is needed for what?" },
-              "pairs":
-                [
-                  {
-                    "left": { "de": "Hülle um ein Kabel", "en": "Cover of a cable" },
-                    "right": { "de": "leitet keinen Strom", "en": "does not conduct" },
-                  },
-                  {
-                    "left": { "de": "Leichtes Teil am Fahrrad", "en": "Light part of a bike" },
-                    "right": { "de": "kleine Dichte", "en": "low density" },
-                  },
-                  {
-                    "left": { "de": "Glühfaden einer Lampe", "en": "Filament of a bulb" },
-                    "right": { "de": "sehr hohe Schmelztemperatur", "en": "very high melting temperature" },
-                  },
-                  {
-                    "left": { "de": "Salz in der Suppe", "en": "Salt in soup" },
-                    "right": { "de": "löst sich in Wasser", "en": "dissolves in water" },
-                  },
-                ],
-              "hint":
-                {
-                  "de": "Frage bei jedem Teil: Was muss es im Alltag aushalten oder verhindern? Such dann die Eigenschaft, die genau das leistet.",
-                  "en": "Ask for each part: what must it stand or prevent in use? Then find the property that does exactly that.",
-                },
-              "explanation":
-                {
-                  "de": "Der Einsatz verlangt genau diese Eigenschaft.",
-                  "en": "The use asks for exactly this property.",
-                },
+              explanation:
+                { de: "Der Auftrag sagt, welche Eigenschaften zählen.", en: The job tells you which properties count. },
             },
             {
               "type": "generated",
@@ -460,7 +536,9 @@
                 {
                   "text":
                     {
-                      "de": "Ein silbrig glänzendes Metallstück wird gemessen. {{f.hinweis}} Welcher der vier Stoffe ist es? Die Kartei steht oben.",
+                      "de":
+                        "Ein silbrig glänzendes Metallstück wird gemessen. {{f.hinweis}} Welcher der vier Stoffe ist es? Die Kartei steht
+                        oben.",
                       "en": "A silvery shiny piece of metal is measured. {{f.hinweis}} Which of the four substances is it? The file is above.",
                     },
                 },
@@ -505,6 +583,14 @@
                   },
                   { "de": "Übrig bleibt: {{f.r}}.", "en": "What is left: {{f.r}}." },
                 ],
+            },
+            {
+              type: text,
+              text:
+                {
+                  de: "Als Nächstes geht es darum, ob in einem Glas ein Stoff ist oder mehrere.",
+                  en: "Next: is there one substance in a jar or several?",
+                },
             },
           ],
       },

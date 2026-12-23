@@ -28,6 +28,11 @@
     "o2": { "de": "Absetzen lassen", "en": "Let it settle" },
     "o3": { "de": "Eindampfen", "en": "Boiling down" },
     "o4": { "de": "Destillieren", "en": "Distilling" },
+    warum:
+      {
+        de: "Das Salz ist gelöst, und nur der Feststoff zählt.",
+        en: "The salt is dissolved, and only the solid matters.",
+      },
   }
 - {
     "auftrag":
@@ -58,6 +63,11 @@
     "o2": { "de": "Destillieren", "en": "Distilling" },
     "o3": { "de": "Eindampfen", "en": "Boiling down" },
     "o4": { "de": "Absetzen lassen", "en": "Let it settle" },
+    warum:
+      {
+        de: "Der Sand ist ungelöst und bleibt im Filter, das Salz läuft mit dem Wasser durch.",
+        en: "The sand is undissolved and stays in the filter, the salt runs through with the water.",
+      },
   }
 - {
     "auftrag":
@@ -88,6 +98,11 @@
     "o2": { "de": "Eindampfen", "en": "Boiling down" },
     "o3": { "de": "Filtrieren", "en": "Filtering" },
     "o4": { "de": "Absetzen lassen", "en": "Let it settle" },
+    warum:
+      {
+        de: "Die Steinchen sind ungelöst und schwer, sie sinken von selbst.",
+        en: "The pebbles are undissolved and heavy, they sink on their own.",
+      },
   }
 - {
     "auftrag":
@@ -118,6 +133,11 @@
     "o2": { "de": "Filtrieren", "en": "Filtering" },
     "o3": { "de": "Destillieren", "en": "Distilling" },
     "o4": { "de": "Absetzen lassen", "en": "Let it settle" },
+    warum:
+      {
+        de: "Das Pulver ist ungelöst, und der Filter hält es sofort zurück.",
+        en: "The powder is undissolved, and the filter holds it back at once.",
+      },
   }
 - {
     "auftrag":
@@ -148,6 +168,11 @@
     "o2": { "de": "Destillieren", "en": "Distilling" },
     "o3": { "de": "Absetzen lassen", "en": "Let it settle" },
     "o4": { "de": "Eindampfen", "en": "Boiling down" },
+    warum:
+      {
+        de: "Das Salz ist gelöst, und du willst den Feststoff sehen.",
+        en: "The salt is dissolved, and you want to see the solid.",
+      },
   }
 - {
     "auftrag":
@@ -178,6 +203,11 @@
     "o2": { "de": "Eindampfen", "en": "Boiling down" },
     "o3": { "de": "Destillieren", "en": "Distilling" },
     "o4": { "de": "Filtrieren", "en": "Filtering" },
+    warum:
+      {
+        de: "Der Farbstoff ist gelöst, und du brauchst die Flüssigkeit.",
+        en: "The dye is dissolved, and you need the liquid.",
+      },
   }
 - {
     "auftrag":
@@ -208,6 +238,11 @@
     "o2": { "de": "Destillieren", "en": "Distilling" },
     "o3": { "de": "Eindampfen", "en": "Boiling down" },
     "o4": { "de": "Filtrieren", "en": "Filtering" },
+    warum:
+      {
+        de: "Der Zucker ist gelöst, und du brauchst die Flüssigkeit.",
+        en: "The sugar is dissolved, and you need the liquid.",
+      },
   }
 - {
     "auftrag":
@@ -238,6 +273,11 @@
     "o2": { "de": "Filtrieren", "en": "Filtering" },
     "o3": { "de": "Eindampfen", "en": "Boiling down" },
     "o4": { "de": "Destillieren", "en": "Distilling" },
+    warum:
+      {
+        de: "Der Sand ist ungelöst und schwerer als Wasser, und du hast Zeit.",
+        en: "The sand is undissolved and denser than water, and you have time.",
+      },
   }
 - {
     "auftrag":
@@ -265,6 +305,11 @@
     "o2": { "de": "Destillieren", "en": "Distilling" },
     "o3": { "de": "Absetzen lassen", "en": "Let it settle" },
     "o4": { "de": "Eindampfen", "en": "Boiling down" },
+    warum:
+      {
+        de: Das Kaffeepulver ist ungelöst und bleibt im Filter.,
+        en: The coffee grounds are undissolved and stay in the filter.,
+      },
   }
 - {
     "auftrag":
@@ -295,6 +340,8 @@
     "o2": { "de": "Destillieren", "en": "Distilling" },
     "o3": { "de": "Absetzen lassen", "en": "Let it settle" },
     "o4": { "de": "Eindampfen", "en": "Boiling down" },
+    warum:
+      { de: Ein gelöster Feststoff bleibt beim Eindampfen übrig., en: A dissolved solid is left after boiling down. },
   }
 - {
     "auftrag":
@@ -325,6 +372,11 @@
     "o2": { "de": "Absetzen lassen", "en": "Let it settle" },
     "o3": { "de": "Eindampfen", "en": "Boiling down" },
     "o4": { "de": "Destillieren", "en": "Distilling" },
+    warum:
+      {
+        de: Ohne Filter bleibt nur das Absinken der Körnchen.,
+        en: Without a filter only the sinking of the grains is left.,
+      },
   }
 - {
     "auftrag":
@@ -355,4 +407,9 @@
     "o2": { "de": "Eindampfen", "en": "Boiling down" },
     "o3": { "de": "Destillieren", "en": "Distilling" },
     "o4": { "de": "Filtrieren", "en": "Filtering" },
+    warum:
+      {
+        de: "Das Salz ist gelöst, und du brauchst die Flüssigkeit.",
+        en: "The salt is dissolved, and you need the liquid.",
+      },
   }

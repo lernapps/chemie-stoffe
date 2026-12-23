@@ -16,11 +16,16 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "*Danach kannst du Regeln und Gefahrenzeichen anwenden und sagen, wovor sie schützen.*"
+          en: "*After this page you can apply lab rules and hazard signs and say what they protect you from.*"
+      - type: text
+        text:
           de:
             Im Labor arbeitest du mit Flammen und Stoffen. Deshalb gibt es Regeln. Schau dir zuerst an, was beim Erhitzen
             passiert.
-          en: In the lab you work with flames and substances. That is why there are rules. First watch what happens
-            when something is heated.
+          en:
+            In the lab you work with flames and substances. That is why there are rules. First watch what happens when something
+            is heated.
       - type: single-choice
         id: vermuten-erhitzen
         text:
@@ -119,9 +124,7 @@ blocks:
               de: "Thermometer: {t} °C"
               en: "Thermometer: {t} °C"
         nojs:
-          de:
-            Wasser im Reagenzglas über dem Brenner. Bei 20 °C und 70 °C liegt es ruhig, bei 100 °C steigen große Blasen
-            auf.
+          de: Wasser im Reagenzglas über dem Brenner. Bei 20 °C und 70 °C liegt es ruhig, bei 100 °C steigen große Blasen auf.
           en: Water in a test tube over a burner. At 20 °C and 70 °C it is calm, at 100 °C large bubbles rise.
       - type: table
         caption:
@@ -154,11 +157,12 @@ blocks:
     blocks:
       - type: text
         text:
-          de: Die Blasen können heißes Wasser aus dem Glas schleudern. Deshalb schützt du deine Augen, und die Öffnung
-            zeigt auf niemanden. Jede Laborregel hat so einen Grund.
+          de:
+            Die Blasen können heißes Wasser aus dem Glas schleudern. Deshalb schützt du deine Augen, und die Öffnung zeigt auf
+            niemanden. Jede Laborregel hat so einen Grund.
           en:
-            The bubbles can throw hot water out of the tube. So you protect your eyes, and the opening points at nobody.
-            Every lab rule has a reason like this.
+            The bubbles can throw hot water out of the tube. So you protect your eyes, and the opening points at nobody. Every
+            lab rule has a reason like this.
       - type: table
         caption:
           de: Welche Regel schützt wovor?
@@ -208,10 +212,20 @@ blocks:
               en: the stock stays clean
       - type: text
         text:
-          de: "**Zufächeln** heißt: Die Nase bleibt entfernt, und du wedelst mit der Hand etwas Luft vom Glas zu dir.
-            Du experimentierst nie allein und nur, wenn deine Lehrkraft es sagt."
-          en: "**Wafting** means: your nose stays away, and you wave a little air from the jar towards you with your
-            hand. You never experiment alone, and only when your teacher says so."
+          de: >-
+            **Zufächeln** heißt: Die Nase bleibt entfernt, und du wedelst mit der Hand etwas Luft vom Glas zu dir. Du
+            experimentierst nie allein und nur, wenn deine Lehrkraft es sagt.
+
+
+            Runde **blaue Zeichen** wie über den Versuchen sind Gebote: Sie zeigen, was du tragen musst, etwa die
+            Schutzbrille.
+          en: >-
+            **Wafting** means: your nose stays away and you wave a little air from the jar towards you with your hand.
+            You never experiment alone, and only when your teacher says so.
+
+
+            Round **blue signs** like those above the experiments are orders: they show what you have to wear, for
+            example goggles.
   - type: section
     id: beispiel
     title:
@@ -225,13 +239,17 @@ blocks:
       - type: labelled-figure
         image: images/stoffe-gefahrenzeichen.svg
         alt:
-          de: "Vier Gefahrenzeichen in roten Rauten: A eine Flamme, B eine Flamme über einem Kreis, C Tropfen, die eine
-            Hand und eine Fläche zersetzen, D ein Ausrufezeichen."
-          en: "Four hazard signs in red diamonds: A a flame, B a flame over a circle, C drops eating into a hand and
-            a surface, D an exclamation mark."
+          de:
+            "Vier Gefahrenzeichen in roten Rauten: A eine Flamme, B eine Flamme über einem Kreis, C Tropfen, die eine Hand und
+            eine Fläche zersetzen, D ein Ausrufezeichen."
+          en:
+            "Four hazard signs in red diamonds: A a flame, B a flame over a circle, C drops eating into a hand and a surface, D
+            an exclamation mark."
         source:
-          de: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg, GHS-pictogram-exclam.svg"
-          en: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg, GHS-pictogram-exclam.svg"
+          de: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg,
+            GHS-pictogram-exclam.svg"
+          en: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg,
+            GHS-pictogram-exclam.svg"
         licence: gemeinfrei
         labels:
           - marker: A
@@ -287,10 +305,12 @@ blocks:
               en: often irritates skin, eyes or airways
       - type: text
         text:
-          de: "Beispiel: **Ethanol**, der Hauptteil von Brennspiritus, trägt „entzündbar“ und „reizend“. Deshalb steht
-            es nie neben einer Flamme. Kennzeichnet eine Flasche kein Zeichen, gelten die Regeln trotzdem."
-          en: "Example: **ethanol**, the main part of methylated spirit, carries “flammable” and “irritant”. So it never
-            stands next to a flame. If a bottle has no sign, the rules still apply."
+          de:
+            "Beispiel: **Ethanol**, der Hauptteil von Brennspiritus, trägt „entzündbar“ und „reizend“. Deshalb steht es nie
+            neben einer Flamme. Kennzeichnet eine Flasche kein Zeichen, gelten die Regeln trotzdem."
+          en:
+            "Example: **ethanol**, the main part of methylated spirit, carries “flammable” and “irritant”. So it never stands
+            next to a flame. If a bottle has no sign, the rules still apply."
       - type: note
         title:
           de: "Gefahr: Versuche"
@@ -309,40 +329,40 @@ blocks:
       - type: single-choice
         id: geruch-pruefen
         text:
-          de: Du sollst prüfen, wie eine unbekannte Flüssigkeit riecht. Was machst du?
-          en: You are to check how an unknown liquid smells. What do you do?
+          de: Du fächelst Luft aus einem unbekannten Glas zu dir und riechst nichts. Was stimmt?
+          en: You waft air from an unknown jar towards you and smell nothing. What is true?
         options:
           - text:
-              de: Abstand halten und Luft mit der Hand zu dir wedeln.
-              en: Keep your distance and wave air towards you.
+              de: Jetzt darfst du kurz direkt am Glas schnuppern.
+              en: Now you may sniff briefly right at the jar.
+            correct: false
+            info:
+              de: Wenig oder kein Geruch heißt nicht harmlos. Wovor schützt der Abstand?
+              en: Little or no smell does not mean harmless. What does the distance protect you from?
+          - text:
+              de: "Abstand halten: Auch Geruchloses schadet."
+              en: "Keep your distance: odourless can harm too."
             correct: true
             info:
-              de: So atmest du nur wenig ein.
-              en: This way you only breathe in a little.
+              de: Die Nase warnt nicht vor jedem Stoff.
+              en: Your nose does not warn of every substance.
           - text:
-              de: Die Nase an die Öffnung halten und kurz schnuppern.
-              en: Hold your nose at the opening and sniff briefly.
+              de: Es ist Wasser, denn nur Wasser hat keinen Geruch.
+              en: It is water, because only water has no smell.
             correct: false
             info:
-              de: Auch kurz atmest du direkt aus dem Glas ein. Siehe Regeln.
-              en: Even briefly you breathe straight from the jar. See the rules.
+              de: Viele Stoffe riechen nicht, auch gelöste.
+              en: Many substances have no smell, dissolved ones too.
           - text:
-              de: Einen Tropfen auf den Finger geben und daran riechen.
-              en: Put a drop on your finger and smell it.
+              de: Du erwärmst das Glas, damit mehr Geruch entsteht.
+              en: You warm the jar so that more smell comes out.
             correct: false
             info:
-              de: Unbekanntes kommt nie auf die Haut.
-              en: Unknown substances never go on your skin.
-          - text:
-              de: Das Glas erhitzen, damit man es von weitem riecht.
-              en: Heat the jar so you can smell it from afar.
-            correct: false
-            info:
-              de: Erhitzen setzt mehr Dampf frei, der sich entzünden kann.
-              en: Heating releases more vapour, which may ignite.
+              de: Erwärmen setzt mehr Dampf frei, der schaden oder sich entzünden kann.
+              en: Warming releases more vapour, which may harm or ignite.
         explanation:
-          de: Bei Unbekanntem gelangt möglichst wenig in deinen Körper.
-          en: With unknown things, as little as possible should enter your body.
+          de: Die Regel schützt auch dann, wenn du nichts bemerkst.
+          en: The rule protects you even when you notice nothing.
       - type: matching
         id: szene-fehler
         text:
@@ -354,12 +374,13 @@ blocks:
             legend: false
             alt:
               de:
-                "Sechs Bilder aus dem Labor. A: offene Haare nahe am Brenner. B: Trinkflasche und Brot neben dem Becherglas.
-                C: Nase direkt über einem Glas. D: eine Person ohne Schutzbrille an einem dampfenden Glas. E: Reagenzglas
-                über der Flamme, Öffnung zu einer Person. F: Flasche mit dem Zeichen entzündbar neben dem Brenner."
-              en: "Six lab pictures. A: loose hair close to the burner. B: drinking bottle and bread next to a beaker.
-                C: nose right above a jar. D: a person without goggles at a steaming beaker. E: test tube over the flame,
-                opening towards a person. F: bottle with the flammable sign next to the burner."
+                "Sechs Bilder aus dem Labor. A: offene Haare nahe am Brenner. B: Trinkflasche und Brot neben dem Becherglas. C: Nase
+                direkt über einem Glas. D: eine Person ohne Schutzbrille an einem dampfenden Glas. E: Reagenzglas über
+                der Flamme, Öffnung zu einer Person. F: Flasche mit dem Zeichen entzündbar neben dem Brenner."
+              en:
+                "Six lab pictures. A: loose hair close to the burner. B: drinking bottle and bread next to a beaker. C: nose right
+                above a jar. D: a person without goggles at a steaming beaker. E: test tube over the flame, opening
+                towards a person. F: bottle with the flammable sign next to the burner."
             source:
               de: eigene Zeichnung, Zeichen aus Wikimedia Commons (gemeinfrei)
               en: own drawing, sign from Wikimedia Commons (public domain)
@@ -422,13 +443,17 @@ blocks:
           - type: labelled-figure
             image: images/stoffe-gefahrenzeichen.svg
             alt:
-              de: "Vier Gefahrenzeichen in roten Rauten: A eine Flamme, B eine Flamme über einem Kreis, C Tropfen, die
-                eine Hand und eine Fläche zersetzen, D ein Ausrufezeichen."
-              en: "Four hazard signs in red diamonds: A a flame, B a flame over a circle, C drops eating into a hand and
-                a surface, D an exclamation mark."
+              de:
+                "Vier Gefahrenzeichen in roten Rauten: A eine Flamme, B eine Flamme über einem Kreis, C Tropfen, die eine Hand und
+                eine Fläche zersetzen, D ein Ausrufezeichen."
+              en:
+                "Four hazard signs in red diamonds: A a flame, B a flame over a circle, C drops eating into a hand and a surface, D
+                an exclamation mark."
             source:
-              de: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg, GHS-pictogram-exclam.svg"
-              en: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg, GHS-pictogram-exclam.svg"
+              de: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg,
+                GHS-pictogram-exclam.svg"
+              en: "Wikimedia Commons: GHS-pictogram-flamme.svg, GHS-pictogram-rondflam.svg, GHS-pictogram-acid.svg,
+                GHS-pictogram-exclam.svg"
             licence: gemeinfrei
             labels:
               - marker: A
@@ -520,37 +545,43 @@ blocks:
       - type: single-choice
         id: bekannt-ungefaehrlich
         text:
-          de: "Im Labor steht ein Glas mit Zucker. Jo sagt: „Zucker esse ich jeden Tag, ich darf probieren.“ Was stimmt?"
-          en: "In the lab there is a jar of sugar. Jo says: “I eat sugar every day, so I may taste it.” What is true?"
+          de:
+            Ben hat zu viel Kochsalz aus dem Vorratsglas genommen. Der Rest liegt auf sauberem Papier und sieht rein aus. Was
+            stimmt?
+          en: Ben took too much salt out of the stock jar. The extra lies on clean paper and looks pure. What is true?
         options:
           - text:
-              de: Jo hat recht, weil Zucker aus der Küche bekannt ist.
-              en: Jo is right because sugar is known from the kitchen.
+              de: Zurück ins Glas, denn Kochsalz ist ein harmloser Stoff.
+              en: Back into the jar, because salt is a harmless substance.
             correct: false
             info:
-              de: Der Name sagt nicht, was im Laborglas sonst noch ist.
-              en: The name does not tell what else is in a lab jar.
+              de: Es geht nicht um die Gefahr von Salz, sondern um den Vorrat für alle.
+              en: The point is not the danger of salt but the stock for everyone.
           - text:
-              de: Im Labor wird nichts gegessen, auch nichts Bekanntes.
-              en: Nothing is eaten in the lab, not even familiar things.
+              de: Zurück ins Glas, wenn es noch ganz weiß aussieht.
+              en: Back into the jar if it still looks completely white.
+            correct: false
+            info:
+              de: Fremde Reste kann man oft nicht sehen.
+              en: Traces of other substances often cannot be seen.
+          - text:
+              de: Nicht zurück, denn unsichtbare Reste könnten daran sein.
+              en: Not back, because invisible traces could be on it.
             correct: true
             info:
-              de: Gefäße und Löffel können Reste anderer Stoffe tragen.
-              en: Jars and spoons may carry traces of other substances.
+              de: Ein verunreinigter Vorrat verfälscht alle späteren Versuche.
+              en: A contaminated stock spoils all later experiments.
           - text:
-              de: Jo darf probieren, wenn das Glas ein Etikett hat.
-              en: Jo may taste if the jar has a label.
+              de: Zurück ins Glas, weil man im Labor Stoffe sparen soll.
+              en: Back into the jar, because you should not waste things.
             correct: false
             info:
-              de: Auch ein Etikett macht Laborstoffe nicht zu Lebensmitteln.
-              en: A label does not turn lab substances into food.
-          - text:
-              de: Jo darf probieren, wenn er vorher daran riecht.
-              en: Jo may taste after smelling it first.
-            correct: false
-            info:
-              de: Riechen zeigt nicht, ob etwas verunreinigt ist.
-              en: Smelling does not show whether something is contaminated.
+              de: "Sparen heißt: von Anfang an wenig nehmen."
+              en: Saving means taking little from the start.
         explanation:
-          de: Im Labor weißt du nie sicher, was an Stoff und Gerät haftet.
-          en: In the lab you never know for sure what clings to substances and tools.
+          de: "Was einmal draußen war, bleibt draußen: Der Vorrat muss rein bleiben."
+          en: "What has been out stays out: the stock must stay pure."
+      - type: text
+        text:
+          de: Als Nächstes unterscheidest du Stoffe, die gleich aussehen.
+          en: Next you tell apart substances that look alike.

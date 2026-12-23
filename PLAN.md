@@ -101,17 +101,27 @@ Nicht behoben, im PR nennen:
 
 - Teilchenbild „flüssig“ liegt in fast geraden Reihen: stärker versetzen ändert die gemeinsame Komponente (C-01) samt
   Überlappungsprüfung und Kopien.
-- Ohne die Seite lösbar (`bekannt-ungefaehrlich`, `eine-genuegt`, `geruch-pruefen`, `zustand-beschreibung`,
-  `orte-ordnen`, `verwendung-eigenschaft`, `salzwasser-reinstoff`): Umbau braucht neue Aufgaben (`gase-gleich` steht
-  jetzt am Anfang der Übung).
-- Die richtige Option ist noch in mehreren Auswahlfragen die längste (nur die drei genannten angeglichen).
-- `vermuten-wasser`: Das Bild darunter verrät die Antwort schon beim Lesen; es braucht ein Versuchsbild in Schritten.
-- „Gelöst“ und „Steckbrief“ werden mehrfach erklärt: gewollt, jede Seite erklärt ihre Fachwörter selbst (regeln.md §2).
+- „Gelöst“, „Steckbrief“, „Siedetemperatur“ werden mehrfach erklärt, `pfuetze`/`neuer-stoff` liegen nah beieinander:
+  gewollt, jede Seite erklärt ihre Fachwörter selbst (regeln.md §2).
 - „Kochsalz“ und „Salz“: in Wörtern wie „Salzwasser“ und „Salz-Teilchen“ bleibt „Salz“.
 - Linktitel „Schmelzpunkt“ und „Siedepunkt“ sind Artikelnamen der Wikipedia.
 - Siedesteine (RiSU II-1.6.1): Seite `sicherheit` nennt das Schütteln, die Versuchsbilder zeigen weder das noch Steine.
-- Komponente `VersuchAnzeige`: neue Felder `stand.filter` und `texte.filter`, Eiswürfel bleiben im Glas. Kopien neu
-  übernehmen.
+- Härte und Geruch ohne eigenen Versuch: `VersuchAnzeige` kann weder Ritzen noch Riechen zeigen.
+- `zustand-bestimmen` fragt nur nach „flüssig“: fest und gasförmig üben `wasser-zugspitze`, `wasser-schnellkochtopf`
+  und das Beispiel; ein Generator je Zustand bräuchte neue Daten.
+- Vermutungen werden wie jede Auswahlfrage sofort mit richtig/falsch bewertet (auch vor dem Versuch): Die Plattform hat
+  keine Frageart ohne Wertung. Die Meldungen nennen vorher nur den Schritt, der prüft.
+- Bildnachweis „gemeinfrei“ steht auch auf Englisch: `licence` ist in der Plattform nicht übersetzbar.
+- Zwei Steckbrief-Tabellen auf `schmelzen-sieden`: Build-Hinweis „wider than a phone“.
+- `explainer-text-load` (5 Seiten über 350 Wörtern) und `explainer-repetition` (`elemente-verbindungen`): Hinweise.
+- `vitest` hält Übersetzungen im Zwischenspeicher: Nach einer neuen Datei in `test/naiv/` einmal
+  `npx vp test run --clearCache`.
+- Neue Versuchsangaben ohne geöffnete Quelle (Grundwissen): Zerfall von Silberchlorid, Silberoxid, Kalk und dem roten
+  Pulver (Quecksilberoxid, nicht benannt); Siedetemperatur am Toten Meer, im Flugzeug, auf dem Kilimandscharo (nur
+  als Reihenfolge).
+- Komponente `VersuchAnzeige`: neue Felder `stand.filter`, `texte.filter`, Gerät `elektrolyse` mit `inhalt.rohre`,
+  `stand.strom`, `texte.stromAn/stromAus`; Eiswürfel bleiben im Glas. Alles rückwärtskompatibel, Kopien neu übernehmen.
+- Die Funde aus `.vibe/pruefung-lernbarkeit.md` („muss“) sind behoben, die Nachprüfung nach Nachtrag 3 steht aus.
 
 ## Befehle
 

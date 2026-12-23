@@ -16,6 +16,10 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "*Danach kannst du Schmelz- und Siedetemperatur aus Messungen ablesen und deuten.*"
+          en: "*After this page you can read and interpret melting and boiling temperatures from measurements.*"
+      - type: text
+        text:
           de:
             Du erhitzt Eis und liest dabei immer wieder ein Thermometer ab. So entsteht eine **Messreihe**. Wird es immer
             heißer, solange der Brenner an ist?
@@ -25,12 +29,8 @@ blocks:
       - type: single-choice
         id: vermuten-schmelzen
         text:
-          de:
-            "Vermute zuerst: Das Eis schmilzt und der Brenner bleibt an. Was zeigt das Thermometer, solange noch Eis da
-            ist?"
-          en:
-            "Guess first: the ice is melting and the burner stays on. What does the thermometer show while there is still
-            ice?"
+          de: "Vermute zuerst: Das Eis schmilzt und der Brenner bleibt an. Was zeigt das Thermometer, solange noch Eis da ist?"
+          en: "Guess first: the ice is melting and the burner stays on. What does the thermometer show while there is still ice?"
         options:
           - text:
               de: Es bleibt eine Zeit lang gleich.
@@ -154,10 +154,11 @@ blocks:
               en: Burner off
         nojs:
           de:
-            Eis wird erhitzt. Das Thermometer steigt von −10 °C auf 0 °C und bleibt dort, solange Eis schmilzt. Dann steigt
-            es bis 100 °C und bleibt dort, solange das Wasser siedet.
-          en: Ice is heated. The thermometer rises from −10 °C to 0 °C and stays there while ice melts. Then it rises to
-            100 °C and stays there while the water boils.
+            Eis wird erhitzt. Das Thermometer steigt von −10 °C auf 0 °C und bleibt dort, solange Eis schmilzt. Dann steigt es
+            bis 100 °C und bleibt dort, solange das Wasser siedet.
+          en:
+            Ice is heated. The thermometer rises from −10 °C to 0 °C and stays there while ice melts. Then it rises to 100 °C
+            and stays there while the water boils.
       - type: table
         caption:
           de: "Messwerte: Wann zeigt das Thermometer was?"
@@ -201,11 +202,11 @@ blocks:
           - type: text
             text:
               de:
-                Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Heißes Wasser und heißer Dampf verbrühen
-                die Haut. Baue den Versuch nicht zu Hause nach.
+                Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Heißes Wasser und heißer Dampf verbrühen die
+                Haut. Baue den Versuch nicht zu Hause nach.
               en:
-                Heat things only in class with your teacher and wear safety goggles. Hot water and hot steam scald the skin.
-                Do not repeat the experiment at home.
+                Heat things only in class with your teacher and wear safety goggles. Hot water and hot steam scald the skin. Do not
+                repeat the experiment at home.
   - type: section
     id: regel
     title:
@@ -214,12 +215,11 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Trägst du die Temperatur über der Zeit auf, entsteht eine **Erwärmungskurve**. Waagerechte Stücke heißen **Haltepunkte**:
-            Dort steigt die Temperatur nicht."
+          de: "Trägst du die Temperatur über der Zeit auf, entsteht eine **Erwärmungskurve**. Waagerechte Stücke heißen
+            **Haltepunkte**: Dort steigt die Temperatur nicht."
           en:
-            "If you plot temperature against time, you get a **heating curve**. The flat parts are called **plateaus**:
-            there the temperature does not rise."
+            "If you plot temperature against time, you get a **heating curve**. The flat parts are called **plateaus**: there
+            the temperature does not rise."
       - type: figure
         image:
           de: images/zustaende-wasser-de.svg
@@ -239,11 +239,11 @@ blocks:
       - type: text
         text:
           de:
-            "Die Wärme geht an einem Haltepunkt in den **Übergang**: in das Schmelzen oder in das Sieden. Erst wenn der
-            Übergang fertig ist, steigt die Temperatur wieder. Beim Sieden ist der Übergang fertig, wenn alles Dampf ist."
+            "Die Wärme geht an einem Haltepunkt in den **Übergang**: in das Schmelzen oder in das Sieden. Erst wenn der Übergang
+            fertig ist, steigt die Temperatur wieder. Beim Sieden ist der Übergang fertig, wenn alles Dampf ist."
           en:
-            "At a plateau the heat goes into the **change of state**: into melting or into boiling. Only when the change
-            is finished does the temperature rise again. For boiling, finished means: everything is vapour."
+            "At a plateau the heat goes into the **change of state**: into melting or into boiling. Only when the change is
+            finished does the temperature rise again. For boiling, finished means: everything is vapour."
       - type: definition
         term:
           de: Schmelztemperatur
@@ -256,8 +256,12 @@ blocks:
           de: Siedetemperatur
           en: Boiling temperature
         explanation:
-          de: Die Temperatur, bei der eine Flüssigkeit siedet. Sie gilt für einen bestimmten Druck, meist den normalen Luftdruck.
-          en: The temperature at which a liquid boils. It holds for a certain pressure, usually normal air pressure.
+          de:
+            Die Temperatur, bei der eine Flüssigkeit siedet. Sie gilt für den normalen Luftdruck, also den Druck der Luft um
+            uns. Was der Druck ändert, zeigt die nächste Seite.
+          en:
+            The temperature at which a liquid boils. It holds for normal air pressure, that is, the pressure of the air around
+            us. The next page shows what pressure changes.
   - type: section
     id: beispiel
     title:
@@ -273,22 +277,22 @@ blocks:
           en: "Guess first: one beaker is nearly full, the other only a little. Both are boiling. Where is the water hotter?"
         options:
           - text:
-              de: Im vollen Glas, denn es hat mehr Wärme aufgenommen.
-              en: In the full beaker, because it has taken in more heat.
+              de: Im vollen Glas, denn es hat mehr Wärme bekommen.
+              en: In the full beaker, as it got more heat.
             correct: false
             info:
               de: "Idee: „Mehr Menge, höhere Temperatur.“ Beide Gläser werden geprüft."
               en: "Idea: “more substance, higher temperature”. Both beakers are tested."
           - text:
-              de: Beide sind gleich heiß.
-              en: Both are equally hot.
+              de: In beiden gleich, denn es ist derselbe Stoff.
+              en: The same in both, as it is the same substance.
             correct: true
             info:
               de: Das Thermometer zeigt es.
               en: The thermometer shows it.
           - text:
-              de: Im fast leeren Glas, denn wenig wird schneller heiß.
-              en: In the nearly empty beaker, because a little heats faster.
+              de: Im fast leeren Glas, denn wenig wird leichter heiß.
+              en: In the nearly empty one, as little heats more easily.
             correct: false
             info:
               de: Schneller heiß ist nicht dasselbe wie heißer. Die Schritte prüfen das.
@@ -379,13 +383,12 @@ blocks:
               en: 100 °C
       - type: text
         text:
-          de:
-            "Die Menge ändert die Siedetemperatur nicht. Deshalb gehören Schmelz- und Siedetemperatur zu den **Stoffeigenschaften**:
-            Mit ihnen kann man Stoffe erkennen. Sie kommen in den **Steckbrief**. **Ethanol**, der Hauptteil von Spiritus,
-            ist leicht entzündbar."
+          de: "Die Menge ändert die Siedetemperatur nicht. Deshalb gehören Schmelz- und Siedetemperatur zu den
+            **Stoffeigenschaften**: Mit ihnen kann man Stoffe erkennen. Sie kommen in den **Steckbrief**. **Ethanol**,
+            der Hauptteil von Spiritus, ist leicht entzündbar."
           en:
-            "The amount does not change the boiling temperature. So melting and boiling temperature are **properties of
-            a substance**: you can use them to recognise substances. They go into the **fact file**. **Ethanol**, the main
+            "The amount does not change the boiling temperature. So melting and boiling temperature are **properties of a
+            substance**: you can use them to recognise substances. They go into the **fact file**. **Ethanol**, the main
             part of methylated spirit, is highly flammable."
       - type: table
         caption:
@@ -464,10 +467,11 @@ blocks:
       - type: text
         text:
           de:
-            "„Zersetzt sich“ heißt: Beim Erhitzen wird der Stoff nicht flüssig und bleibt nicht derselbe. Zucker wird braun
-            und verändert sich, bevor er schmelzen und sieden könnte."
-          en: "“Decomposes” means: when heated, the substance does not simply turn liquid and stay the same. Sugar turns
-            brown and changes before it could melt and boil."
+            "„Zersetzt sich“ heißt: Beim Erhitzen wird der Stoff nicht flüssig und bleibt nicht derselbe. Zucker wird braun und
+            verändert sich, bevor er schmelzen und sieden könnte."
+          en:
+            "“Decomposes” means: when heated, the substance does not simply turn liquid and stay the same. Sugar turns brown and
+            changes before it could melt and boil."
   - type: section
     id: uebung
     title:
@@ -486,8 +490,8 @@ blocks:
               en: images/zustaende-x-en.svg
             alt:
               de:
-                "Erwärmungskurve von Stoff X: Sie steigt von 20 °C bis 60 °C, bleibt waagerecht, steigt bis 140 °C und bleibt
-                wieder waagerecht."
+                "Erwärmungskurve von Stoff X: Sie steigt von 20 °C bis 60 °C, bleibt waagerecht, steigt bis 140 °C und bleibt wieder
+                waagerecht."
               en: "Heating curve of substance X: it rises from 20 °C to 60 °C, stays flat, rises to 140 °C and stays flat again."
             caption:
               de: Ebene Stoff. Messkurve von Stoff X.
@@ -497,7 +501,7 @@ blocks:
               en: own drawing
             licence: CC0-1.0
         answer: 60
-        tolerance: 2
+        tolerance: 0
         unit:
           de: °C
           en: °C
@@ -520,10 +524,11 @@ blocks:
         id: plateau-deuten
         text:
           de:
-            Ein Eis-Wasser-Gemisch steht auf der Flamme. Das Thermometer bleibt einige Minuten bei 0 °C. Wohin geht die
-            Wärme in dieser Zeit?
-          en: A mix of ice and water stands on the flame. The thermometer stays at 0 °C for some minutes. Where does the
-            heat go during this time?
+            Ein Eis-Wasser-Gemisch steht auf der Flamme. Das Thermometer bleibt einige Minuten bei 0 °C. Wohin geht die Wärme in
+            dieser Zeit?
+          en:
+            A mix of ice and water stands on the flame. The thermometer stays at 0 °C for some minutes. Where does the heat go
+            during this time?
         options:
           - text:
               de: Nirgendwohin, die Flamme gibt keine Wärme mehr ab.
@@ -561,13 +566,59 @@ blocks:
               de: Schmelzpunkt (Wikipedia)
               en: Melting point (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Schmelzpunkt
+      - type: number
+        id: erstarren-ablesen
+        text:
+          de:
+            Nun kühlt der flüssige Stoff X von 100 °C langsam ab. Die Kurve zeigt sein Erwärmen. Bei welcher Temperatur erstarrt
+            er?
+          en:
+            Now liquid substance X slowly cools down from 100 °C. The curve shows it being heated. At what temperature does it
+            freeze?
+        material:
+          - type: figure
+            image:
+              de: images/zustaende-x-de.svg
+              en: images/zustaende-x-en.svg
+            alt:
+              de:
+                "Erwärmungskurve von Stoff X: Sie steigt von 20 °C bis 60 °C, bleibt waagerecht, steigt bis 140 °C und bleibt wieder
+                waagerecht."
+              en: "Heating curve of substance X: it rises from 20 °C to 60 °C, stays flat, rises to 140 °C and stays flat again."
+            caption:
+              de: Ebene Stoff. Messkurve von Stoff X.
+              en: Substance level. Curve of substance X.
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+        answer: 60
+        tolerance: 0
+        unit:
+          de: °C
+          en: °C
+        mistakes:
+          - answer: 140
+            message:
+              de: Das ist der Haltepunkt des Siedens. Erstarren ist die Umkehrung von welchem Übergang?
+              en: That is the boiling plateau. Freezing is the reverse of which change?
+          - answer: 100
+            message:
+              de: Dort beginnt das Abkühlen, der Stoff ist noch flüssig. Wo wird er fest?
+              en: That is where cooling starts, the substance is still liquid. Where does it turn solid?
+        explanation:
+          de: Erstarren läuft bei derselben Temperatur ab wie das Schmelzen.
+          en: Freezing happens at the same temperature as melting.
+        hint:
+          de: Welcher Übergang ist das Gegenteil von Erstarren?
+          en: Which change is the opposite of freezing?
       - type: single-choice
         id: sieden-steigt
         text:
           de: Die Kartoffeln kochen. Tom dreht den Herd ganz auf, obwohl das Wasser schon siedet. Was geschieht mit dem Wasser?
           en:
-            The potatoes are boiling. Tom turns the stove to full although the water is already boiling. What happens to
-            the water?
+            The potatoes are boiling. Tom turns the stove to full although the water is already boiling. What happens to the
+            water?
         options:
           - text:
               de: Es siedet heftiger und wird schneller weniger, aber nicht heißer.
@@ -620,17 +671,16 @@ blocks:
           - a.nr != b.nr
           - a.nr != c.nr
           - b.nr != c.nr
-          - (a.schmelz - b.schmelz) * (a.siede - b.siede) < 0 or (a.schmelz - c.schmelz) * (a.siede - c.siede) < 0 or (b.schmelz
-            - c.schmelz) * (b.siede - c.siede) < 0
+          - (a.schmelz - b.schmelz) * (a.siede - b.siede) < 0 or (a.schmelz - c.schmelz) * (a.siede - c.siede) < 0 or
+            (b.schmelz - c.schmelz) * (b.siede - c.siede) < 0
         task:
           text:
-            de: Jede Erwärmungskurve hat zwei Haltepunkte. {{a.name}} ({{a.schmelz}} °C und {{a.siede}} °C) · {{b.name}}
-              ({{b.schmelz}} °C und {{b.siede}} °C) · {{c.name}} ({{c.schmelz}} °C und {{c.siede}} °C). Ordne nach der Siedetemperatur,
-              die niedrigste zuerst.
-            en:
-              Each heating curve has two plateaus. {{a.name}} ({{a.schmelz}} °C and {{a.siede}} °C) · {{b.name}} ({{b.schmelz}}
-              °C and {{b.siede}} °C) · {{c.name}} ({{c.schmelz}} °C and {{c.siede}} °C). Put them in order of boiling temperature,
-              the lowest first.
+            de: Jede Erwärmungskurve hat zwei Haltepunkte. {{a.name}} ({{a.ts}} °C und {{a.tv}} °C) · {{b.name}}
+              ({{b.ts}} °C und {{b.tv}} °C) · {{c.name}} ({{c.ts}} °C und {{c.tv}} °C). Ordne nach der
+              Siedetemperatur, die niedrigste zuerst.
+            en: Each heating curve has two plateaus. {{a.name}} ({{a.ts}} °C and {{a.tv}} °C) · {{b.name}} ({{b.ts}} °C
+              and {{b.tv}} °C) · {{c.name}} ({{c.ts}} °C and {{c.tv}} °C). Put them in order of boiling
+              temperature, the lowest first.
         answer:
           value: map(sortBy([a, b, c], siede), name)
           compare: order
@@ -647,9 +697,11 @@ blocks:
           de: Beim Erwärmen kommt erst das Schmelzen, dann das Sieden. Welcher Haltepunkt ist also der höhere?
           en: When heating, melting comes first, then boiling. So which plateau is the higher one?
         steps:
-          - de:
-              "Siedetemperatur ist der höhere Haltepunkt: {{a.name}} {{a.siede}} °C, {{b.name}} {{b.siede}} °C, {{c.name}}
-              {{c.siede}} °C."
-            en:
-              "Boiling temperature is the higher plateau: {{a.name}} {{a.siede}} °C, {{b.name}} {{b.siede}} °C, {{c.name}}
-              {{c.siede}} °C."
+          - de: "Siedetemperatur ist der höhere Haltepunkt: {{a.name}} {{a.tv}} °C, {{b.name}} {{b.tv}} °C, {{c.name}}
+              {{c.tv}} °C."
+            en: "Boiling temperature is the higher plateau: {{a.name}} {{a.tv}} °C, {{b.name}} {{b.tv}} °C, {{c.name}}
+              {{c.tv}} °C."
+      - type: text
+        text:
+          de: Als Nächstes sagst du den Zustand vorher, auch auf einem Berg.
+          en: Next you predict the state, even on a mountain.

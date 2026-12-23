@@ -22,7 +22,16 @@ import { zeichen } from "./VersuchZeichen.ts";
 // declared here, not imported: the explainer's build reads the types of the props from this file
 const props = defineProps<{
   gefaess: "becherglas" | "reagenzglas" | "erlenmeyerkolben";
-  geraete: ("brenner" | "thermometer" | "leitfaehigkeit" | "glimmspan" | "kalkwasser" | "knallgas" | "waage")[];
+  geraete: (
+    | "brenner"
+    | "thermometer"
+    | "leitfaehigkeit"
+    | "glimmspan"
+    | "kalkwasser"
+    | "knallgas"
+    | "waage"
+    | "elektrolyse"
+  )[];
   sicherheit: ("schutzbrille" | "handschuhe" | "abzug" | "ghs02" | "ghs03" | "ghs05" | "ghs07" | "ghs08")[];
   schritte: {
     satz: string;
@@ -36,6 +45,7 @@ const props = defineProps<{
       glut?: boolean;
       stueck?: boolean;
       name?: string;
+      rohre?: number;
     };
     stand: {
       thermometer?: number;
@@ -49,6 +59,7 @@ const props = defineProps<{
       ballon?: "schlaff" | "prall";
       stopfen?: boolean;
       filter?: boolean | "weiss" | "grau" | "schwarz" | "braun";
+      strom?: boolean;
     };
   }[];
   texte: {
@@ -89,6 +100,8 @@ const props = defineProps<{
     ballonPrall?: string;
     stopfen?: string;
     filter?: string;
+    stromAn?: string;
+    stromAus?: string;
   };
   skala?: { von: number; bis: number };
 }>();
@@ -350,6 +363,23 @@ const rest = computed(() => (typeof stand.value.filter === "string" ? FESTSTOFFE
         <text x="338" y="146" text-anchor="end">{{ lampenText(stand.lampe, texte) }}</text>
       </g>
 
+      <!-- two tubes over the electrodes of an electrolysis: the gas in A is twice the gas in B -->
+      <g v-if="hat('elektrolyse')">
+        <path class="v-kabel" d="M135 184V214H150M185 184V214H170" />
+        <rect x="150" y="204" width="20" height="20" class="v-kasten" />
+        <text x="160" y="219" text-anchor="middle">=</text>
+        <g v-for="(r, i) in [1, 0.5]" :key="i">
+          <rect :x="123 + i * 50" y="62" width="24" height="104" class="v-wasser" />
+          <rect :x="123 + i * 50" y="62" width="24" :height="(inhalt.rohre ?? 0) * r * 80" class="v-gas" />
+          <path class="v-glas" :d="`M${123 + i * 50} 166V62H${147 + i * 50}V166`" />
+          <path class="v-stab" :d="`M${133 + i * 50} 180v-30h4v30z`" />
+          <text :x="135 + i * 50" y="54" text-anchor="middle">{{ "AB"[i] }}</text>
+        </g>
+        <text v-if="stand.strom ? texte.stromAn : texte.stromAus" x="232" y="222">
+          {{ stand.strom ? texte.stromAn : texte.stromAus }}
+        </text>
+      </g>
+
       <!-- label of the sample, below the stand: long names fit here -->
       <text v-if="inhalt.name" x="160" :y="bild.nameY" text-anchor="middle">{{ inhalt.name }}</text>
 
@@ -570,6 +600,12 @@ const rest = computed(() => (typeof stand.value.filter === "string" ? FESTSTOFFE
 }
 .v-truebung circle {
   fill: #64748b;
+}
+.v-wasser {
+  fill: #93c5fd;
+}
+.v-gas {
+  fill: #ffffff;
 }
 .v-rohr {
   fill: #ffffff;

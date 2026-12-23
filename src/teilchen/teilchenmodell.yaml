@@ -16,8 +16,16 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Ein Steckbrief sagt, **wie** ein Stoff ist. Er sagt nicht, **warum**. Ein Fall dazu: Ein Körnchen Farbstoff liegt in stillem Wasser. Niemand rührt."
-          en: "A fact file says **what** a substance is like. It does not say **why**. Here is a case: a grain of dye lies in still water. Nobody stirs."
+          de: "*Danach kannst du Mischen und Lösen mit Teilchen erklären.*"
+          en: "*After this page you can explain mixing and dissolving with particles.*"
+      - type: text
+        text:
+          de:
+            "Ein Steckbrief sagt, **wie** ein Stoff ist. Er sagt nicht, **warum**. Ein Fall dazu: Ein Körnchen Farbstoff liegt
+            in stillem Wasser. Niemand rührt."
+          en:
+            "A fact file says **what** a substance is like. It does not say **why**. Here is a case: a grain of dye lies in
+            still water. Nobody stirs."
       - type: single-choice
         id: vermuten-farbe
         text:
@@ -25,22 +33,22 @@ blocks:
           en: "Guess first: what does the beaker look like after many hours?"
         options:
           - text:
-              de: Das ganze Wasser ist gefärbt.
-              en: All of the water is coloured.
+              de: Das ganze Wasser ist gleichmäßig gefärbt.
+              en: All of the water is evenly coloured.
             correct: true
             info:
               de: Schritt 3 zeigt es.
               en: Step 3 shows it.
           - text:
-              de: Die Farbe bleibt unten beim Körnchen.
-              en: The colour stays at the bottom by the grain.
+              de: Die Farbe bleibt nur unten beim Körnchen.
+              en: The colour stays only down by the grain.
             correct: false
             info:
               de: "Idee: „Ohne Rühren passiert nichts.“ Schritt 3 prüft das."
               en: "Idea: “nothing happens without stirring”. Step 3 tests it."
           - text:
-              de: Die Farbe ist verschwunden und das Wasser klar.
-              en: The colour has vanished and the water is clear.
+              de: Die Farbe ist weg und das Wasser ganz klar.
+              en: The colour is gone and the water quite clear.
             correct: false
             info:
               de: "Idee: „Was sich auflöst, ist weg.“ Schritt 3 prüft das."
@@ -130,8 +138,13 @@ blocks:
               en: Next step
             sicherheit: {}
         nojs:
-          de: Versuch ohne Rühren. Ein dunkles Körnchen Farbstoff liegt in klarem Wasser; viele Stunden später ist das ganze Wasser blau. Kochsalz liegt am Boden eines neuen Glases; viele Stunden später ist kein Salz mehr zu sehen und die Flüssigkeit klar.
-          en: Experiment without stirring. A dark grain of dye lies in clear water; many hours later all of the water is blue. Table salt lies at the bottom of a new beaker; many hours later no salt can be seen and the liquid is clear.
+          de:
+            Versuch ohne Rühren. Ein dunkles Körnchen Farbstoff liegt in klarem Wasser; viele Stunden später ist das ganze
+            Wasser blau. Kochsalz liegt am Boden eines neuen Glases; viele Stunden später ist kein Salz mehr zu sehen
+            und die Flüssigkeit klar.
+          en:
+            Experiment without stirring. A dark grain of dye lies in clear water; many hours later all of the water is blue.
+            Table salt lies at the bottom of a new beaker; many hours later no salt can be seen and the liquid is clear.
       - type: table
         caption:
           de: "Ergebnisse: Was sieht man viel später?"
@@ -162,20 +175,35 @@ blocks:
           de: Teilchenmodell
           en: Particle model
         explanation:
-          de: Im Teilchenmodell besteht jeder Stoff aus sehr kleinen Teilchen, die man sich als Kugeln vorstellt. Sie bewegen sich ständig.
-          en: In the particle model every substance consists of very small particles, which you imagine as balls. They move all the time.
+          de:
+            Im Teilchenmodell besteht jeder Stoff aus sehr kleinen Teilchen, die man sich als Kugeln vorstellt. Sie bewegen sich
+            ständig.
+          en:
+            In the particle model every substance consists of very small particles, which you imagine as balls. They move all
+            the time.
       - type: text
         text:
-          de:
-            "Jeder **Reinstoff** hat **eine Sorte Teilchen**: Wasser hat Wasser-Teilchen, Kochsalz hat Salz-Teilchen. Ein Gemisch hat mehrere Sorten. **Zwischen den Teilchen ist nichts**, auch keine Luft.
+          de: >-
+            Jeder **Reinstoff** hat **eine Sorte Teilchen**: Wasser hat Wasser-Teilchen, Kochsalz hat Salz-Teilchen. Ein
+            Gemisch hat mehrere Sorten. **Zwischen den Teilchen ist nichts**, auch keine Luft.
 
 
-            Die Teilchen sind viel zu klein zum Sehen. Das Bild unten ist **kein Maßstab**: Echt sind es unvorstellbar viele."
-          en:
-            "Every **pure substance** has **one kind of particle**: water has water particles, table salt has salt particles. A mixture has several kinds. **There is nothing between the particles**, not even air.
+            Stell dir eine **Teilchen-Lupe** vor, die so stark vergrößert, dass du Teilchen siehst. Tippe auf **viel
+            später** und vergleiche, wo die orangen Kugeln sind. Mit **gerade dazugegeben** kommst du zurück. **Pause**
+            hält die Bewegung an, **Bewegen** startet sie wieder.
 
 
-            Particles are far too small to see. The picture below is **not to scale**: in reality there are unimaginably many."
+            Die Teilchen sind viel zu klein zum Sehen. Das Bild ist **kein Maßstab**: Echt sind es unvorstellbar viele.
+          en: >-
+            Every **pure substance** has **one kind of particle**: water has water particles, table salt has salt
+            particles. A mixture has several kinds. **There is nothing between the particles**, not even air.
+
+
+            Imagine a **particle magnifier** so strong that you see particles. Tap **much later** and compare where the
+            orange balls are. **just added** takes you back. **Pause** stops the movement, **Move** starts it again.
+
+
+            Particles are far too small to see. The picture is **not to scale**: in reality there are unimaginably many.
       - type: vue-component
         component: TeilchenAnzeige
         props:
@@ -230,26 +258,35 @@ blocks:
                 - art: wasser
                   anzahl: 24
         nojs:
-          de: "Teilchenbild: Zuerst liegen 6 Salz-Teilchen beieinander unter 24 Wasser-Teilchen. Viel später sind die 6 Salz-Teilchen zwischen den Wasser-Teilchen verteilt. Alle Kugeln sind gleich groß geblieben."
-          en: "Particle picture: at first 6 salt particles lie together below 24 water particles. Much later the 6 salt particles are spread among the water particles. All balls have stayed the same size."
+          de: "Teilchenbild: Zuerst liegen 6 Salz-Teilchen beieinander unter 24 Wasser-Teilchen. Viel später sind die 6
+            Salz-Teilchen zwischen den Wasser-Teilchen verteilt. Alle Kugeln sind gleich groß geblieben."
+          en:
+            "Particle picture: at first 6 salt particles lie together below 24 water particles. Much later the 6 salt particles
+            are spread among the water particles. All balls have stayed the same size."
       - type: text
         text:
           de:
-            "Weil sich alle Teilchen bewegen, stoßen sie aneinander und geraten nach und nach durcheinander. Deshalb braucht es kein Rühren. **Rühren** macht es nur schneller. Auch kleine Strömungen im Glas helfen mit.
+            "Weil sich alle Teilchen bewegen, stoßen sie aneinander und geraten nach und nach durcheinander. Deshalb braucht es
+            kein Rühren. **Rühren** macht es nur schneller. Auch kleine Strömungen im Glas helfen mit.
 
 
-            **Gelöst** heißt: Die Salz-Teilchen sind einzeln zwischen den Wasser-Teilchen verteilt. Sie sind noch da. Die Flüssigkeit bleibt klar, weil einzelne Teilchen unsichtbar sind.
+            **Gelöst** heißt: Die Salz-Teilchen sind einzeln zwischen den Wasser-Teilchen verteilt. Sie sind noch da.
+            Die Flüssigkeit bleibt klar, weil einzelne Teilchen unsichtbar sind.
 
 
-            Das Modell erklärt, was durch **Bewegung** geschieht, etwa Mischen und Lösen. Die Farbe eines Stoffs erklärt es **nicht**."
+            Das Modell erklärt, was durch **Bewegung** geschieht, etwa Mischen und Lösen. Die Farbe eines Stoffs erklärt
+            es **nicht**."
           en:
-            "Because all particles move, they bump into each other and gradually get mixed up. That is why no stirring is needed. **Stirring** only makes it faster. Small currents in the beaker help too.
+            "Because all particles move, they bump into each other and gradually get mixed up. That is why no stirring is
+            needed. **Stirring** only makes it faster. Small currents in the beaker help too.
 
 
-            **Dissolved** means: the salt particles are spread one by one among the water particles. They are all still there. The liquid stays clear because single particles cannot be seen.
+            **Dissolved** means: the salt particles are spread one by one among the water particles. They are all still
+            there. The liquid stays clear because single particles cannot be seen.
 
 
-            The model explains what happens through **movement**, such as mixing and dissolving. It does **not** explain the colour of a substance."
+            The model explains what happens through **movement**, such as mixing and dissolving. It does **not** explain
+            the colour of a substance."
       - type: definition
         term:
           de: Diffusion
@@ -266,15 +303,19 @@ blocks:
       - type: text
         text:
           de:
-            "Jemand öffnet in einer Ecke eine Flasche Parfüm. Bald riechst du es auch auf der anderen Seite des Zimmers. Duft-Teilchen verlassen die Flasche und verteilen sich zwischen den Teilchen der Luft.
+            "Jemand öffnet in einer Ecke eine Flasche Parfüm. Bald riechst du es auch auf der anderen Seite des Zimmers.
+            Duft-Teilchen verlassen die Flasche und verteilen sich zwischen den Teilchen der Luft.
 
 
-            Je **wärmer** ein Stoff ist, desto **schneller** bewegen sich seine Teilchen. Deshalb verteilen sich Stoffe dann schneller. Die Teilchen werden dabei **nicht größer**."
+            Je **wärmer** ein Stoff ist, desto **schneller** bewegen sich seine Teilchen. Deshalb verteilen sich Stoffe
+            dann schneller. Die Teilchen werden dabei **nicht größer**."
           en:
-            "Someone opens a bottle of perfume in one corner. Soon you can smell it on the other side of the room too. Scent particles leave the bottle and spread among the particles of the air.
+            "Someone opens a bottle of perfume in one corner. Soon you can smell it on the other side of the room too. Scent
+            particles leave the bottle and spread among the particles of the air.
 
 
-            The **warmer** a substance is, the **faster** its particles move. That is why substances spread faster when warm. The particles themselves do **not get bigger**."
+            The **warmer** a substance is, the **faster** its particles move. That is why substances spread faster when
+            warm. The particles themselves do **not get bigger**."
       - type: note
         title:
           de: Teilchen sind keine kleinen Stoffstücke
@@ -282,8 +323,12 @@ blocks:
         blocks:
           - type: text
             text:
-              de: Farbe oder „nass“ gehören zum **Stoff**, also zu sehr vielen Teilchen. Ein einzelnes Wasser-Teilchen ist nicht nass, ein Farbstoff-Teilchen nicht blau. Die Farben im Bild dienen nur zum Unterscheiden.
-              en: Colour or “wet” belong to the **substance**, that is, to very many particles together. A single water particle is not wet, a dye particle is not blue. The colours in the picture only help you tell them apart.
+              de:
+                Farbe oder „nass“ gehören zum **Stoff**, also zu sehr vielen Teilchen. Ein einzelnes Wasser-Teilchen ist nicht nass,
+                ein Farbstoff-Teilchen nicht blau. Die Farben im Bild dienen nur zum Unterscheiden.
+              en:
+                Colour or “wet” belong to the **substance**, that is, to very many particles together. A single water particle is
+                not wet, a dye particle is not blue. The colours in the picture only help you tell them apart.
   - type: section
     id: uebung
     title:
@@ -297,29 +342,29 @@ blocks:
           en: Salt is dissolved in water. The liquid is clear. Where is the salt now?
         options:
           - text:
-              de: Als einzelne Salz-Teilchen zwischen den Wasser-Teilchen
-              en: As single salt particles among the water particles
+              de: Einzeln verteilt zwischen den Wasser-Teilchen
+              en: Spread one by one among the water particles
             correct: true
             info:
               de: So zeigt es das Teilchenbild.
               en: That is what the particle picture shows.
           - text:
-              de: Im Inneren der Wasser-Teilchen
-              en: Inside the water particles
+              de: Versteckt im Inneren der Wasser-Teilchen
+              en: Hidden inside the water particles
             correct: false
             info:
               de: Sieh dir das Bild „viel später“ an.
               en: Look at the picture “much later”.
           - text:
-              de: Als Körnchen am Boden, nur durchsichtig
-              en: As a grain at the bottom, just see-through
+              de: Als durchsichtiges Körnchen unten am Boden
+              en: As a see-through grain down at the bottom
             correct: false
             info:
               de: "Gelöst heißt: nicht mehr beieinander, sondern verteilt."
               en: "Dissolved means: no longer together but spread out."
           - text:
-              de: Nirgends, die Salz-Teilchen gibt es nicht mehr
-              en: Nowhere, the salt particles no longer exist
+              de: Nirgends, denn die Salz-Teilchen sind weg
+              en: Nowhere, because the salt particles are gone
             correct: false
             info:
               de: Unsichtbar heißt nicht weg. Im Teilchenbild kannst du nachzählen.
@@ -377,7 +422,9 @@ blocks:
       - type: single-choice
         id: diffusion-warm
         text:
-          de: Du gibst je einen Tropfen Tinte in kaltes und in warmes Wasser. Wo ist die Farbe früher gleichmäßig verteilt, und warum?
+          de:
+            Du gibst je einen Tropfen Tinte in kaltes und in warmes Wasser. Wo ist die Farbe früher gleichmäßig verteilt, und
+            warum?
           en: You add one drop of ink each to cold and to warm water. Where is the colour evenly spread sooner, and why?
         options:
           - text:
@@ -436,6 +483,43 @@ blocks:
         hint:
           de: Was stößt ein Teilchen aus dem Würfel?
           en: What knocks a particle out of the cube?
+      - type: single-choice
+        id: modell-grenze
+        text:
+          de: Was kann das Teilchenmodell mit Kugeln nicht erklären?
+          en: What can the ball particle model not explain?
+        options:
+          - text:
+              de: Kaffeeduft zieht durch die ganze Wohnung.
+              en: The smell of coffee fills the whole flat.
+            correct: false
+            info:
+              de: Duft-Teilchen verteilen sich.
+              en: Scent particles move and spread.
+          - text:
+              de: Zucker ist im Tee bald nicht mehr zu sehen.
+              en: Sugar soon cannot be seen in the tea.
+            correct: false
+            info:
+              de: Zucker-Teilchen sind verteilt.
+              en: The sugar particles are spread one by one.
+          - text:
+              de: Schwefel ist gelb und Kohle dagegen schwarz.
+              en: Sulfur is yellow while charcoal is black.
+            correct: true
+            info:
+              de: Über Farbe sagen die Kugeln nichts.
+              en: The balls say nothing about colour.
+          - text:
+              de: In warmem Wasser mischt sich Farbe schneller.
+              en: Colour mixes faster in warm water.
+            correct: false
+            info:
+              de: Wärmere Teilchen sind schneller.
+              en: Warmer particles are faster.
+        explanation:
+          de: Denke an die Bewegung.
+          en: The model explains what has to do with movement and arrangement.
       - type: multiple-choice
         id: modell-aussagen
         text:
@@ -491,47 +575,14 @@ blocks:
           de: Etwas fehlt. Denke an Bewegung, Wärme und Lösen.
           en: Something is missing. Think of movement, warmth and whether anything vanishes when dissolving.
       - type: single-choice
-        id: modell-grenze
-        text:
-          de: Was kann das Teilchenmodell mit Kugeln nicht erklären?
-          en: What can the ball particle model not explain?
-        options:
-          - text:
-              de: Kaffeeduft zieht durch die ganze Wohnung.
-              en: The smell of coffee fills the whole flat.
-            correct: false
-            info:
-              de: Duft-Teilchen verteilen sich.
-              en: Scent particles move and spread.
-          - text:
-              de: Zucker ist im Tee nicht mehr zu sehen.
-              en: Sugar can no longer be seen in the tea.
-            correct: false
-            info:
-              de: Zucker-Teilchen sind verteilt.
-              en: The sugar particles are spread one by one.
-          - text:
-              de: Schwefel ist gelb.
-              en: Sulfur is yellow.
-            correct: true
-            info:
-              de: Über Farbe sagen die Kugeln nichts.
-              en: The balls say nothing about colour.
-          - text:
-              de: In warmem Wasser mischt sich Farbe schneller.
-              en: Colour mixes faster in warm water.
-            correct: false
-            info:
-              de: Wärmere Teilchen sind schneller.
-              en: Warmer particles are faster.
-        explanation:
-          de: Denke an die Bewegung.
-          en: The model explains what has to do with movement and arrangement.
-      - type: single-choice
         id: salz-waage
         text:
-          de: Du wiegst 100 g Wasser und 5 g Kochsalz ab. Du löst das Kochsalz im Wasser. Was zeigt die Waage für die Lösung ohne das Glas?
-          en: You weigh out 100 g of water and 5 g of salt. You dissolve the salt in the water. What does the balance show for the solution without the beaker?
+          de:
+            Du wiegst 100 g Wasser und 5 g Kochsalz ab. Du löst das Kochsalz im Wasser. Was zeigt die Waage für die Lösung ohne
+            das Glas?
+          en:
+            You weigh out 100 g of water and 5 g of salt. You dissolve the salt in the water. What does the balance show for the
+            solution without the beaker?
         options:
           - text:
               de: 100 g
@@ -564,3 +615,7 @@ blocks:
         explanation:
           de: Zähle vorher und nachher.
           en: Count which particles are in the beaker before and after.
+      - type: text
+        text:
+          de: Als Nächstes erklärst du Eis, Wasser und Dampf mit Teilchen.
+          en: Next you explain ice, water and vapour with particles.

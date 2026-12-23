@@ -16,16 +16,65 @@ blocks:
     blocks:
       - type: text
         text:
-          de:
-            "Die Teilchen-Lupe zeigt blaue und orange Kugeln. Aber niemand hat je so ein Bild fotografiert. Was zeigt es dann?
+          de: "*Danach kannst du sagen, was ein Modell zeigt, was es weglässt und welcher Art es ist.*"
+          en: "*After this page you can say what a model shows, what it leaves out and which kind it is.*"
+      - type: text
+        text:
+          de: >-
+            Die **Teilchen-Lupe** zeigt Salzwasser als blaue und orange Kugeln. Aber niemand hat je so ein Bild
+            fotografiert. Was zeigt es dann?
 
 
-            Das Bild ist ein **Modell**: Es zeigt nur das, was man zum Erklären braucht, und lässt alles andere weg."
-          en:
-            "The particle magnifier shows blue and orange balls. But nobody has ever taken a photo like that. So what does it show?
+            Das Bild ist ein **Modell**: Es zeigt nur das, was man zum Erklären braucht, und lässt alles andere weg.
+          en: >-
+            The **particle magnifier** shows salt water as blue and orange balls. But nobody has ever taken a photo like
+            that. So what does it show?
 
 
-            The picture is a **model**: it shows only what is needed for explaining and leaves everything else out."
+            The picture is a **model**: it shows only what is needed for explaining and leaves everything else out.
+      - type: vue-component
+        component: TeilchenAnzeige
+        props:
+          modell: kugel
+          texte:
+            ebene:
+              de: Teilchen
+              en: Particles
+            wahl:
+              de: Zeitpunkt
+              en: Time
+            pause:
+              de: Pause
+              en: Pause
+            weiter:
+              de: Bewegen
+              en: Move
+          arten:
+            - id: wasser
+              name:
+                de: Wasser-Teilchen
+                en: water particles
+            - id: salz
+              name:
+                de: Salz-Teilchen
+                en: salt particles
+          szenen:
+            - id: geloest
+              name:
+                de: gelöst
+                en: dissolved
+              anordnung: geloest
+              satz:
+                de: Die Salz-Teilchen sind zwischen den Wasser-Teilchen verteilt.
+                en: The salt particles are spread among the water particles.
+              teilchen:
+                - art: salz
+                  anzahl: 6
+                - art: wasser
+                  anzahl: 24
+        nojs:
+          de: "Teilchenbild: 6 orange Salz-Teilchen verteilt zwischen 24 blauen Wasser-Teilchen."
+          en: "Particle picture: 6 orange salt particles spread among 24 blue water particles."
       - type: single-choice
         id: vermuten-modell
         text:
@@ -67,19 +116,48 @@ blocks:
           de: Sachmodell
           en: Physical model
         explanation:
-          de: "Ein Sachmodell ist ein Nachbau eines Dings, das es wirklich gibt und das man ansehen kann, oft verkleinert oder vergrößert. Beispiel: ein Globus."
-          en: "A physical model is a copy of a thing that really exists and can be looked at, often made smaller or bigger. Example: a globe."
+          de:
+            "Ein Sachmodell ist ein Nachbau eines Dings, das es wirklich gibt und das man ansehen kann, oft verkleinert oder
+            vergrößert. Beispiel: ein Globus."
+          en:
+            "A physical model is a copy of a thing that really exists and can be looked at, often made smaller or bigger.
+            Example: a globe."
       - type: definition
         term:
           de: Denkmodell
           en: Mental model
         explanation:
-          de: "Ein Denkmodell ist eine Vorstellung davon, wie etwas sein könnte, das man nicht sehen kann. Es soll Beobachtungen erklären. Beispiel: das Teilchenmodell."
-          en: "A mental model is an idea of how something you cannot see might be. It is meant to explain observations. Example: the particle model."
+          de:
+            "Ein Denkmodell ist eine Vorstellung davon, wie etwas sein könnte, das man nicht sehen kann. Es soll Beobachtungen
+            erklären. Beispiel: das Teilchenmodell."
+          en:
+            "A mental model is an idea of how something you cannot see might be. It is meant to explain observations. Example:
+            the particle model."
       - type: text
         text:
-          de: "Ein Denkmodell kann man **darstellen**: als Zeichnung, als bewegtes Bild oder mit Kugeln zum Anfassen. Die Darstellung ist dann trotzdem **kein Sachmodell**. Denn niemand hat ein Vorbild gesehen, das man nachbauen könnte."
-          en: "You can **show** a mental model: as a drawing, as a moving picture or with balls you can touch. Even so, this is **not a physical model**. Nobody has seen an original that could be copied."
+          de:
+            "Ein Denkmodell kann man **darstellen**: als Zeichnung, als bewegtes Bild oder mit Kugeln zum Anfassen. Die
+            Darstellung ist dann trotzdem **kein Sachmodell**. Denn niemand hat ein Vorbild gesehen, das man nachbauen
+            könnte."
+          en:
+            "You can **show** a mental model: as a drawing, as a moving picture or with balls you can touch. Even so, this is
+            **not a physical model**. Nobody has seen an original that could be copied."
+      - type: figure
+        image: images/teilchen-modelle.svg
+        alt:
+          de:
+            "Drei Modelle: A ein Globus auf einem Fuß. B eine kleine Kläranlage mit zwei Becken und Rohren. C Murmeln in einer
+            Dose."
+          en: "Three models: A a globe on a stand. B a small sewage works with two tanks and pipes. C marbles in a tin."
+        caption:
+          de:
+            "A: Globus. B: Modell einer **Kläranlage** (dort wird Abwasser gereinigt). C: Murmeln in einer Dose stellen Teilchen
+            dar."
+          en: "A: globe. B: model of a **sewage works** (where waste water is cleaned). C: marbles in a tin stand for particles."
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
   - type: section
     id: beispiel
     title:
@@ -120,15 +198,19 @@ blocks:
       - type: text
         text:
           de:
-            "Gut ist ein Modell, wenn es die Frage beantwortet, die du gerade hast. Mehr Einzelheiten machen es nicht immer besser.
+            "Gut ist ein Modell, wenn es die Frage beantwortet, die du gerade hast. Mehr Einzelheiten machen es nicht immer
+            besser.
 
 
-            Das Kugelmodell kommt an eine **Grenze**: Salzwasser leitet Strom, Zuckerwasser nicht. Beides sind nur Kugeln, die sich mischen. Warum der Unterschied? Das kann dieses Modell nicht sagen. Dafür braucht man später ein genaueres Modell."
+            Das Kugelmodell kommt an eine **Grenze**: Salzwasser leitet Strom, Zuckerwasser nicht. Beides sind nur
+            Kugeln, die sich mischen. Warum der Unterschied? Das kann dieses Modell nicht sagen. Dafür braucht man
+            später ein genaueres Modell."
           en:
             "A model is good if it answers the question you have right now. More detail does not always make it better.
 
 
-            The ball model reaches a **limit**: salt water conducts electricity, sugar water does not. Both are just balls mixing. Why the difference? This model cannot say. For that a more detailed model is needed later."
+            The ball model reaches a **limit**: salt water conducts electricity, sugar water does not. Both are just
+            balls mixing. Why the difference? This model cannot say. For that a more detailed model is needed later."
   - type: section
     id: uebung
     title:
@@ -173,33 +255,51 @@ blocks:
       - type: matching
         id: modell-frage
         text:
-          de: Welches Modell hilft bei welcher Frage?
-          en: Which model helps with which question?
+          de: Jedes Modell beantwortet manche Fragen und lässt andere offen. Ordne zu.
+          en: Each model answers some questions and leaves others open. Match them.
         pairs:
           - left:
-              de: Globus
-              en: Globe
+              de: "Globus: beantwortet"
+              en: "Globe: answers"
             right:
-              de: Welches Land liegt neben welchem?
-              en: Which country is next to which?
+              de: Liegt Australien südlich von Asien?
+              en: Is Australia south of Asia?
           - left:
-              de: Modell einer Kläranlage
-              en: Model of a sewage works
+              de: "Globus: lässt offen"
+              en: "Globe: leaves open"
             right:
-              de: Welchen Weg nimmt das Abwasser?
-              en: Which way does the waste water go?
+              de: Regnet es dort gerade?
+              en: Is it raining there right now?
           - left:
-              de: Kugelteilchenmodell
-              en: Ball particle model
+              de: "Kläranlage: beantwortet"
+              en: "Sewage works: answers"
+            right:
+              de: In welches Becken fließt das Wasser zuerst?
+              en: Which tank does the water reach first?
+          - left:
+              de: "Kläranlage: lässt offen"
+              en: "Sewage works: leaves open"
+            right:
+              de: Wie tief ist das echte Becken?
+              en: How deep is the real tank?
+          - left:
+              de: "Kugelteilchen: beantwortet"
+              en: "Ball particles: answers"
             right:
               de: Warum verteilt sich Tinte von selbst?
               en: Why does ink spread on its own?
+          - left:
+              de: "Kugelteilchen: lässt offen"
+              en: "Ball particles: leaves open"
+            right:
+              de: Warum ist die Tinte blau?
+              en: Why is the ink blue?
         hint:
-          de: "Frage bei jedem Modell: Was ist darin zu sehen? Die Frage dazu braucht genau das."
-          en: "For each model ask: what can you see in it? Its question needs exactly that."
+          de: Die Tabelle „Nutzen und Grenze“ sagt, was jedes Modell zeigt und was nicht.
+          en: The table “Use and limit” says what each model shows and what it does not.
         explanation:
-          de: Ein Modell taugt für die Fragen nach dem, was es zeigt.
-          en: A model is good for questions about what it shows.
+          de: Ein Modell taugt für die Fragen nach dem, was es zeigt, und scheitert an dem, was es weglässt.
+          en: A model is good for questions about what it shows and fails at what it leaves out.
         links:
           - title:
               de: Modell (Wikipedia)
@@ -208,8 +308,8 @@ blocks:
       - type: single-choice
         id: foto
         text:
-          de: In der Lupe sind die Salz-Teilchen orange. Was folgt daraus für echtes Salz?
-          en: In the magnifier the salt particles are orange. What follows for real salt?
+          de: Im Bild sind die Salz-Teilchen orange. Was folgt daraus für echtes Salz?
+          en: In the picture the salt particles are orange. What follows for real salt?
         options:
           - text:
               de: Jedes Salz-Teilchen ist in Wirklichkeit orange.
@@ -247,11 +347,28 @@ blocks:
               de: Modell (Wikipedia)
               en: Model (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Modell
+        material:
+          - type: figure
+            image: images/teilchen-salzwasser.svg
+            alt:
+              de: "Teilchenbild von Salzwasser: blaue Kugeln, dazwischen einige orange Kugeln mit Punkt."
+              en: "Particle picture of salt water: blue balls with a few orange dotted balls among them."
+            caption:
+              de: "Salzwasser im Teilchenbild. Orange mit Punkt: Salz-Teilchen."
+              en: "Salt water as particles. Orange with a dot: salt particles."
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
       - type: single-choice
         id: besser-ist-echter
         text:
-          de: "Zwei Modelle derselben Kläranlage: eines zeigt nur Becken und Rohre, das andere auch jedes Geländer. Du willst den Weg des Wassers erklären. Welches ist besser?"
-          en: "Two models of the same sewage works: one shows only tanks and pipes, the other every railing too. You want to explain the path of the water. Which is better?"
+          de:
+            "Zwei Modelle derselben Kläranlage: eines zeigt nur Becken und Rohre, das andere auch jedes Geländer. Du willst den
+            Weg des Wassers erklären. Welches ist besser?"
+          en:
+            "Two models of the same sewage works: one shows only tanks and pipes, the other every railing too. You want to
+            explain the path of the water. Which is better?"
         options:
           - text:
               de: Das einfache, weil es zeigt, was die Frage braucht
@@ -296,36 +413,36 @@ blocks:
           en: Which observations can the ball particle model not explain?
         options:
           - text:
-              de: Kupfer glänzt rötlich.
-              en: Copper shines reddish.
+              de: Ein Magnet zieht Eisen an, Kupfer aber nicht.
+              en: A magnet attracts iron but not copper.
             correct: true
             info:
-              de: Die Kugeln sagen nichts über Farbe.
-              en: The balls say nothing about colour.
+              de: Die Kugeln sagen nichts über Magnetismus.
+              en: The balls say nothing about magnetism.
           - text:
-              de: Tinte verteilt sich in stillem Wasser.
-              en: Ink spreads in still water.
+              de: Der Duft einer Kerze erreicht den ganzen Raum.
+              en: The scent of a candle reaches the whole room.
             correct: false
             info:
               de: Das erklärt die Bewegung der Teilchen.
               en: The movement of particles explains this.
           - text:
-              de: Eis schmilzt beim Erwärmen.
-              en: Ice melts when warmed.
+              de: Butter wird in der heißen Pfanne flüssig.
+              en: Butter turns liquid in a hot pan.
             correct: false
             info:
               de: Die Teilchen verlassen ihre Plätze.
               en: The particles leave their places.
           - text:
-              de: Salzwasser leitet Strom, Zuckerwasser nicht.
-              en: Salt water conducts, sugar water does not.
+              de: Gold sieht gelb aus, Silber dagegen nicht.
+              en: Gold looks yellow, silver does not.
             correct: true
             info:
-              de: Beides sind im Modell nur gemischte Kugeln.
-              en: In the model both are just mixed balls.
+              de: Über Farbe sagen die Kugeln nichts.
+              en: The balls say nothing about colour.
           - text:
-              de: Eine Pfütze verdunstet.
-              en: A puddle evaporates.
+              de: Ein Wasserfleck ist nach einer Stunde weg.
+              en: A water stain is gone after an hour.
             correct: false
             info:
               de: Schnelle Teilchen verlassen die Oberfläche.
@@ -341,3 +458,95 @@ blocks:
               de: Modell (Wikipedia)
               en: Model (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Modell
+      - type: multiple-choice
+        id: stadtplan
+        text:
+          de: Ein Stadtplan ist auch ein Modell. Was stimmt?
+          en: A town map is a model too. What is true?
+        options:
+          - text:
+              de: Er bildet etwas ab, das man wirklich ansehen kann.
+              en: It depicts something you can really look at.
+            correct: true
+            info:
+              de: Die Stadt gibt es, man kann sie ansehen.
+              en: The town exists and can be looked at.
+          - text:
+              de: Er ist ein Denkmodell, weil er flach gezeichnet ist.
+              en: It is a mental model, because it is drawn flat.
+            correct: false
+            info:
+              de: Entscheidend ist, ob es das Vorbild zum Ansehen gibt.
+              en: What counts is whether the original can be looked at.
+          - text:
+              de: Er lässt Höhen der Häuser weg und hilft trotzdem.
+              en: It leaves out building heights and still helps.
+            correct: true
+            info:
+              de: Für den Weg braucht man die Höhe nicht.
+              en: You do not need heights to find the way.
+          - text:
+              de: Er ist schlecht, weil nicht jeder Baum darauf ist.
+              en: It is bad, because not every tree is on it.
+            correct: false
+            info:
+              de: Gut ist, was deine Frage beantwortet.
+              en: Good is what answers your question.
+          - text:
+              de: Mit jeder Einzelheit mehr zeigt er den Weg besser.
+              en: Every extra detail shows the way better.
+            correct: false
+            info:
+              de: Einzelheiten ohne Nutzen lenken ab.
+              en: Useless detail distracts.
+        hint:
+          de: "Etwas fehlt. Frage: Gibt es das Vorbild? Und was darf ein Modell weglassen?"
+          en: "Something is missing. Ask: does the original exist? And what may a model leave out?"
+        explanation:
+          de: Ein Modell wählt aus, was zur Frage passt.
+          en: A model picks what fits the question.
+      - type: single-choice
+        id: neues-modell
+        text:
+          de: Du schüttelst eine Dose mit Murmeln, um ein Gas zu zeigen. Welche Beschreibung stimmt ganz?
+          en: You shake a tin of marbles to show a gas. Which description is completely right?
+        options:
+          - text:
+              de: "Sachmodell: Man kann die Murmeln anfassen, so sehen Teilchen aus."
+              en: "Physical model: you can touch the marbles, so this is what particles look like."
+            correct: false
+            info:
+              de: Hat jemand ein Teilchen gesehen und nachgebaut?
+              en: Has anyone seen a particle and copied it?
+          - text:
+              de: "Darstellung eines Denkmodells: Gas-Teilchen sind hart und glatt."
+              en: "Representation of a mental model: gas particles are hard and smooth."
+            correct: false
+            info:
+              de: Was davon ist nur Eigenschaft der Murmel?
+              en: Which of this is only a property of the marble?
+          - text:
+              de: "Darstellung eines Denkmodells: Teilchen kommen nie zur Ruhe, Murmeln schon."
+              en: "Representation of a mental model: particles never come to rest, marbles do."
+            correct: true
+            info:
+              de: "Die Grenze: Ohne dein Schütteln liegen die Murmeln still."
+              en: "The limit: without your shaking the marbles lie still."
+          - text:
+              de: "Sachmodell: Es zeigt auch, dass Teilchen nur beim Schütteln fliegen."
+              en: "Physical model: it also shows that particles only fly when shaken."
+            correct: false
+            info:
+              de: Bewegen sich Teilchen nur, wenn jemand schüttelt?
+              en: Do particles only move when someone shakes them?
+        explanation:
+          de: "Prüfe zwei Dinge: die Art des Modells und die Stelle, an der die Darstellung nicht passt."
+          en: "Check two things: the kind of model and the point where the representation does not fit."
+      - type: text
+        text:
+          de:
+            "Rückblick: Du untersuchst Stoffe, hältst ihre Eigenschaften im **Steckbrief** fest, trennst und ordnest sie und
+            erklärst sie mit der **Teilchen-Lupe**."
+          en:
+            "Looking back: you test substances, note their properties in a **fact file**, separate and sort them and explain
+            them with the **particle magnifier**."

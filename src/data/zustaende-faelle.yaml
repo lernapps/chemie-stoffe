@@ -25,6 +25,12 @@
   d:
     de: Erstarren
     en: freezing
+  start:
+    de: Sublimieren
+    en: subliming
+  ende:
+    de: Kondensieren
+    en: condensing
 - fall:
     de: Butter in der heißen Pfanne verläuft.
     en: Butter spreads out in a hot pan.
@@ -44,14 +50,20 @@
     de: Sublimieren
     en: subliming
   b:
-    de: Verdampfen
-    en: vaporising
+    de: Kondensieren
+    en: condensing
   c:
     de: Erstarren
     en: freezing
   d:
     de: Schmelzen
     en: melting
+  start:
+    de: Sublimieren
+    en: subliming
+  ende:
+    de: Kondensieren
+    en: condensing
 - fall:
     de: Aus flüssigem Zinn in einer Form wird eine harte Figur.
     en: Liquid tin in a mould becomes a hard figure.
@@ -74,11 +86,17 @@
     de: Schmelzen
     en: melting
   c:
-    de: Kondensieren
-    en: condensing
+    de: Resublimieren
+    en: deposition
   d:
     de: Verdampfen
     en: vaporising
+  start:
+    de: Verdampfen
+    en: vaporising
+  ende:
+    de: Resublimieren
+    en: deposition
 - fall:
     de: Lava kühlt ab und wird zu Gestein.
     en: Lava cools down and becomes rock.
@@ -95,8 +113,8 @@
     de: fest
     en: solid
   a:
-    de: Sublimieren
-    en: subliming
+    de: Verdampfen
+    en: vaporising
   b:
     de: Resublimieren
     en: deposition
@@ -106,6 +124,12 @@
   d:
     de: Schmelzen
     en: melting
+  start:
+    de: Verdampfen
+    en: vaporising
+  ende:
+    de: Resublimieren
+    en: deposition
 - fall:
     de: Ein feuchtes Tafelstück ist nach ein paar Minuten trocken.
     en: A wet patch on the blackboard is dry after a few minutes.
@@ -128,11 +152,17 @@
     de: Sublimieren
     en: subliming
   c:
-    de: Resublimieren
-    en: deposition
+    de: Erstarren
+    en: freezing
   d:
     de: Verdampfen
     en: vaporising
+  start:
+    de: Erstarren
+    en: freezing
+  ende:
+    de: Sublimieren
+    en: subliming
 - fall:
     de: Parfüm auf der Haut ist bald nicht mehr zu sehen und riecht im Zimmer.
     en: Perfume on the skin soon cannot be seen and you smell it in the room.
@@ -160,6 +190,12 @@
   d:
     de: Verdampfen
     en: vaporising
+  start:
+    de: Erstarren
+    en: freezing
+  ende:
+    de: Sublimieren
+    en: subliming
 - fall:
     de: Die Brille beschlägt, wenn du aus der Kälte in ein warmes Zimmer kommst.
     en: Your glasses fog up when you come from the cold into a warm room.
@@ -182,11 +218,17 @@
     de: Verdampfen
     en: vaporising
   c:
-    de: Sublimieren
-    en: subliming
+    de: Resublimieren
+    en: deposition
   d:
-    de: Erstarren
-    en: freezing
+    de: Schmelzen
+    en: melting
+  start:
+    de: Resublimieren
+    en: deposition
+  ende:
+    de: Schmelzen
+    en: melting
 - fall:
     de: Am Morgen liegt Tau auf dem Gras, obwohl es nicht geregnet hat.
     en: In the morning there is dew on the grass although it did not rain.
@@ -212,8 +254,14 @@
     de: Kondensieren
     en: condensing
   d:
-    de: Sublimieren
-    en: subliming
+    de: Schmelzen
+    en: melting
+  start:
+    de: Resublimieren
+    en: deposition
+  ende:
+    de: Schmelzen
+    en: melting
 - fall:
     de: Gefrorene Wäsche wird bei Frost trocken, ohne aufzutauen.
     en: Frozen washing dries in frost without thawing.
@@ -236,11 +284,17 @@
     de: Sublimieren
     en: subliming
   c:
-    de: Kondensieren
-    en: condensing
+    de: Verdampfen
+    en: vaporising
   d:
     de: Resublimieren
     en: deposition
+  start:
+    de: Schmelzen
+    en: melting
+  ende:
+    de: Verdampfen
+    en: vaporising
 - fall:
     de: Schnee auf einem Dach wird bei Frost und Wind weniger, ohne dass Wasser läuft.
     en: Snow on a roof shrinks in frost and wind, with no water running off.
@@ -266,8 +320,14 @@
     de: Verdampfen
     en: vaporising
   d:
-    de: Kondensieren
-    en: condensing
+    de: Schmelzen
+    en: melting
+  start:
+    de: Schmelzen
+    en: melting
+  ende:
+    de: Verdampfen
+    en: vaporising
 - fall:
     de: Im Gefrierfach wächst Reif aus der Luftfeuchtigkeit.
     en: In the freezer frost grows from the moisture in the air.
@@ -293,8 +353,14 @@
     de: Kondensieren
     en: condensing
   d:
-    de: Verdampfen
-    en: vaporising
+    de: Erstarren
+    en: freezing
+  start:
+    de: Kondensieren
+    en: condensing
+  ende:
+    de: Erstarren
+    en: freezing
 - fall:
     de: In einer frostigen Nacht wachsen Eiskristalle aus der Luft an der Fensterscheibe.
     en: On a frosty night ice crystals grow out of the air on the window pane.
@@ -317,8 +383,113 @@
     de: Resublimieren
     en: deposition
   c:
-    de: Verdampfen
-    en: vaporising
+    de: Erstarren
+    en: freezing
   d:
     de: Sublimieren
     en: subliming
+  start:
+    de: Kondensieren
+    en: condensing
+  ende:
+    de: Erstarren
+    en: freezing
+- fall:
+    de: Nach dem Duschen ist der Badspiegel voller kleiner Tropfen.
+    en: After a shower the bathroom mirror is covered in small drops.
+  name:
+    de: Kondensieren
+    en: condensing
+  gegen:
+    de: Verdampfen
+    en: vaporising
+  vorher:
+    de: gasförmig
+    en: gas
+  nachher:
+    de: flüssig
+    en: liquid
+  a:
+    de: Schmelzen
+    en: melting
+  b:
+    de: Kondensieren
+    en: condensing
+  c:
+    de: Verdampfen
+    en: vaporising
+  d:
+    de: Resublimieren
+    en: deposition
+  start:
+    de: Resublimieren
+    en: deposition
+  ende:
+    de: Schmelzen
+    en: melting
+- fall:
+    de: In der klaren Frostnacht überzieht Reif das Autodach.
+    en: In a clear frosty night frost covers the car roof.
+  name:
+    de: Resublimieren
+    en: deposition
+  gegen:
+    de: Sublimieren
+    en: subliming
+  vorher:
+    de: gasförmig
+    en: gas
+  nachher:
+    de: fest
+    en: solid
+  a:
+    de: Sublimieren
+    en: subliming
+  b:
+    de: Erstarren
+    en: freezing
+  c:
+    de: Kondensieren
+    en: condensing
+  d:
+    de: Resublimieren
+    en: deposition
+  start:
+    de: Kondensieren
+    en: condensing
+  ende:
+    de: Erstarren
+    en: freezing
+- fall:
+    de: Im Gefrierfach wird Wasser in der Form zu Eiswürfeln.
+    en: In the freezer water in the tray turns into ice cubes.
+  name:
+    de: Erstarren
+    en: freezing
+  gegen:
+    de: Schmelzen
+    en: melting
+  vorher:
+    de: flüssig
+    en: liquid
+  nachher:
+    de: fest
+    en: solid
+  a:
+    de: Resublimieren
+    en: deposition
+  b:
+    de: Verdampfen
+    en: vaporising
+  c:
+    de: Erstarren
+    en: freezing
+  d:
+    de: Schmelzen
+    en: melting
+  start:
+    de: Verdampfen
+    en: vaporising
+  ende:
+    de: Resublimieren
+    en: deposition

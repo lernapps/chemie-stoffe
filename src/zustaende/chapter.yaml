@@ -9,3 +9,11 @@ pages:
   - aggregatzustaende
   - schmelzen-sieden
   - zustand-vorhersagen
+selfAssessment:
+  pages:
+    - exercises:
+        - /zustaende/aggregatzustaende/#uebergang-nennen
+        - /zustaende/aggregatzustaende/#uebergang-nennen
+    - exercises:
+        - /zustaende/zustand-vorhersagen/#zustand-bestimmen
+        - /zustaende/schmelzen-sieden/#siedetemperatur-ordnen

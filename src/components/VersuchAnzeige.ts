@@ -4,7 +4,15 @@
 import type { Zeichen } from "./VersuchZeichen.ts";
 
 export type Gefaess = "becherglas" | "reagenzglas" | "erlenmeyerkolben";
-export type Geraet = "brenner" | "thermometer" | "leitfaehigkeit" | "glimmspan" | "kalkwasser" | "knallgas" | "waage";
+export type Geraet =
+  | "brenner"
+  | "thermometer"
+  | "leitfaehigkeit"
+  | "glimmspan"
+  | "kalkwasser"
+  | "knallgas"
+  | "waage"
+  | "elektrolyse";
 export type Sicherheit = Zeichen | "abzug";
 export type Farbe = "farblos" | "wasser" | "blau" | "gelb" | "rot" | "violett" | "gruen";
 export type Feststoff = "weiss" | "grau" | "schwarz" | "braun";
@@ -25,6 +33,8 @@ export interface Inhalt {
   stueck?: boolean;
   /** The label of the sample, written below the vessel. */
   name?: string;
+  /** Gas collected in tube A of an electrolysis, 0 to 1; tube B holds half of it. */
+  rohre?: number;
 }
 
 export interface Stand {
@@ -47,6 +57,8 @@ export interface Stand {
   stopfen?: boolean;
   /** A funnel with filter paper over a beaker: true is empty, a colour is the residue that stays in the paper. */
   filter?: boolean | Feststoff;
+  /** The current of an electrolysis is on. */
+  strom?: boolean;
 }
 
 export interface Schritt {
@@ -101,6 +113,8 @@ export interface Texte {
   stopfen?: string;
   /** Written next to the funnel and read while a filter is there. */
   filter?: string;
+  stromAn?: string;
+  stromAus?: string;
 }
 
 export interface Skala {
@@ -204,6 +218,7 @@ export function ablesungen(geraete: readonly Geraet[], schritt: Schritt, texte: 
   if (stand.filter) zeilen.push(texte.filter);
   if (hat("brenner")) zeilen.push(stand.brenner ? texte.brennerAn : texte.brennerAus);
   if (inhalt.name !== undefined) zeilen.unshift(inhalt.name);
+  if (hat("elektrolyse")) zeilen.push(stand.strom ? texte.stromAn : texte.stromAus);
   if (hat("leitfaehigkeit")) zeilen.push(lampenText(stand.lampe, texte));
   if (hat("glimmspan") && stand.span !== undefined) {
     zeilen.push({ glimmt: texte.spanGlimmt, flammt: texte.spanFlammt, aus: texte.spanAus }[stand.span]);

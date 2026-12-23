@@ -16,6 +16,14 @@
         "blocks":
           [
             {
+              type: text,
+              text:
+                {
+                  de: "*Danach kannst du Reinstoffe und Gemische unterscheiden.*",
+                  en: "*After this page you can tell pure substances from mixtures.*",
+                },
+            },
+            {
               "type": "text",
               "text":
                 {
@@ -162,8 +170,12 @@
                       {
                         "satz":
                           {
-                            "de": "Auch Probe B wird ganz eingedampft: Ein weißer Rest bleibt im Glas. Probe A wurde ebenso eingedampft, dort blieb nichts.",
-                            "en": "Sample B is boiled dry as well: a white residue is left in the beaker. Sample A was boiled dry the same way and left nothing.",
+                            "de":
+                              "Auch Probe B wird ganz eingedampft: Ein weißer Rest bleibt im Glas. Probe A wurde ebenso eingedampft, dort blieb
+                              nichts.",
+                            "en":
+                              "Sample B is boiled dry as well: a white residue is left in the beaker. Sample A was boiled dry the same way and
+                              left nothing.",
                           },
                         "inhalt":
                           {
@@ -192,8 +204,12 @@
                 },
               "nojs":
                 {
-                  "de": "Probe A siedet bei 100 °C, die Temperatur bleibt gleich, nichts bleibt zurück. Probe B siedet bei 102 °C, später 104 °C, ein weißer Rest bleibt.",
-                  "en": "Sample A boils at 100 °C, the temperature stays the same, nothing is left. Sample B boils at 102 °C, later 104 °C, a white residue is left.",
+                  "de":
+                    "Probe A siedet bei 100 °C, die Temperatur bleibt gleich, nichts bleibt zurück. Probe B siedet bei 102 °C, später
+                    104 °C, ein weißer Rest bleibt.",
+                  "en":
+                    "Sample A boils at 100 °C, the temperature stays the same, nothing is left. Sample B boils at 102 °C, later 104
+                    °C, a white residue is left.",
                 },
             },
             {
@@ -205,8 +221,12 @@
                     "type": "text",
                     "text":
                       {
-                        "de": "Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Beim Eindampfen kann es spritzen. Heißes Wasser und heißer Dampf verbrühen die Haut. Baue den Versuch nicht zu Hause nach.",
-                        "en": "Heat things only in class with your teacher and wear safety goggles. Liquid can spit while boiling down. Hot water and hot steam scald the skin. Do not repeat the experiment at home.",
+                        "de":
+                          "Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Beim Eindampfen kann es spritzen. Heißes
+                          Wasser und heißer Dampf verbrühen die Haut. Baue den Versuch nicht zu Hause nach.",
+                        "en":
+                          "Heat things only in class with your teacher and wear safety goggles. Liquid can spit while boiling down. Hot
+                          water and hot steam scald the skin. Do not repeat the experiment at home.",
                       },
                   },
                 ],
@@ -247,8 +267,12 @@
               "type": "text",
               "text":
                 {
-                  "de": "Probe A ist destilliertes Wasser, Probe B Salzwasser. Beim Salzwasser verdampft nur das Wasser. Das Salz bleibt zurück, deshalb wird die Lösung immer salziger. Je salziger sie ist, desto höher siedet sie.",
-                  "en": "Sample A is distilled water, sample B salt water. In salt water only the water evaporates. The salt stays behind, so the solution gets saltier. The saltier it is, the higher it boils.",
+                  "de":
+                    "Probe A ist destilliertes Wasser, Probe B Salzwasser. Beim Salzwasser verdampft nur das Wasser. Das Salz bleibt
+                    zurück, deshalb wird die Lösung immer salziger. Je salziger sie ist, desto höher siedet sie.",
+                  "en":
+                    "Sample A is distilled water, sample B salt water. In salt water only the water evaporates. The salt stays behind,
+                    so the solution gets saltier and saltier. The saltier it is, the higher it boils.",
                 },
             },
             {
@@ -256,8 +280,12 @@
               "term": { "de": "Reinstoff", "en": "Pure substance" },
               "explanation":
                 {
-                  "de": "Ein Reinstoff besteht nur aus einem Stoff. Er hat feste Eigenschaften, zum Beispiel eine gleichbleibende Siedetemperatur.",
-                  "en": "A pure substance consists of one substance only. It has fixed properties, for example a constant boiling temperature.",
+                  "de":
+                    "Ein Reinstoff besteht nur aus einem Stoff. Er hat feste Eigenschaften, zum Beispiel eine gleichbleibende
+                    Siedetemperatur.",
+                  "en":
+                    "A pure substance consists of one substance only. It has fixed properties, for example a constant boiling
+                    temperature.",
                 },
             },
             {
@@ -265,7 +293,9 @@
               "term": { "de": "Gemisch", "en": "Mixture" },
               "explanation":
                 {
-                  "de": "Ein Gemisch besteht aus mehreren Stoffen. Seine Eigenschaften hängen davon ab, wie viel von jedem Stoff darin ist.",
+                  "de":
+                    "Ein Gemisch besteht aus mehreren Stoffen. Seine Eigenschaften hängen davon ab, wie viel von jedem Stoff darin
+                    ist.",
                   "en": "A mixture consists of several substances. Its properties depend on how much of each one it contains.",
                 },
             },
@@ -273,8 +303,12 @@
               "type": "text",
               "text":
                 {
-                  "de": "**Die Siedetemperatur** ist die Temperatur, bei der eine Flüssigkeit siedet. Bei destilliertem Wasser sind es 100 °C (in Meereshöhe).",
-                  "en": "The **boiling temperature** is the temperature at which a liquid boils. For distilled water it is 100 °C (at sea level).",
+                  "de":
+                    "**Die Siedetemperatur** ist die Temperatur, bei der eine Flüssigkeit siedet. Bei destilliertem Wasser sind es 100
+                    °C (in Meereshöhe).",
+                  "en":
+                    "The **boiling temperature** is the temperature at which a liquid boils. For distilled water it is 100 °C (at sea
+                    level).",
                 },
             },
             {
@@ -305,8 +339,16 @@
               "type": "text",
               "text":
                 {
-                  "de": "Milch sieht überall gleich weiß aus. Unter dem Mikroskop siehst du aber Fetttröpfchen im Wasser: Milch ist ein Gemisch. **Luft** ist ein Gemisch aus Gasen, vor allem Stickstoff und Sauerstoff. **Granit** zeigt seine Körnchen schon mit bloßem Auge. Und Brennspiritus enthält neben Ethanol auch Wasser und weitere Stoffe: Er ist nie ein Reinstoff.",
-                  "en": "Milk looks white everywhere. Under the microscope you see fat droplets in water: milk is a mixture. **Air** is a mixture of gases, mainly nitrogen and oxygen. **Granite** shows its grains to the naked eye. And methylated spirit contains water and other substances besides ethanol: it is never a pure substance.",
+                  "de":
+                    "Milch sieht überall gleich weiß aus. Unter dem Mikroskop siehst du aber Fetttröpfchen im Wasser: Milch ist ein
+                    Gemisch. **Luft** ist ein Gemisch aus Gasen, vor allem Stickstoff und Sauerstoff. **Granit**
+                    zeigt seine Körnchen schon mit bloßem Auge. Und Brennspiritus enthält neben Ethanol auch Wasser
+                    und weitere Stoffe: Er ist nie ein Reinstoff.",
+                  "en":
+                    "Milk looks white everywhere. Under the microscope you see fat droplets in water: milk is a mixture. **Air** is a
+                    mixture of gases, mainly nitrogen and oxygen. **Granite** shows its grains to the naked eye. And
+                    methylated spirit contains water and other substances besides ethanol: it is never a pure
+                    substance.",
                 },
             },
             {
@@ -379,85 +421,143 @@
                 },
             },
             {
-              "type": "true-false",
-              "id": "salzwasser-reinstoff",
-              "text":
+              type: single-choice,
+              id: salzwasser-reinstoff,
+              text:
                 {
-                  "de": "Salzwasser ist ein Reinstoff, weil es klar ist und überall gleich aussieht.",
-                  "en": "Salt water is a pure substance because it is clear and looks the same everywhere.",
+                  de: Salzwasser ist klar und sieht überall gleich aus. Ist es ein Reinstoff?,
+                  en: Salt water is clear and looks the same everywhere. Is it a pure substance?,
                 },
-              "answer": false,
-              "explanation":
+              options:
+                [
+                  {
+                    text:
+                      {
+                        de: "Ja, denn man kann das Salz darin nicht sehen.",
+                        en: "Yes, because you cannot see the salt in it.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Unsichtbar heißt nicht weg. Was blieb von Probe B?,
+                        en: Invisible does not mean gone. What was left of sample B?,
+                      },
+                  },
+                  {
+                    text: { de: "Nein, Eindampfen lässt Salz zurück.", en: "No, boiling down leaves salt behind." },
+                    correct: true,
+                    info: { de: Wasser und Salz sind zwei Stoffe., en: Water and salt are two substances. },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Ja, denn es sieht an jeder Stelle gleich aus.",
+                        en: "Yes, because it looks the same at every spot.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: "Gleiches Aussehen sagt nicht, wie viele Stoffe darin sind.",
+                        en: Looking the same does not tell how many substances are in it.,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Nein, denn jede Flüssigkeit ist ein Gemisch.",
+                        en: "No, because every liquid is a mixture.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Destilliertes Wasser ist flüssig und ein Reinstoff.,
+                        en: Distilled water is liquid and a pure substance.,
+                      },
+                  },
+                ],
+              explanation:
                 {
-                  "de": "Sieh dir an, was beim Eindampfen von Probe B übrig blieb.",
-                  "en": "Look at what was left when sample B was boiled dry.",
+                  de: "Entscheidend ist, wie viele Stoffe darin sind, nicht wie es aussieht.",
+                  en: "What counts is how many substances are in it, not how it looks.",
                 },
             },
             {
-              "type": "single-choice",
-              "id": "siedeverlauf-deuten",
-              "text":
+              type: single-choice,
+              id: siedeverlauf-deuten,
+              text:
                 {
-                  "de": "Die Kurven zeigen, wie sich die Temperatur beim Erhitzen ändert. Welche Kurve passt zu einem Gemisch?",
-                  "en": "The curves show how the temperature changes on heating. Which curve fits a mixture?",
+                  de: "Die Kurven zeigen, wie sich die Temperatur beim Erhitzen ändert. Welche Kurve passt zu einem Gemisch?",
+                  en: The curves show how the temperature changes on heating. Which curve fits a mixture?,
                 },
-              "options":
+              options:
                 [
                   {
-                    "text": { "de": "Kurve 1, weil sie flach wird", "en": "Curve 1, because it levels off" },
-                    "correct": false,
-                    "info":
+                    text:
                       {
-                        "de": "Eine gleichbleibende Temperatur beim Sieden zeigt destilliertes Wasser.",
-                        "en": "A constant temperature while boiling is what distilled water shows.",
+                        de: "Kurve 1, weil sie beim Sieden flach wird",
+                        en: "Curve 1, because it levels off while boiling",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Eine gleichbleibende Temperatur beim Sieden zeigt destilliertes Wasser.,
+                        en: A constant temperature while boiling is what distilled water shows.,
                       },
                   },
                   {
-                    "text":
+                    text:
                       {
-                        "de": "Kurve 2, weil sie beim Sieden weiter steigt",
-                        "en": "Curve 2, because it keeps rising while boiling",
+                        de: "Kurve 2, weil sie beim Sieden weiter steigt",
+                        en: "Curve 2, because it keeps rising while boiling",
                       },
-                    "correct": true,
-                    "info":
+                    correct: true,
+                    info:
                       {
-                        "de": "Die Lösung wird beim Sieden konzentrierter.",
-                        "en": "The solution gets more concentrated while boiling.",
+                        de: Die Lösung wird beim Sieden konzentrierter.,
+                        en: The solution gets more concentrated while boiling.,
                       },
                   },
                   {
-                    "text": { "de": "Beide, weil beide am Anfang steigen", "en": "Both, because both rise at first" },
-                    "correct": false,
-                    "info":
+                    text:
                       {
-                        "de": "Vor dem Sieden steigen beide. Entscheidend ist danach.",
-                        "en": "Before boiling both rise. What matters comes after.",
+                        de: "Beide, weil beide zu Beginn gleich steigen",
+                        en: "Both, because both rise alike at first",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Vor dem Sieden steigen beide. Entscheidend ist danach.,
+                        en: Before boiling both rise. What matters comes after.,
                       },
                   },
                 ],
-              "material":
+              material:
                 [
                   {
-                    "type": "figure",
-                    "image": { "de": "images/ordnen-siedeverlauf-de.svg", "en": "images/ordnen-siedeverlauf-en.svg" },
-                    "alt":
+                    type: figure,
+                    image: { de: images/ordnen-siedeverlauf-de.svg, en: images/ordnen-siedeverlauf-en.svg },
+                    alt:
                       {
-                        "de": "Zwei Temperaturkurven: Kurve 1 steigt bis 100 Grad und bleibt dort. Kurve 2 steigt über 100 Grad und steigt danach langsam weiter.",
-                        "en": "Two temperature curves: curve 1 rises to 100 degrees and stays there. Curve 2 rises above 100 degrees and then keeps rising slowly.",
+                        de:
+                          "Zwei Temperaturkurven: Kurve 1 steigt bis 100 Grad und bleibt dort. Kurve 2 steigt über 100 Grad und steigt danach
+                          langsam weiter.",
+                        en:
+                          "Two temperature curves: curve 1 rises to 100 degrees and stays there. Curve 2 rises above 100 degrees and then
+                          keeps rising slowly.",
                       },
-                    "caption":
+                    caption:
                       {
-                        "de": "Temperatur beim Erhitzen. Ebene: Stoff.",
-                        "en": "Temperature on heating. Level: substance.",
+                        de: "Temperatur beim Erhitzen. Ebene: Stoff.",
+                        en: "Temperature on heating. Level: substance.",
                       },
-                    "source": { "de": "eigene Zeichnung", "en": "own drawing" },
-                    "licence": "CC0-1.0",
+                    source: { de: eigene Zeichnung, en: own drawing },
+                    licence: CC0-1.0,
                   },
                 ],
-              "explanation":
+              explanation:
                 {
-                  "de": "Schau auf den Teil der Kurve, in dem die Flüssigkeit siedet.",
-                  "en": "Look at the part of the curve where the liquid boils.",
+                  de: "Schau auf den Teil der Kurve, in dem die Flüssigkeit siedet.",
+                  en: Look at the part of the curve where the liquid boils.,
                 },
             },
             {
@@ -568,6 +668,7 @@
                   "en": "Mixture means more than one substance, visible or not.",
                 },
             },
+            { type: text, text: { de: Als Nächstes trennst du Gemische., en: Next you separate mixtures. } },
           ],
       },
     ],

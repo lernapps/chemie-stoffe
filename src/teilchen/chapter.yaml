@@ -9,3 +9,12 @@ pages:
   - teilchenmodell
   - aggregatzustaende-teilchen
   - modelle
+selfAssessment:
+  pages:
+    - exercises:
+        - /teilchen/teilchenmodell/#tinte-warum
+        - /teilchen/teilchenmodell/#salz-waage
+        - /teilchen/aggregatzustaende-teilchen/#beschlagen
+    - exercises:
+        - /teilchen/modelle/#stadtplan
+        - /teilchen/modelle/#neues-modell

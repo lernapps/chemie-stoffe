@@ -16,6 +16,10 @@ blocks:
     blocks:
       - type: text
         text:
+          de: "*Danach kannst du die drei Zustände und die sechs Übergänge benennen.*"
+          en: "*After this page you can name the three states and the six changes.*"
+      - type: text
+        text:
           de: Draußen liegt Eis auf der Pfütze. Du holst ein Stück herein und erhitzt es. Was wirst du sehen?
           en: There is ice on the puddle outside. You bring a piece in and heat it. What will you see?
       - type: single-choice
@@ -150,11 +154,11 @@ blocks:
           - type: text
             text:
               de:
-                Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Heißes Wasser und heißer Dampf verbrühen
-                die Haut. Baue den Versuch nicht zu Hause nach.
+                Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Heißes Wasser und heißer Dampf verbrühen die
+                Haut. Baue den Versuch nicht zu Hause nach.
               en:
-                Heat things only in class with your teacher and wear safety goggles. Hot water and hot steam scald the skin.
-                Do not repeat the experiment at home.
+                Heat things only in class with your teacher and wear safety goggles. Hot water and hot steam scald the skin. Do not
+                repeat the experiment at home.
   - type: section
     id: regel
     title:
@@ -174,15 +178,16 @@ blocks:
           en: "The form a substance is in right now: solid, liquid or gas."
       - type: text
         text:
-          de: "**Fest** behält seine Form. **Flüssig** fließt und nimmt die Form des Gefäßes an. **Gasförmig** füllt den
-            ganzen Raum, den es bekommt.
+          de:
+            "**Fest** behält seine Form. **Flüssig** fließt und nimmt die Form des Gefäßes an. **Gasförmig** füllt den ganzen
+            Raum, den es bekommt.
 
 
-            Die Blasen im siedenden Wasser sind **Wasserdampf**: gasförmiges Wasser. Er ist unsichtbar. Die weißen Schwaden
-            über dem Topf sind schon wieder winzige Wassertröpfchen."
+            Die Blasen im siedenden Wasser sind **Wasserdampf**: gasförmiges Wasser. Er ist unsichtbar. Die weißen
+            Schwaden über dem Topf sind schon wieder winzige Wassertröpfchen."
           en:
-            "**Solid** keeps its shape. **Liquid** flows and takes the shape of its container. **Gas** fills all the space
-            it gets.
+            "**Solid** keeps its shape. **Liquid** flows and takes the shape of its container. **Gas** fills all the space it
+            gets.
 
 
             The bubbles in boiling water are **water vapour**: water as a gas. It is invisible. The white clouds above a
@@ -237,9 +242,7 @@ blocks:
           de: Verdunsten
           en: Evaporating
         explanation:
-          de:
-            Verdampfen nur an der Oberfläche, ohne Blasen. Das geht auch, wenn die Flüssigkeit viel kälter ist als beim
-            Sieden.
+          de: Verdampfen nur an der Oberfläche, ohne Blasen. Das geht auch, wenn die Flüssigkeit viel kälter ist als beim Sieden.
           en: Vaporising only at the surface, without bubbles. This also happens when the liquid is much colder than at boiling.
   - type: section
     id: beispiel
@@ -251,14 +254,16 @@ blocks:
         text:
           de:
             "**Trockeneis** ist festes Kohlenstoffdioxid. Es liegt offen auf einem Teller und wird kleiner, aber es entsteht
-            keine Pfütze: Es **sublimiert**. Fass Trockeneis nie mit bloßen Händen an: Es verursacht Erfrierungen. Auch der umgekehrte Weg kommt vor: In kalten Nächten wächst **Reif** direkt
-            aus dem Wasserdampf der Luft. Das ist **Resublimieren**.
+            keine Pfütze: Es **sublimiert**. Fass Trockeneis nie mit bloßen Händen an: Es verursacht Erfrierungen. Auch
+            der umgekehrte Weg kommt vor: In kalten Nächten wächst **Reif** direkt aus dem Wasserdampf der Luft. Das ist
+            **Resublimieren**.
 
 
-            Und der Deckel auf dem Kochtopf? Heißer Dampf trifft auf das kühlere Metall und wird dort zu Tropfen: Er **kondensiert**."
-          en:
-            "**Dry ice** is solid carbon dioxide. It lies open on a plate and gets smaller, but no puddle forms: it **sublimes**. Never touch dry ice with bare hands: it causes frostbite.
-            The reverse happens too: on cold nights **frost** grows straight from the water vapour in the air. That is **deposition**.
+            Und der Deckel auf dem Kochtopf? Heißer Dampf trifft auf das kühlere Metall und wird dort zu Tropfen: Er
+            **kondensiert**."
+          en: "**Dry ice** is solid carbon dioxide. It lies open on a plate and gets smaller, but no puddle forms: it
+            **sublimes**. Never touch dry ice with bare hands: it causes frostbite. The reverse happens too: on cold
+            nights **frost** grows straight from the water vapour in the air. That is **deposition**.
 
 
             And the lid on a pot? Hot vapour meets the cooler metal and turns into drops there: it **condenses**."
@@ -418,6 +423,14 @@ blocks:
             message:
               de: Das ist die Gegenrichtung. Welcher Zustand ist vorher da und welcher nachher?
               en: That is the reverse direction. Which state comes before and which after?
+          - value: u.start
+            message:
+              de: Der Zustand vorher passt, der Zustand nachher nicht. Was ist am Ende da?
+              en: The state before fits, the state after does not. What is there at the end?
+          - value: u.ende
+            message:
+              de: Der Zustand nachher passt, der Zustand vorher nicht. Was war am Anfang da?
+              en: The state after fits, the state before does not. What was there at the start?
         hint:
           de: Schreib „vorher → nachher“ auf und suche die Zeile in der Tabelle der sechs Übergänge.
           en: Write down “before → after” and find the row in the table of the six changes.
@@ -452,3 +465,7 @@ blocks:
         hint:
           de: Schreib zu jedem Ereignis „vorher → nachher“ auf und suche den Namen in der Tabelle.
           en: Write “before → after” for each event and look up the name in the table.
+      - type: text
+        text:
+          de: Als Nächstes misst du, bei welcher Temperatur ein Stoff schmilzt und siedet.
+          en: Next you measure at which temperature a substance melts and boils.

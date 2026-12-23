@@ -16,6 +16,14 @@
         "blocks":
           [
             {
+              type: text,
+              text:
+                {
+                  de: "*Danach kannst du Gemische, Verbindungen und Elemente an Beobachtungen unterscheiden.*",
+                  en: "*After this page you can tell mixtures, compounds and elements apart from observations.*",
+                },
+            },
+            {
               "type": "text",
               "text":
                 {
@@ -134,8 +142,14 @@
               "type": "text",
               "text":
                 {
-                  "de": "Im echten Versuch bilden sich außerdem Wassertropfen oben am kalten Glas. Das Bild zeigt sie nicht. Aus **einem** Stoff sind also **zwei** neue entstanden: **Kohlenstoff** (schwarz) und **Wasser**. Zucker ist zerlegbar.",
-                  "en": "In the real experiment, drops of water also form at the cool top of the glass. The picture does not show them. So **one** substance has become **two** new ones: **carbon** (black) and **water**. Sugar can be split.",
+                  "de":
+                    "Im echten Versuch bilden sich außerdem Wassertropfen oben am kalten Glas. Das Bild zeigt sie nicht. Aus **einem**
+                    Stoff sind also **zwei** neue entstanden: **Kohlenstoff** (schwarz) und **Wasser**. Zucker ist
+                    zerlegbar.",
+                  "en":
+                    "In the real experiment, drops of water also form at the cool top of the glass. The picture does not show them. So
+                    **one** substance has become **two** new ones: **carbon** (black) and **water**. Sugar can be
+                    split.",
                 },
             },
             {
@@ -147,8 +161,12 @@
                     "type": "text",
                     "text":
                       {
-                        "de": "Diesen Versuch machst du nur im Unterricht mit deiner Lehrkraft, mit Schutzbrille. Geschmolzener Zucker ist sehr heiß und haftet an der Haut.",
-                        "en": "Do this experiment only in class with your teacher, wearing safety goggles. Melted sugar is very hot and sticks to skin.",
+                        "de":
+                          "Diesen Versuch machst du nur im Unterricht mit deiner Lehrkraft, mit Schutzbrille. Geschmolzener Zucker ist sehr
+                          heiß und haftet an der Haut.",
+                        "en":
+                          "Do this experiment only in class with your teacher, wearing safety goggles. Melted sugar is very hot and sticks
+                          to skin.",
                       },
                   },
                 ],
@@ -166,8 +184,12 @@
               "term": { "de": "Verbindung", "en": "Compound" },
               "explanation":
                 {
-                  "de": "Ein Reinstoff, der sich durch chemische Verfahren in andere Stoffe zerlegen lässt. Beispiele: Wasser, Zucker, Kochsalz.",
-                  "en": "A pure substance that can be split into other substances by chemical methods. Examples: water, sugar, table salt.",
+                  "de":
+                    "Ein Reinstoff, der sich durch chemische Verfahren in andere Stoffe zerlegen lässt. Beispiele: Wasser, Zucker,
+                    Kochsalz.",
+                  "en":
+                    "A pure substance that can be split into other substances by chemical methods. Examples: water, sugar, table
+                    salt.",
                 },
             },
             {
@@ -175,8 +197,12 @@
               "term": { "de": "Element", "en": "Element" },
               "explanation":
                 {
-                  "de": "Ein Reinstoff, der sich durch chemische Verfahren nicht weiter zerlegen lässt. Beispiele: Sauerstoff, Wasserstoff, Kohlenstoff, Kupfer, Eisen.",
-                  "en": "A pure substance that cannot be split further by chemical methods. Examples: oxygen, hydrogen, carbon, copper, iron.",
+                  "de":
+                    "Ein Reinstoff, der sich durch chemische Verfahren nicht weiter zerlegen lässt. Beispiele: Sauerstoff,
+                    Wasserstoff, Kohlenstoff, Kupfer, Eisen.",
+                  "en":
+                    "A pure substance that cannot be split further by chemical methods. Examples: oxygen, hydrogen, carbon, copper,
+                    iron.",
                 },
             },
             {
@@ -184,8 +210,12 @@
               "image": { "de": "images/ordnen-leiter-2-de.svg", "en": "images/ordnen-leiter-2-en.svg" },
               "alt":
                 {
-                  "de": "Ordnungsleiter: Stoff, darunter Reinstoff und Gemisch. Unter Reinstoff: Element (nicht zerlegbar) und Verbindung (zerlegbar).",
-                  "en": "Order ladder: substance, below it pure substance and mixture. Below pure substance: element (cannot be split) and compound (can be split).",
+                  "de":
+                    "Ordnungsleiter: Stoff, darunter Reinstoff und Gemisch. Unter Reinstoff: Element (nicht zerlegbar) und Verbindung
+                    (zerlegbar).",
+                  "en":
+                    "Order ladder: substance, below it pure substance and mixture. Below pure substance: element (cannot be split) and
+                    compound (can be split).",
                 },
               "caption":
                 {
@@ -199,8 +229,8 @@
               "type": "text",
               "text":
                 {
-                  "de": "Filtrieren, Eindampfen und Destillieren trennen nur **Gemische**. Zum Zerlegen einer Verbindung braucht es ein **chemisches** Verfahren, etwa starkes Erhitzen oder elektrischen Strom. Dabei entstehen neue Stoffe mit neuen Eigenschaften.",
-                  "en": "Filtering, boiling down and distilling only separate **mixtures**. To split a compound you need a **chemical** method, such as strong heating or electric current. New substances with new properties are formed.",
+                  "de": "Filtrieren, Eindampfen und Destillieren trennen nur **Gemische**. Die Stoffe darin bleiben dabei, wie sie waren.",
+                  "en": "Filtering, boiling down and distilling only separate **mixtures**. The substances in them stay what they were.",
                 },
             },
           ],
@@ -212,71 +242,141 @@
         "blocks":
           [
             {
-              "type": "single-choice",
-              "id": "vermuten-wasser",
-              "text":
+              type: single-choice,
+              id: vermuten-wasser,
+              text:
                 {
-                  "de": "Vermute zuerst: Du leitest Strom durch Wasser. Was entsteht?",
-                  "en": "Guess first: you pass current through water. What is formed?",
+                  de: "Vermute zuerst: Du leitest Strom durch Wasser. Was entsteht?",
+                  en: "Guess first: you pass current through water. What is formed?",
                 },
-              "options":
+              options:
                 [
                   {
-                    "text": { "de": "Nur Wasserdampf", "en": "Only water vapour" },
-                    "correct": false,
-                    "info":
+                    text: { de: "Nur ein Gas: Wasserdampf", en: "Only one gas: water vapour" },
+                    correct: false,
+                    info:
                       {
-                        "de": "Idee: „Strom heizt nur.“ Das Bild darunter prüft das.",
-                        "en": "Idea: “current only heats”. The picture below tests it.",
+                        de: "Idee: „Strom heizt nur.“ Schritt 3 prüft das.",
+                        en: "Idea: “current only heats”. Step 3 tests it.",
                       },
                   },
                   {
-                    "text": { "de": "Zwei verschiedene Gase", "en": "Two different gases" },
-                    "correct": true,
-                    "info": { "de": "Das Bild darunter zeigt es.", "en": "The picture below shows it." },
+                    text: { de: Zwei verschiedene Gase, en: Two different gases },
+                    correct: true,
+                    info:
+                      {
+                        de: "Schritt 3 zeigt die Mengen, die Proben darunter die Gase.",
+                        en: "Step 3 shows the amounts, the tests below the gases.",
+                      },
                   },
                   {
-                    "text": { "de": "Luft, die vorher im Wasser war", "en": "Air that was in the water before" },
-                    "correct": false,
-                    "info":
+                    text: { de: "Nur ein Gas: Luft aus Wasser", en: "Only one gas: air from the water" },
+                    correct: false,
+                    info:
                       {
-                        "de": "Idee: „Blasen sind Luft.“ Die Gasproben prüfen das.",
-                        "en": "Idea: “bubbles are air”. The gas tests check it.",
+                        de: "Idee: „Blasen sind Luft.“ Die Gasproben prüfen das.",
+                        en: "Idea: “bubbles are air”. The gas tests check it.",
                       },
                   },
                 ],
-              "explanation": { "de": "Der Versuch zeigt, was stimmt.", "en": "The experiment shows what is right." },
+              explanation: { de: "Der Versuch zeigt, was stimmt.", en: The experiment shows what is right. },
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "Deine Lehrkraft leitet Gleichstrom durch Wasser, dem ein Stoff zugesetzt ist, damit es gut leitet.",
-                  "en": "Your teacher passes direct current through water with an added substance so that it conducts well.",
+                  "de":
+                    "Deine Lehrkraft leitet **Gleichstrom** durch Wasser, also Strom, der immer in dieselbe Richtung fließt, wie aus
+                    einer Batterie. Dem Wasser ist ein Stoff zugesetzt, damit es gut leitet. Oben in zwei Rohren
+                    wird gesammelt, was entsteht.",
+                  "en":
+                    "Your teacher passes **direct current** through water, that is, current that always flows the same way, as from a
+                    battery. A substance is added to the water so that it conducts well. Two tubes collect at the
+                    top whatever forms.",
                 },
             },
             {
-              "type": "figure",
-              "image": { "de": "images/ordnen-wasserzerlegung-de.svg", "en": "images/ordnen-wasserzerlegung-en.svg" },
-              "alt":
+              type: vue-component,
+              component: VersuchAnzeige,
+              props:
                 {
-                  "de": "Zwei Rohre in Wasser, an eine Stromquelle angeschlossen. In beiden steigen Blasen auf. In Rohr A sammelt sich doppelt so viel Gas wie in Rohr B.",
-                  "en": "Two tubes in water, connected to a power source. Bubbles rise in both. Tube A collects twice as much gas as tube B.",
+                  gefaess: becherglas,
+                  geraete: [elektrolyse],
+                  sicherheit: [schutzbrille],
+                  schritte:
+                    [
+                      {
+                        satz:
+                          {
+                            de: Zwei Rohre A und B stehen voll Wasser im Becherglas. Der Strom ist aus.,
+                            en: Two tubes A and B stand full of water in the beaker. The current is off.,
+                          },
+                        inhalt: { fluessig: 0.8, farbe: wasser, rohre: 0 },
+                        stand: { strom: false },
+                      },
+                      {
+                        satz:
+                          {
+                            de: Der Strom ist an. In beiden Rohren steigen Blasen auf.,
+                            en: The current is on. Bubbles rise in both tubes.,
+                          },
+                        inhalt: { fluessig: 0.8, farbe: wasser, rohre: 0.35, blasen: true },
+                        stand: { strom: true },
+                      },
+                      {
+                        satz:
+                          {
+                            de: "Oben sammelt sich Gas: in Rohr A doppelt so viel wie in Rohr B.",
+                            en: "Gas collects at the top: twice as much in tube A as in tube B.",
+                          },
+                        inhalt: { fluessig: 0.8, farbe: wasser, rohre: 0.8, blasen: true },
+                        stand: { strom: true },
+                      },
+                    ],
+                  texte:
+                    {
+                      bild:
+                        {
+                          de: "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                          en: Set-up of the experiment. The sentence below says what you see.,
+                        },
+                      ebene: { de: Stoff, en: Substance },
+                      schritt: { de: "Schritt {n} von {m}:", en: "Step {n} of {m}:" },
+                      zurueck: { de: Zurück, en: Back },
+                      weiter: { de: Nächster Schritt, en: Next step },
+                      sicherheit: { schutzbrille: { de: Schutzbrille tragen, en: Wear safety goggles } },
+                      stromAn: { de: Strom an, en: Current on },
+                      stromAus: { de: Strom aus, en: Current off },
+                    },
                 },
-              "caption":
+              nojs:
                 {
-                  "de": "Zerlegung von Wasser. In A sammelt sich Wasserstoff, in B Sauerstoff, halb so viel. Ebene: Stoff.",
-                  "en": "Splitting water. Hydrogen collects in A, oxygen in B, half as much. Level: substance.",
+                  de: "Zwei Rohre stehen in Wasser. Fließt Gleichstrom, sammelt sich in Rohr A doppelt so viel Gas wie in Rohr B.",
+                  en: "Two tubes stand in water. With direct current flowing, tube A collects twice as much gas as tube B.",
                 },
-              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
-              "licence": "CC0-1.0",
             },
             {
               "type": "text",
               "text":
                 {
-                  "de": "Die **Knallgasprobe** macht Wasserstoff kenntlich (er verbrennt mit „Plopp“), die **Glimmspanprobe** Sauerstoff (der Span flammt auf). Wasser ist also eine Verbindung. Wasserstoff und Sauerstoff sind Elemente.",
-                  "en": "The **squeaky pop test** shows hydrogen (it burns with a “pop”), the **glowing splint test** oxygen (the splint bursts into flame). So water is a compound. Hydrogen and oxygen are elements.",
+                  "de":
+                    "Dann kommen die Gasproben: Das Gas aus Rohr A verbrennt bei der **Knallgasprobe** mit „Plopp“, es ist
+                    **Wasserstoff**. Im Gas aus Rohr B flammt der Glimmspan auf (**Glimmspanprobe**), es ist
+                    **Sauerstoff**. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine
+                    Verbindung. Wasserstoff und Sauerstoff sind Elemente.
+
+
+                    Zum Zerlegen einer Verbindung braucht es also ein **chemisches** Verfahren, etwa elektrischen
+                    Strom oder starkes Erhitzen. Dabei entstehen neue Stoffe mit neuen Eigenschaften.",
+                  "en":
+                    "Then come the gas tests: the gas from tube A burns with a “pop” in the **squeaky pop test**, it is **hydrogen**.
+                    In the gas from tube B a glowing splint flares up (**glowing splint test**), it is **oxygen**.
+                    So from **one** substance **two** new ones have formed: water is a compound. Hydrogen and oxygen
+                    are elements.
+
+
+                    So to split a compound you need a **chemical** method, such as electric current or strong
+                    heating. New substances with new properties are formed.",
                 },
             },
             {
@@ -288,8 +388,12 @@
                     "type": "text",
                     "text":
                       {
-                        "de": "Wasserstoff ist extrem entzündbar. Sauerstoff kann Brände auslösen oder verstärken. Diesen Versuch führt nur die Lehrkraft vor.",
-                        "en": "Hydrogen is extremely flammable. Oxygen may cause or intensify fire. Only the teacher carries out this experiment.",
+                        "de":
+                          "Wasserstoff ist extrem entzündbar. Sauerstoff kann Brände auslösen oder verstärken. Diesen Versuch führt nur die
+                          Lehrkraft vor.",
+                        "en":
+                          "Hydrogen is extremely flammable. Oxygen may cause or intensify fire. Only the teacher carries out this
+                          experiment.",
                       },
                   },
                 ],
@@ -303,31 +407,49 @@
         "blocks":
           [
             {
-              "type": "matching",
-              "id": "leiter-zuordnen",
-              "text":
+              type: matching,
+              id: leiter-zuordnen,
+              text:
                 {
-                  "de": "Wohin auf der Ordnungsleiter gehört jeder Stoff?",
-                  "en": "Where on the order ladder does each substance belong?",
+                  de: Wohin auf der Ordnungsleiter gehört jeder Stoff?,
+                  en: Where on the order ladder does each substance belong?,
                 },
-              "pairs":
+              pairs:
                 [
-                  { "left": { "de": "Salzwasser", "en": "Salt water" }, "right": { "de": "Gemisch", "en": "Mixture" } },
                   {
-                    "left": { "de": "Destilliertes Wasser", "en": "Distilled water" },
-                    "right": { "de": "Verbindung", "en": "Compound" },
+                    left:
+                      {
+                        de: "Messing: aus Kupfer und Zink zusammengeschmolzen",
+                        en: "Brass: copper and zinc melted together",
+                      },
+                    right: { de: Gemisch, en: Mixture },
                   },
-                  { "left": { "de": "Eisen", "en": "Iron" }, "right": { "de": "Element", "en": "Element" } },
+                  {
+                    left:
+                      {
+                        de: "Silberchlorid: wird im Licht zu Silber und Chlor",
+                        en: "Silver chloride: turns into silver and chlorine in light",
+                      },
+                    right: { de: Verbindung, en: Compound },
+                  },
+                  {
+                    left:
+                      {
+                        de: "Gold: Kein Verfahren macht daraus andere Stoffe",
+                        en: "Gold: no method makes other substances of it",
+                      },
+                    right: { de: Element, en: Element },
+                  },
                 ],
-              "hint":
+              hint:
                 {
-                  "de": "Frage zuerst: Ist es ein Stoff oder mehrere? Bei einem Stoff: Kann man ihn zerlegen?",
-                  "en": "First ask: is it one substance or several? If one: can it be split up?",
+                  de: "Frage zuerst: Ist es ein Stoff oder mehrere? Bei einem Stoff: Kann man ihn zerlegen?",
+                  en: "First ask: is it one substance or several? If one: can it be split up?",
                 },
-              "explanation":
+              explanation:
                 {
-                  "de": "Erst rein oder gemischt, dann zerlegbar oder nicht.",
-                  "en": "First pure or mixed, then splittable or not.",
+                  de: "Erst rein oder gemischt, dann zerlegbar oder nicht.",
+                  en: "First pure or mixed, then splittable or not.",
                 },
             },
             {
@@ -390,120 +512,274 @@
                 },
             },
             {
-              "type": "multiple-choice",
-              "id": "zerlegbar-waehlen",
-              "text":
+              type: single-choice,
+              id: verbindung-gemisch,
+              text:
                 {
-                  "de": "Welche Stoffe sind zerlegbar, also Verbindungen?",
-                  "en": "Which substances can be split, so are compounds?",
+                  de: Wasser lässt sich in Wasserstoff und Sauerstoff zerlegen. Ist Wasser deshalb ein Gemisch dieser zwei Gase?,
+                  en: Water can be split into hydrogen and oxygen. Is water therefore a mixture of these two gases?,
                 },
-              "options":
+              options:
                 [
                   {
-                    "text": { "de": "Kupfer", "en": "Copper" },
-                    "correct": false,
-                    "info": { "de": "Kupfer ist ein Element.", "en": "Copper is an element." },
-                  },
-                  {
-                    "text": { "de": "Wasser", "en": "Water" },
-                    "correct": true,
-                    "info": { "de": "Strom zerlegt es in zwei Gase.", "en": "Current splits it into two gases." },
-                  },
-                  {
-                    "text": { "de": "Kohlenstoff", "en": "Carbon" },
-                    "correct": false,
-                    "info":
+                    text:
                       {
-                        "de": "Er ist beim Zucker als Teil entstanden und ist ein Element.",
-                        "en": "It came out of sugar and is an element.",
+                        de: "Ja, denn darin stecken zwei verschiedene Gase.",
+                        en: "Yes, because two different gases are in it.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Dann müsste Wasser die Eigenschaften der Gase haben. Hat es sie?,
+                        en: Then water would need the properties of the gases. Does it have them?,
                       },
                   },
                   {
-                    "text": { "de": "Kochsalz", "en": "Table salt" },
-                    "correct": true,
-                    "info": { "de": "Es steht bei den Verbindungen.", "en": "It is listed among the compounds." },
-                  },
-                  {
-                    "text": { "de": "Sauerstoff", "en": "Oxygen" },
-                    "correct": false,
-                    "info":
+                    text:
                       {
-                        "de": "Er entsteht beim Zerlegen von Wasser und ist ein Element.",
-                        "en": "It forms when water is split and is an element.",
+                        de: "Nein, Wasser hat ganz andere Eigenschaften als sie.",
+                        en: "No, water has quite other properties than they do.",
+                      },
+                    correct: true,
+                    info:
+                      {
+                        de: In einem Gemisch behält jeder Stoff seine Eigenschaften.,
+                        en: In a mixture each substance keeps its properties.,
                       },
                   },
                   {
-                    "text": { "de": "Zucker", "en": "Sugar" },
-                    "correct": true,
-                    "info": { "de": "Beim Erhitzen entstehen zwei Stoffe.", "en": "Heating gives two substances." },
+                    text:
+                      {
+                        de: "Ja, denn mit Strom lassen sich die Gase trennen.",
+                        en: "Yes, because current can separate the gases.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: "Zerlegen ist kein Trennen: Die Gase waren vorher nicht da.",
+                        en: "Splitting is not separating: the gases were not there before.",
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Nein, denn Gase und Wasser mischen sich nie.",
+                        en: "No, because gases and water never mix.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Gase können sich in Wasser lösen. Vergleiche die Eigenschaften.,
+                        en: Gases can dissolve in water. Compare the properties.,
+                      },
                   },
                 ],
-              "hint":
+              links:
+                [
+                  {
+                    title: { de: Wasserelektrolyse (Wikipedia), en: "Water electrolysis (Wikipedia, German)" },
+                    url: https://de.wikipedia.org/wiki/Wasserelektrolyse,
+                  },
+                ],
+              explanation:
                 {
-                  "de": "Es fehlt noch eine Verbindung. Vergleiche mit den Beispielen bei den beiden Begriffen.",
-                  "en": "A compound is missing. Compare with the examples under the two terms.",
+                  de: "Gemische trennt man, Verbindungen zerlegt man.",
+                  en: "Mixtures are separated, compounds are split.",
                 },
-              "explanation":
-                { "de": "Nicht jeder Reinstoff ist zerlegbar.", "en": "Not every pure substance can be split." },
             },
             {
-              "type": "single-choice",
-              "id": "verbindung-gemisch",
-              "text":
+              type: multiple-choice,
+              id: zerlegbar-waehlen,
+              text:
                 {
-                  "de": "Wasser lässt sich in Wasserstoff und Sauerstoff zerlegen. Ist Wasser deshalb ein Gemisch dieser zwei Gase?",
-                  "en": "Water can be split into hydrogen and oxygen. Is water therefore a mixture of these two gases?",
+                  de: "Diese Stoffe kamen oben nicht vor. Welche Beobachtungen zeigen, dass der Stoff eine Verbindung ist?",
+                  en: These substances did not appear above. Which observations show that the substance is a compound?,
                 },
-              "options":
+              options:
                 [
                   {
-                    "text":
-                      { "de": "Ja, weil zwei Stoffe darin stecken.", "en": "Yes, because two substances are in it." },
-                    "correct": false,
-                    "info":
+                    text:
                       {
-                        "de": "In einem Gemisch behält jeder Stoff seine Eigenschaften. Wasser ist aber kein Gas.",
-                        "en": "In a mixture each substance keeps its properties. Water is no gas.",
+                        de: Gold bleibt beim Schmelzen und im Feuer stets dasselbe Gold.,
+                        en: Gold stays the same gold when melted and in a fire.,
+                      },
+                    correct: false,
+                    info: { de: Aus Gold entsteht kein anderer Stoff., en: No other substance forms from gold. },
+                  },
+                  {
+                    text:
+                      {
+                        de: Reiner Kalk wird beim Glühen zu einem neuen Pulver und einem Gas.,
+                        en: Pure chalk turns into a new powder and a gas when strongly heated.,
+                      },
+                    correct: true,
+                    info: { de: Aus einem Stoff entstehen zwei andere., en: From one substance two others form. },
+                  },
+                  {
+                    text:
+                      {
+                        de: Meerwasser lässt beim Eindampfen verschiedene Salze zurück.,
+                        en: Seawater leaves various salts behind when boiled down.,
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: "Eindampfen trennt, was schon gemischt war.",
+                        en: Boiling down separates what was already mixed.,
                       },
                   },
                   {
-                    "text":
+                    text:
                       {
-                        "de": "Ja, man könnte die Gase auch abfiltrieren.",
-                        "en": "Yes, the gases could be filtered out.",
+                        de: "Silberoxid, dunkel und pulvrig, wird beim Erhitzen zu Silber und Gas.",
+                        en: "Silver oxide, a dark powder, turns into silver and a gas when heated.",
                       },
-                    "correct": false,
-                    "info":
+                    correct: true,
+                    info:
                       {
-                        "de": "Ein Filter trennt nur ungelöste Körnchen, er zerlegt keine Verbindung.",
-                        "en": "A filter only separates undissolved grains, it splits no compound.",
+                        de: Neue Stoffe mit neuen Eigenschaften entstehen.,
+                        en: New substances with new properties form.,
                       },
                   },
                   {
-                    "text":
+                    text:
                       {
-                        "de": "Nein, Wasser ist ein neuer Stoff mit eigenen Eigenschaften.",
-                        "en": "No, water is a new substance with its own properties.",
+                        de: Eis schmilzt und wird beim Abkühlen wieder zu Eis.,
+                        en: Ice melts and turns into ice again on cooling.,
                       },
-                    "correct": true,
-                    "info":
+                    correct: false,
+                    info:
                       {
-                        "de": "Zum Zerlegen braucht es ein chemisches Verfahren, kein Trennen.",
-                        "en": "Splitting needs a chemical method, not mere separating.",
+                        de: "Nur der Zustand ändert sich, der Stoff bleibt.",
+                        en: "Only the state changes, the substance stays.",
                       },
                   },
                 ],
-              "links":
-                [
-                  {
-                    "title": { "de": "Wasserelektrolyse (Wikipedia)", "en": "Water electrolysis (Wikipedia, German)" },
-                    "url": "https://de.wikipedia.org/wiki/Wasserelektrolyse",
-                  },
-                ],
-              "explanation":
+              hint:
                 {
-                  "de": "Gemische trennt man, Verbindungen zerlegt man.",
-                  "en": "Mixtures are separated, compounds are split.",
+                  de: "Etwas fehlt. Suche Fälle, in denen aus einem Stoff andere Stoffe werden.",
+                  en: Something is missing. Look for cases where one substance becomes other substances.,
+                },
+              explanation:
+                {
+                  de: "Entstehen durch Hitze oder Strom aus einem Stoff neue Stoffe, war er eine Verbindung.",
+                  en: "If heat or current makes new substances from one, it was a compound.",
+                },
+            },
+            {
+              type: generated,
+              id: verbindung-finden,
+              practice:
+                { de: "Übe selbst, mit immer neuen Beobachtungen:", en: "Practise with new observations every time:" },
+              given: { s: { pick: 1, from: { data: ordnen-stoffe-unbekannt } } },
+              task:
+                {
+                  text:
+                    {
+                      de: "Vier unbekannte Stoffe, vier Beobachtungen. {{s.frage}}",
+                      en: "Four unknown substances, four observations. {{s.frage}}",
+                    },
+                },
+              answer: { value: s.r, compare: { choice: "[s.o1, s.o2, s.o3, s.o4]" } },
+              mistakes:
+                [
+                  { value: s.x1, message: { de: "{{s.m1}}", en: "{{s.m1}}" } },
+                  { value: s.x2, message: { de: "{{s.m2}}", en: "{{s.m2}}" } },
+                  { value: s.x3, message: { de: "{{s.m3}}", en: "{{s.m3}}" } },
+                ],
+              hint:
+                {
+                  de: "Frage bei jeder Beobachtung: Trennt sich etwas, das schon da war? Entsteht etwas Neues? Oder keins von beidem?",
+                  en: "For each observation ask: does something separate that was there already? Does something new form? Or neither?",
+                },
+              steps:
+                [
+                  {
+                    de: "Trennen ohne neue Stoffe zeigt ein Gemisch, neue Stoffe durch Hitze oder Strom zeigen eine Verbindung.",
+                    en: "Separating without new substances shows a mixture, new substances through heat or current show a compound.",
+                  },
+                  { de: "Passend ist: {{s.r}}", en: "The fitting one: {{s.r}}" },
+                ],
+            },
+            {
+              type: single-choice,
+              id: rotes-pulver,
+              text:
+                {
+                  de:
+                    "Ein rotes Pulver wird stark erhitzt. Es entstehen silbrige Tropfen und ein Gas, in dem ein Glimmspan aufflammt. Tom
+                    sagt: „Ich habe zwei Stoffe getrennt, das Pulver war ein Gemisch.“ Was stimmt?",
+                  en:
+                    "A red powder is strongly heated. Silvery drops and a gas form; a glowing splint flares up in the gas. Tom says: “I
+                    separated two substances, the powder was a mixture.” What is true?",
+                },
+              options:
+                [
+                  {
+                    text:
+                      {
+                        de: "Tom hat recht, denn Erhitzen trennt wie das Eindampfen.",
+                        en: "Tom is right, heating separates just like boiling down.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: "Beim Eindampfen bleiben die Stoffe, wie sie waren. Und hier?",
+                        en: In boiling down the substances stay as they were. And here?,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Das Pulver ist eine Verbindung: Neue Stoffe sind entstanden.",
+                        en: "The powder is a compound: new substances have formed.",
+                      },
+                    correct: true,
+                    info:
+                      {
+                        de: Tropfen und Gas haben andere Eigenschaften als das rote Pulver.,
+                        en: Drops and gas have other properties than the red powder.,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Tom hat recht, denn aus einem Reinstoff kommt nur ein Stoff.",
+                        en: "Tom is right, a pure substance gives only one substance.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Auch Wasser ist ein Reinstoff und wird zu zwei Gasen.,
+                        en: Water is a pure substance too and turns into two gases.,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Das Pulver ist ein Element: Es sieht überall gleich rot aus.",
+                        en: "The powder is an element: it looks the same red everywhere.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: "Aussehen zeigt nicht, ob man einen Stoff zerlegen kann.",
+                        en: Looks do not show whether a substance can be split.,
+                      },
+                  },
+                ],
+              explanation:
+                {
+                  de: "Frage nach den Eigenschaften: Sind die Produkte neu, oder waren sie vorher schon darin zu erkennen?",
+                  en: "Ask about properties: are the products new, or could they be recognised in it before?",
+                },
+            },
+            {
+              type: text,
+              text:
+                {
+                  de: "Im nächsten Kapitel schaust du, woraus Stoffe bestehen.",
+                  en: In the next chapter you look at what substances are made of.,
                 },
             },
           ],
