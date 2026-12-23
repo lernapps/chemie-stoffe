@@ -55,20 +55,25 @@ Leitfähigkeit, Glimmspan-, Kalkwasser- und Knallgasprobe.
 
 `inhalt` (alles optional): `fluessig` 0–1 (Füllhöhe), `farbe` (`farblos`, `wasser`, `blau`, `gelb`, `rot`, `violett`,
 `gruen`), `feststoff` (`weiss`, `grau`, `schwarz`, `braun`; liegt am Boden), `eis` (`viel`, `wenig`; nur Becherglas),
-`blasen`, `trueb`.
+`blasen`, `trueb`,
+`stueck: true` (Feststoff als ein Stück statt Pulver, die Stäbe liegen oben auf), `name` (Beschriftung der Probe unter
+dem Gefäß, de/en).
+
+Ergänzt am 2026-12-23, rückwärtskompatibel (alles optional): `lampe: "schwach"`, `lampeSchwach`, `quelle`, `stueck`,
+`name`. Wer die Komponente kopiert hat, übernimmt alle vier Dateien neu.
 
 | Gerät | `stand` | Wörter in `texte` |
 |---|---|---|
 | `brenner` | `brenner: true/false` | `brennerAn`, `brennerAus` |
 | `thermometer` | `thermometer: -10` (ganze °C; ohne Wert kein Thermometer) | `thermometer` (mit `{t}`) |
-| `leitfaehigkeit` | `lampe: true/false` | `lampeAn`, `lampeAus` |
+| `leitfaehigkeit` | `lampe: true/false/"schwach"` (blasse Lampe, zwei kurze Strahlen) | `lampeAn`, `lampeAus`, `lampeSchwach` (kurz, z. B. „Lampe schwach“: unter der Lampe ist wenig Platz); optional `quelle` (Schrift auf der Stromquelle, sonst „6 V ~“) |
 | `glimmspan` | `span: glimmt/flammt/aus`, `spanOben: true` (noch über dem Glas) | `spanGlimmt`, `spanFlammt`, `spanAus` |
 | `kalkwasser` | `gas: true/false`, Trübung über `inhalt.trueb` | `kalkwasser`, `gas`, `klar`, `trueb` |
 | `knallgas` | `knall: true/false` | `knall` |
 
 - Der Satz nennt nur, was man sieht (oder hört). Die Deutung steht auf der Seite.
 - Screenreader lesen Satz und Stand der Geräte (`aria-live`). Ein fehlendes Wort lässt das Gerät dort aus.
-- Sicherheit gilt für die Konzentration im Versuch: je Versuch mit GESTIS abgleichen, auch die Beispiele der Demo.
+- Sicherheit gilt für die Konzentration im Versuch: je Versuch mit Sicherheitsdatenblatt, ECHA oder RiSU belegen, auch die Beispiele der Demo.
 - Bedienung per Maus, Touch, Tab und Enter/Leertaste; Ziele ≥ 44 px. Blasen bewegen sich dreimal und stehen dann,
   bei `prefers-reduced-motion` gar nicht.
 - Braucht vom Explainer: `--page-text`, `--page-muted`, `--page-background`, `--page-surface`, `--page-border`,

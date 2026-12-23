@@ -2,6 +2,7 @@ import { expect, test } from "vite-plus/test";
 import {
   ablesungen,
   begrenzt,
+  lampenText,
   schrittText,
   SKALA_OBEN,
   SKALA_UNTEN,
@@ -90,4 +91,15 @@ test("a screen reader reads the gas from the delivery tube, in German and Englis
 
 test("every safety sign has paths", () => {
   for (const z of Object.values(zeichen)) expect(z.pfade.length).toBeGreaterThan(0);
+});
+
+test("a weak glow has its own word, and counts as on without one", () => {
+  expect(lampenText("schwach", { ...texte, lampeSchwach: "Lampe leuchtet schwach" })).toBe("Lampe leuchtet schwach");
+  expect(lampenText("schwach", texte)).toBe("Lampe an");
+  expect(lampenText(true, texte)).toBe("Lampe an");
+  expect(lampenText(undefined, texte)).toBe("Lampe aus");
+});
+
+test("a screen reader reads the label of the sample first", () => {
+  expect(ablesungen(["leitfaehigkeit"], schritt({}, { name: "Kochsalz" }), texte)).toEqual(["Kochsalz", "Lampe aus"]);
 });

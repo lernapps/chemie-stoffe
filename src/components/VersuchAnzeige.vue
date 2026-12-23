@@ -5,6 +5,7 @@ import { computed, ref } from "vue";
 import {
   ablesungen,
   begrenzt,
+  lampenText,
   schrittText,
   skalaY,
   skalenstriche,
@@ -29,11 +30,13 @@ const props = defineProps<{
       eis?: "viel" | "wenig";
       blasen?: boolean;
       trueb?: boolean;
+      stueck?: boolean;
+      name?: string;
     };
     stand: {
       thermometer?: number;
       brenner?: boolean;
-      lampe?: boolean;
+      lampe?: boolean | "schwach";
       span?: "glimmt" | "flammt" | "aus";
       spanOben?: boolean;
       gas?: boolean;
@@ -60,6 +63,8 @@ const props = defineProps<{
     brennerAus?: string;
     lampeAn?: string;
     lampeAus?: string;
+    lampeSchwach?: string;
+    quelle?: string;
     spanGlimmt?: string;
     spanFlammt?: string;
     spanAus?: string;
@@ -78,6 +83,10 @@ const schritt = computed(() => props.schritte[nummer.value]!);
 const inhalt = computed(() => schritt.value.inhalt);
 const stand = computed(() => schritt.value.stand);
 const hat = (g: Geraet): boolean => props.geraete.includes(g);
+const lampenKlasse = computed(() => ({
+  "v-an": stand.value.lampe === true,
+  "v-schwach": stand.value.lampe === "schwach",
+}));
 const gelesen = computed(() => ablesungen(props.geraete, schritt.value, props.texte));
 const skala = computed(() => props.skala ?? STANDARD_SKALA);
 
@@ -200,7 +209,17 @@ const eiswuerfel = computed(() => {
         <g v-if="inhalt.trueb" class="v-truebung">
           <circle v-for="(p, i) in punkte(36)" :key="i" :cx="p.x" :cy="p.y" r="1.6" />
         </g>
-        <path v-if="inhalt.feststoff" :d="bodenPfad" :fill="FESTSTOFFE[inhalt.feststoff]" class="v-fest" />
+        <rect
+          v-if="inhalt.feststoff && inhalt.stueck"
+          x="124"
+          :y="gefaessMasse.boden - 22"
+          width="72"
+          height="22"
+          rx="3"
+          :fill="FESTSTOFFE[inhalt.feststoff]"
+          class="v-fest"
+        />
+        <path v-else-if="inhalt.feststoff" :d="bodenPfad" :fill="FESTSTOFFE[inhalt.feststoff]" class="v-fest" />
         <rect
           v-for="(e, i) in eiswuerfel"
           :key="i"
@@ -246,17 +265,24 @@ const eiswuerfel = computed(() => {
       <!-- conductivity tester -->
       <g v-if="hat('leitfaehigkeit')">
         <path class="v-kabel" d="M148 130V44H292V70M172 130V64H248V118H292V110" />
-        <rect x="144" y="100" width="8" height="70" class="v-stab" />
-        <rect x="168" y="100" width="8" height="70" class="v-stab" />
+        <!-- on a piece the rods end on top of it -->
+        <rect x="144" y="100" width="8" :height="inhalt.stueck ? 58 : 70" class="v-stab" />
+        <rect x="168" y="100" width="8" :height="inhalt.stueck ? 58 : 70" class="v-stab" />
         <rect x="190" y="32" width="46" height="24" class="v-kasten" />
-        <text x="213" y="49" text-anchor="middle">6 V ~</text>
-        <circle cx="292" cy="90" r="20" class="v-lampe" :class="{ 'v-an': stand.lampe }" />
-        <path class="v-kreuz" :class="{ 'v-an': stand.lampe }" d="M278 76L306 104M306 76L278 104" />
-        <g v-if="stand.lampe" class="v-strahlen">
+        <text x="213" y="49" text-anchor="middle">{{ texte.quelle ?? "6 V ~" }}</text>
+        <circle cx="292" cy="90" r="20" class="v-lampe" :class="lampenKlasse" />
+        <path class="v-kreuz" :class="lampenKlasse" d="M278 76L306 104M306 76L278 104" />
+        <g v-if="stand.lampe === 'schwach'" class="v-strahlen">
+          <path d="M318 90h6M266 90h-6" />
+        </g>
+        <g v-else-if="stand.lampe" class="v-strahlen">
           <path d="M318 90h12M311 71l9-9M311 109l9 9M292 64V52M292 116v12M266 90h-10" />
         </g>
-        <text x="292" y="146" text-anchor="middle">{{ stand.lampe ? texte.lampeAn : texte.lampeAus }}</text>
+        <text x="292" y="146" text-anchor="middle">{{ lampenText(stand.lampe, texte) }}</text>
       </g>
+
+      <!-- label of the sample, between the legs of the tripod -->
+      <text v-if="inhalt.name" x="160" y="206" text-anchor="middle">{{ inhalt.name }}</text>
 
       <!-- glowing splint -->
       <g
@@ -457,6 +483,10 @@ const eiswuerfel = computed(() => {
 }
 .v-lampe.v-an {
   fill: #fde047;
+}
+.v-lampe.v-schwach {
+  fill: #fde047;
+  fill-opacity: 0.3;
 }
 .v-kreuz {
   stroke-width: 2;
