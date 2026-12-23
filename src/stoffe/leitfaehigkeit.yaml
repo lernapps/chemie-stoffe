@@ -433,8 +433,8 @@ blocks:
         blocks:
           - type: "text"
             text:
-              de: "Ein Ergebnis gilt nur für das, was wirklich im Glas ist. Frag dich bei jeder Messung: Berührt außer der Probe noch etwas die Stäbe?"
-              en: "A result only counts for what is really in the beaker. Ask yourself at every test: does anything besides the sample touch the rods?"
+              de: "Ein Ergebnis gilt nur für das, was wirklich im Glas ist. Schreib deshalb zu jeder Messung genau auf, was du geprüft hast."
+              en: "A result only counts for what is really in the beaker. So at every test, write down exactly what you tested."
       - type: "note"
         title:
           de: "Gefahr: Strom"
@@ -488,8 +488,8 @@ blocks:
               en: "“{{fest.name}}” neither dissolves nor conducts. What dissolves and conducts?"
           - value: "gemisch.name"
             message:
-              de: "„{{gemisch.name}}“: Zwei Dinge leiten nicht von selbst. Prüfe jedes einzeln."
-              en: "“{{gemisch.name}}”: two things do not conduct by themselves. Check each one."
+              de: "„{{gemisch.name}}“: Mischen macht nicht leitend. Prüfe beides einzeln."
+              en: "“{{gemisch.name}}”: mixing does not make things conduct. Check each one."
         hint:
           de: "Was löst sich? Was davon ist salzig?"
           en: "What dissolves? Which of it is salty?"
@@ -644,5 +644,5 @@ blocks:
           de: "Erst ausschließen, dann prüfen."
           en: "Rule out first, then test."
         hint:
-          de: "Was muss vor jedem Schritt ausgeschlossen sein?"
-          en: "What must be ruled out before each step?"
+          de: "So kann anderes die Lampe anschalten. Was muss vorher geklärt sein?"
+          en: "So something else could light the lamp. What must be settled first?"
