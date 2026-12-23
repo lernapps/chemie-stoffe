@@ -312,6 +312,48 @@ blocks:
               de: Verdunstung (Wikipedia)
               en: Evaporation (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Verdunstung
+      - type: single-choice
+        id: neuer-stoff
+        text:
+          de: "Wasser ist in einem Topf vollständig verdampft. Lea sagt: „Jetzt ist ein neuer Stoff entstanden.“ Was stimmt?"
+          en: "All the water in a pot has vaporised. Lea says: “Now a new substance has formed.” What is true?"
+        options:
+          - text:
+              de: "Lea hat recht: Der Dampf ist Luft."
+              en: "Lea is right: the vapour is air."
+            correct: false
+            info:
+              de: Die Dampfblasen sind gasförmiges Wasser, keine Luft.
+              en: The bubbles of vapour are water as a gas, not air.
+          - text:
+              de: Es ist weiter Wasser, nur in einem anderen Zustand.
+              en: It is still water, only in another state.
+            correct: true
+            info:
+              de: Kondensiert der Dampf, ist wieder flüssiges Wasser da.
+              en: If the vapour condenses, there is liquid water again.
+          - text:
+              de: "Lea hat recht: Gas kann nicht wieder Wasser werden."
+              en: "Lea is right: a gas can never become water again."
+            correct: false
+            info:
+              de: Die Tabelle nennt den Weg zurück von gasförmig zu flüssig.
+              en: The table names the way back from gas to liquid.
+          - text:
+              de: Es ist kein Stoff mehr, denn man sieht ihn nicht.
+              en: It is no substance any more, because you cannot see it.
+            correct: false
+            info:
+              de: "Unsichtbar heißt nicht weg: siehe Wasserdampf."
+              en: "Invisible does not mean gone: see water vapour."
+        explanation:
+          de: Bei einem Wechsel des Aggregatzustands bleibt der Stoff derselbe.
+          en: In a change of state the substance stays the same.
+        links:
+          - title:
+              de: Aggregatzustand (Wikipedia)
+              en: State of matter (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Aggregatzustand
       - type: matching
         id: uebergaenge-zuordnen
         text:
@@ -384,48 +426,6 @@ blocks:
             en: "Before: {{u.vorher}}. After: {{u.nachher}}."
           - de: Der Übergang heißt {{answer}}.
             en: The change is called {{answer}}.
-      - type: single-choice
-        id: neuer-stoff
-        text:
-          de: "Wasser ist in einem Topf vollständig verdampft. Lea sagt: „Jetzt ist ein neuer Stoff entstanden.“ Was stimmt?"
-          en: "All the water in a pot has vaporised. Lea says: “Now a new substance has formed.” What is true?"
-        options:
-          - text:
-              de: "Lea hat recht: Der Dampf ist Luft."
-              en: "Lea is right: the vapour is air."
-            correct: false
-            info:
-              de: Die Dampfblasen sind gasförmiges Wasser, keine Luft.
-              en: The bubbles of vapour are water as a gas, not air.
-          - text:
-              de: Es ist weiter Wasser, nur in einem anderen Zustand.
-              en: It is still water, only in another state.
-            correct: true
-            info:
-              de: Kondensiert der Dampf, ist wieder flüssiges Wasser da.
-              en: If the vapour condenses, there is liquid water again.
-          - text:
-              de: "Lea hat recht: Gas kann nicht wieder Wasser werden."
-              en: "Lea is right: a gas can never become water again."
-            correct: false
-            info:
-              de: Die Tabelle nennt den Weg zurück von gasförmig zu flüssig.
-              en: The table names the way back from gas to liquid.
-          - text:
-              de: Es ist kein Stoff mehr, denn man sieht ihn nicht.
-              en: It is no substance any more, because you cannot see it.
-            correct: false
-            info:
-              de: "Unsichtbar heißt nicht weg: siehe Wasserdampf."
-              en: "Invisible does not mean gone: see water vapour."
-        explanation:
-          de: Bei einem Wechsel des Aggregatzustands bleibt der Stoff derselbe.
-          en: In a change of state the substance stays the same.
-        links:
-          - title:
-              de: Aggregatzustand (Wikipedia)
-              en: State of matter (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Aggregatzustand
       - type: ordering
         id: kreislauf-ordnen
         text:

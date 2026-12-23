@@ -236,6 +236,26 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: ordering
+        id: orte-ordnen
+        text:
+          de: Ordne nach der Temperatur, bei der Wasser siedet. Beginne mit der niedrigsten.
+          en: Order by the temperature at which water boils. Start with the lowest.
+        items:
+          - de: Everest
+            en: Everest
+          - de: Zugspitze
+            en: Zugspitze
+          - de: Am Meer
+            en: By the sea
+          - de: Drucktopf
+            en: Pressure pot
+        explanation:
+          de: Je größer der Druck, desto höher die Siedetemperatur.
+          en: The higher the pressure, the higher the boiling temperature.
+        hint:
+          de: Überlege zuerst, wo der Druck am kleinsten und wo er am größten ist.
+          en: First think about where the pressure is smallest and where it is largest.
       - type: single-choice
         id: berg-kochen
         text:
@@ -319,26 +339,6 @@ blocks:
             en: "Find the substance with: melting temperature < {{f.t}} °C < boiling temperature."
           - de: Das ist {{answer}}.
             en: That is {{answer}}.
-      - type: ordering
-        id: orte-ordnen
-        text:
-          de: Ordne nach der Temperatur, bei der Wasser siedet. Beginne mit der niedrigsten.
-          en: Order by the temperature at which water boils. Start with the lowest.
-        items:
-          - de: Everest
-            en: Everest
-          - de: Zugspitze
-            en: Zugspitze
-          - de: Am Meer
-            en: By the sea
-          - de: Drucktopf
-            en: Pressure pot
-        explanation:
-          de: Je größer der Druck, desto höher die Siedetemperatur.
-          en: The higher the pressure, the higher the boiling temperature.
-        hint:
-          de: Überlege zuerst, wo der Druck am kleinsten und wo er am größten ist.
-          en: First think about where the pressure is smallest and where it is largest.
       - type: single-choice
         id: wasser-zugspitze
         text:

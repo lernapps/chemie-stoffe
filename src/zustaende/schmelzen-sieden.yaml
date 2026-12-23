@@ -474,6 +474,48 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: number
+        id: schmelzwert-ablesen
+        text:
+          de: Der unbekannte Stoff X wurde erwärmt. Bei welcher Temperatur schmilzt er?
+          en: The unknown substance X was heated. At what temperature does it melt?
+        material:
+          - type: figure
+            image:
+              de: images/zustaende-x-de.svg
+              en: images/zustaende-x-en.svg
+            alt:
+              de:
+                "Erwärmungskurve von Stoff X: Sie steigt von 20 °C bis 60 °C, bleibt waagerecht, steigt bis 140 °C und bleibt
+                wieder waagerecht."
+              en: "Heating curve of substance X: it rises from 20 °C to 60 °C, stays flat, rises to 140 °C and stays flat again."
+            caption:
+              de: Ebene Stoff. Messkurve von Stoff X.
+              en: Substance level. Curve of substance X.
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+        answer: 60
+        tolerance: 2
+        unit:
+          de: °C
+          en: °C
+        mistakes:
+          - answer: 140
+            message:
+              de: Das ist der zweite Haltepunkt. Welcher Übergang kommt beim Erwärmen zuerst?
+              en: That is the second plateau. Which change comes first when heating?
+          - answer: 20
+            message:
+              de: Dort beginnt die Messung. Suche das erste waagerechte Stück.
+              en: That is where the measuring starts. Look for the first flat part.
+        explanation:
+          de: Die Schmelztemperatur ist die Höhe des ersten Haltepunkts.
+          en: The melting temperature is the height of the first plateau.
+        hint:
+          de: Suche das erste waagerechte Stück und lies links die Temperatur ab.
+          en: Find the first flat part and read the temperature on the left.
       - type: single-choice
         id: plateau-deuten
         text:
@@ -519,48 +561,43 @@ blocks:
               de: Schmelzpunkt (Wikipedia)
               en: Melting point (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Schmelzpunkt
-      - type: number
-        id: schmelzwert-ablesen
+      - type: single-choice
+        id: sieden-steigt
         text:
-          de: Der unbekannte Stoff X wurde erwärmt. Bei welcher Temperatur schmilzt er?
-          en: The unknown substance X was heated. At what temperature does it melt?
-        material:
-          - type: figure
-            image:
-              de: images/zustaende-x-de.svg
-              en: images/zustaende-x-en.svg
-            alt:
-              de:
-                "Erwärmungskurve von Stoff X: Sie steigt von 20 °C bis 60 °C, bleibt waagerecht, steigt bis 140 °C und bleibt
-                wieder waagerecht."
-              en: "Heating curve of substance X: it rises from 20 °C to 60 °C, stays flat, rises to 140 °C and stays flat again."
-            caption:
-              de: Ebene Stoff. Messkurve von Stoff X.
-              en: Substance level. Curve of substance X.
-            source:
-              de: eigene Zeichnung
-              en: own drawing
-            licence: CC0-1.0
-        answer: 60
-        tolerance: 2
-        unit:
-          de: °C
-          en: °C
-        mistakes:
-          - answer: 140
-            message:
-              de: Das ist der zweite Haltepunkt. Welcher Übergang kommt beim Erwärmen zuerst?
-              en: That is the second plateau. Which change comes first when heating?
-          - answer: 20
-            message:
-              de: Dort beginnt die Messung. Suche das erste waagerechte Stück.
-              en: That is where the measuring starts. Look for the first flat part.
+          de: Die Kartoffeln kochen. Tom dreht den Herd ganz auf, obwohl das Wasser schon siedet. Was geschieht mit dem Wasser?
+          en:
+            The potatoes are boiling. Tom turns the stove to full although the water is already boiling. What happens to
+            the water?
+        options:
+          - text:
+              de: Es wird heißer als beim kleinen Feuer, deshalb gart alles schneller.
+              en: It gets hotter than on a low flame, so food cooks faster.
+            correct: false
+            info:
+              de: Auch nach langem Sieden zeigt das Thermometer denselben Wert.
+              en: Even after long boiling the thermometer shows the same value.
+          - text:
+              de: Es siedet heftiger und wird schneller weniger, aber nicht heißer.
+              en: It boils harder and runs low sooner, but gets no hotter.
+            correct: true
+            info:
+              de: Die zusätzliche Wärme geht in den Übergang.
+              en: The extra heat goes into the change of state.
+          - text:
+              de: Es bleibt gleich viel und wird nur ein wenig heißer.
+              en: The amount stays the same and it gets a little hotter.
+            correct: false
+            info:
+              de: Beim Sieden wird aus Wasser Dampf, die Menge sinkt.
+              en: When water boils it turns into vapour, so the amount goes down.
         explanation:
-          de: Die Schmelztemperatur ist die Höhe des ersten Haltepunkts.
-          en: The melting temperature is the height of the first plateau.
-        hint:
-          de: Suche das erste waagerechte Stück und lies links die Temperatur ab.
-          en: Find the first flat part and read the temperature on the left.
+          de: Am Haltepunkt bringt mehr Wärme den Übergang schneller voran.
+          en: At a plateau more heat only speeds up the change of state.
+        links:
+          - title:
+              de: Siedepunkt (Wikipedia)
+              en: Boiling point (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Siedepunkt
       - type: generated
         id: siedetemperatur-ordnen
         practice:
@@ -616,40 +653,3 @@ blocks:
             en:
               "Boiling temperature is the higher plateau: {{a.name}} {{a.siede}} °C, {{b.name}} {{b.siede}} °C, {{c.name}}
               {{c.siede}} °C."
-      - type: single-choice
-        id: sieden-steigt
-        text:
-          de: Die Kartoffeln kochen. Tom dreht den Herd ganz auf, obwohl das Wasser schon siedet. Was geschieht mit dem Wasser?
-          en:
-            The potatoes are boiling. Tom turns the stove to full although the water is already boiling. What happens to
-            the water?
-        options:
-          - text:
-              de: Es wird heißer als beim kleinen Feuer, deshalb gart alles schneller.
-              en: It gets hotter than on a low flame, so food cooks faster.
-            correct: false
-            info:
-              de: Auch nach langem Sieden zeigt das Thermometer denselben Wert.
-              en: Even after long boiling the thermometer shows the same value.
-          - text:
-              de: Es siedet heftiger und wird schneller weniger, aber nicht heißer.
-              en: It boils harder and runs low sooner, but gets no hotter.
-            correct: true
-            info:
-              de: Die zusätzliche Wärme geht in den Übergang.
-              en: The extra heat goes into the change of state.
-          - text:
-              de: Es bleibt gleich viel und wird nur ein wenig heißer.
-              en: The amount stays the same and it gets a little hotter.
-            correct: false
-            info:
-              de: Beim Sieden wird aus Wasser Dampf, die Menge sinkt.
-              en: When water boils it turns into vapour, so the amount goes down.
-        explanation:
-          de: Am Haltepunkt bringt mehr Wärme den Übergang schneller voran.
-          en: At a plateau more heat only speeds up the change of state.
-        links:
-          - title:
-              de: Siedepunkt (Wikipedia)
-              en: Boiling point (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Siedepunkt
