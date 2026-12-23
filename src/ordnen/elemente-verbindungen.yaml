@@ -303,6 +303,29 @@
         "blocks":
           [
             {
+              "type": "matching",
+              "id": "leiter-zuordnen",
+              "text":
+                {
+                  "de": "Wohin auf der Ordnungsleiter gehört jeder Stoff?",
+                  "en": "Where on the order ladder does each substance belong?",
+                },
+              "pairs":
+                [
+                  { "left": { "de": "Salzwasser", "en": "Salt water" }, "right": { "de": "Gemisch", "en": "Mixture" } },
+                  {
+                    "left": { "de": "Destilliertes Wasser", "en": "Distilled water" },
+                    "right": { "de": "Verbindung", "en": "Compound" },
+                  },
+                  { "left": { "de": "Eisen", "en": "Iron" }, "right": { "de": "Element", "en": "Element" } },
+                ],
+              "explanation":
+                {
+                  "de": "Erst rein oder gemischt, dann zerlegbar oder nicht.",
+                  "en": "First pure or mixed, then splittable or not.",
+                },
+            },
+            {
               "type": "single-choice",
               "id": "zucker-erhitzen",
               "text":
@@ -417,29 +440,6 @@
                 },
               "explanation":
                 { "de": "Nicht jeder Reinstoff ist zerlegbar.", "en": "Not every pure substance can be split." },
-            },
-            {
-              "type": "matching",
-              "id": "leiter-zuordnen",
-              "text":
-                {
-                  "de": "Wohin auf der Ordnungsleiter gehört jeder Stoff?",
-                  "en": "Where on the order ladder does each substance belong?",
-                },
-              "pairs":
-                [
-                  { "left": { "de": "Salzwasser", "en": "Salt water" }, "right": { "de": "Gemisch", "en": "Mixture" } },
-                  {
-                    "left": { "de": "Destilliertes Wasser", "en": "Distilled water" },
-                    "right": { "de": "Verbindung", "en": "Compound" },
-                  },
-                  { "left": { "de": "Eisen", "en": "Iron" }, "right": { "de": "Element", "en": "Element" } },
-                ],
-              "explanation":
-                {
-                  "de": "Erst rein oder gemischt, dann zerlegbar oder nicht.",
-                  "en": "First pure or mixed, then splittable or not.",
-                },
             },
             {
               "type": "single-choice",

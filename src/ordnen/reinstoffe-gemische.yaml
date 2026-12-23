@@ -362,71 +362,6 @@
                 },
             },
             {
-              "type": "multiple-choice",
-              "id": "gemische-finden",
-              "text": { "de": "Welche davon sind Gemische?", "en": "Which of these are mixtures?" },
-              "options":
-                [
-                  {
-                    "text": { "de": "Sauerstoff, ganz rein", "en": "Oxygen, completely pure" },
-                    "correct": false,
-                    "info": { "de": "Es ist nur ein Stoff darin.", "en": "There is only one substance in it." },
-                  },
-                  {
-                    "text": { "de": "Zuckerwasser, das ganz klar ist", "en": "Sugar water that is perfectly clear" },
-                    "correct": true,
-                    "info":
-                      {
-                        "de": "Zucker und Wasser sind zwei Stoffe, auch wenn man sie nicht sieht.",
-                        "en": "Sugar and water are two substances, even if you cannot see them.",
-                      },
-                  },
-                  {
-                    "text": { "de": "Destilliertes Wasser", "en": "Distilled water" },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Probe A: nur Wasser, gleiche Siedetemperatur.",
-                        "en": "Sample A: water only, constant boiling temperature.",
-                      },
-                  },
-                  {
-                    "text": { "de": "Leitungswasser", "en": "Tap water" },
-                    "correct": true,
-                    "info":
-                      { "de": "Darin sind weitere Stoffe gelöst.", "en": "Further substances are dissolved in it." },
-                  },
-                  {
-                    "text": { "de": "Kupfer, ganz rein", "en": "Copper, completely pure" },
-                    "correct": false,
-                    "info":
-                      { "de": "Ein einziger Stoff, fest oder flüssig.", "en": "A single substance, solid or liquid." },
-                  },
-                  {
-                    "text": { "de": "Luft", "en": "Air" },
-                    "correct": true,
-                    "info": { "de": "Vor allem Stickstoff und Sauerstoff.", "en": "Mainly nitrogen and oxygen." },
-                  },
-                ],
-              "hint":
-                {
-                  "de": "Es fehlt noch etwas. Frag bei jeder Probe ohne Haken: Ist wirklich nur ein Stoff darin, auch wenn sie klar ist?",
-                  "en": "Something is missing. For each unticked one ask: is there really only one substance, even if clear?",
-                },
-              "links":
-                [
-                  {
-                    "title": { "de": "Reinstoff (Wikipedia)", "en": "Pure substance (Wikipedia, German)" },
-                    "url": "https://de.wikipedia.org/wiki/Reinstoff",
-                  },
-                ],
-              "explanation":
-                {
-                  "de": "Gemisch heißt: mehr als ein Stoff, ob man es sieht oder nicht.",
-                  "en": "Mixture means more than one substance, visible or not.",
-                },
-            },
-            {
               "type": "true-false",
               "id": "salzwasser-reinstoff",
               "text":
@@ -544,6 +479,71 @@
                 {
                   "de": "Ein Rest und eine steigende Siedetemperatur verraten ein Gemisch.",
                   "en": "A residue and a rising boiling temperature reveal a mixture.",
+                },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "gemische-finden",
+              "text": { "de": "Welche davon sind Gemische?", "en": "Which of these are mixtures?" },
+              "options":
+                [
+                  {
+                    "text": { "de": "Sauerstoff, ganz rein", "en": "Oxygen, completely pure" },
+                    "correct": false,
+                    "info": { "de": "Es ist nur ein Stoff darin.", "en": "There is only one substance in it." },
+                  },
+                  {
+                    "text": { "de": "Zuckerwasser, das ganz klar ist", "en": "Sugar water that is perfectly clear" },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Zucker und Wasser sind zwei Stoffe, auch wenn man sie nicht sieht.",
+                        "en": "Sugar and water are two substances, even if you cannot see them.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Destilliertes Wasser", "en": "Distilled water" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Probe A: nur Wasser, gleiche Siedetemperatur.",
+                        "en": "Sample A: water only, constant boiling temperature.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Leitungswasser", "en": "Tap water" },
+                    "correct": true,
+                    "info":
+                      { "de": "Darin sind weitere Stoffe gelöst.", "en": "Further substances are dissolved in it." },
+                  },
+                  {
+                    "text": { "de": "Kupfer, ganz rein", "en": "Copper, completely pure" },
+                    "correct": false,
+                    "info":
+                      { "de": "Ein einziger Stoff, fest oder flüssig.", "en": "A single substance, solid or liquid." },
+                  },
+                  {
+                    "text": { "de": "Luft", "en": "Air" },
+                    "correct": true,
+                    "info": { "de": "Vor allem Stickstoff und Sauerstoff.", "en": "Mainly nitrogen and oxygen." },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Es fehlt noch etwas. Frag bei jeder Probe ohne Haken: Ist wirklich nur ein Stoff darin, auch wenn sie klar ist?",
+                  "en": "Something is missing. For each unticked one ask: is there really only one substance, even if clear?",
+                },
+              "links":
+                [
+                  {
+                    "title": { "de": "Reinstoff (Wikipedia)", "en": "Pure substance (Wikipedia, German)" },
+                    "url": "https://de.wikipedia.org/wiki/Reinstoff",
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Gemisch heißt: mehr als ein Stoff, ob man es sieht oder nicht.",
+                  "en": "Mixture means more than one substance, visible or not.",
                 },
             },
           ],

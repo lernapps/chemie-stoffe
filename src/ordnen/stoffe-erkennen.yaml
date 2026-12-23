@@ -269,115 +269,41 @@
               "id": "erster-schritt",
               "text":
                 {
-                  "de": "Du findest eine unbekannte farblose Flüssigkeit und sollst sagen, was sie ist. Was tust du zuerst?",
-                  "en": "You find an unknown colourless liquid and have to say what it is. What do you do first?",
+                  "de": "Ein weißes Pulver löst sich in destilliertem Wasser klar auf. Die Lampe bleibt aus. Welcher der drei Verdächtigen ist es?",
+                  "en": "A white powder dissolves completely in distilled water. The lamp stays off. Which of the three suspects is it?",
                 },
               "options":
                 [
                   {
-                    "text": { "de": "Ich trinke einen kleinen Schluck.", "en": "I take a small sip." },
+                    "text": { "de": "Kochsalz", "en": "Table salt" },
                     "correct": false,
                     "info":
                       {
-                        "de": "Unbekanntes wird nie probiert, es kann schaden.",
-                        "en": "Never taste the unknown, it may harm you.",
+                        "de": "Kochsalz löst sich klar, aber bei ihm leuchtet die Lampe.",
+                        "en": "Salt dissolves clear, but with it the lamp lights up.",
                       },
                   },
                   {
-                    "text":
-                      {
-                        "de": "Ich entscheide nach der Farbe, was es ist.",
-                        "en": "I decide by its colour what it is.",
-                      },
+                    "text": { "de": "Gips", "en": "Gypsum" },
                     "correct": false,
                     "info":
                       {
-                        "de": "Viele Flüssigkeiten sind farblos: Die Farbe reicht nicht.",
-                        "en": "Many liquids are colourless: colour is not enough.",
+                        "de": "Gips löst sich nur wenig, und die Lampe leuchtet schwach.",
+                        "en": "Only a little gypsum dissolves, and the lamp glows weakly.",
                       },
                   },
                   {
-                    "text":
-                      {
-                        "de": "Ich frage die Lehrkraft und plane sichere Prüfungen.",
-                        "en": "I ask the teacher and plan safe tests.",
-                      },
+                    "text": { "de": "Zucker", "en": "Sugar" },
                     "correct": true,
                     "info":
-                      {
-                        "de": "So bleibst du sicher und bekommst mehrere Eigenschaften.",
-                        "en": "This keeps you safe and gives you several properties.",
-                      },
-                  },
-                  {
-                    "text":
-                      {
-                        "de": "Ich mische sie mit anderen Stoffen aus dem Schrank.",
-                        "en": "I mix it with other substances from the cupboard.",
-                      },
-                    "correct": false,
-                    "info":
-                      {
-                        "de": "Unbekanntes mischst du nicht: Du weißt nicht, was passiert.",
-                        "en": "Do not mix the unknown: you cannot know what happens.",
-                      },
+                      { "de": "Er löst sich klar und leitet nicht.", "en": "It dissolves clear and does not conduct." },
                   },
                 ],
-              "explanation": { "de": "Sicherheit kommt vor dem Untersuchen.", "en": "Safety comes before testing." },
-            },
-            {
-              "type": "generated",
-              "id": "steckbrief-fall",
-              "given": { "f": { "pick": 1, "from": { "data": "ordnen-fall" } } },
-              "task":
+              "explanation":
                 {
-                  "text":
-                    {
-                      "de": "Ein silbrig glänzendes Metallstück wird gemessen. {{f.hinweis}} Welcher der vier Stoffe ist es? Die Kartei steht oben.",
-                      "en": "A silvery shiny piece of metal is measured. {{f.hinweis}} Which of the four substances is it? The file is above.",
-                    },
+                  "de": "Vergleiche beide Beobachtungen mit den Steckbriefen.",
+                  "en": "Compare both observations with the fact files.",
                 },
-              "answer": { "value": "f.r", "compare": { "choice": "[f.o1, f.o2, f.o3, f.o4]" } },
-              "mistakes":
-                [
-                  {
-                    "value": "f.nt",
-                    "message":
-                      {
-                        "de": "{{f.nt}} passt beim Schmelzen, aber nicht bei der Dichte. Prüfe die zweite Angabe.",
-                        "en": "{{f.nt}} fits the melting clue but not the density. Check the second clue.",
-                      },
-                  },
-                  {
-                    "value": "f.nd",
-                    "message":
-                      {
-                        "de": "{{f.nd}} passt bei der Dichte, aber nicht beim Schmelzen. Prüfe die erste Angabe.",
-                        "en": "{{f.nd}} fits the density but not the melting clue. Check the first clue.",
-                      },
-                  },
-                  {
-                    "value": "f.nn",
-                    "message":
-                      {
-                        "de": "{{f.nn}} passt zu keiner der beiden Messungen. Lies seine Zeile in der Kartei.",
-                        "en": "{{f.nn}} fits neither measurement. Read its row in the file.",
-                      },
-                  },
-                ],
-              "hint":
-                {
-                  "de": "Prüfe jeden der vier Stoffe in der Kartei: erst die Schmelztemperatur, dann die Dichte.",
-                  "en": "Check each of the four substances in the file: first the melting temperature, then the density.",
-                },
-              "steps":
-                [
-                  {
-                    "de": "Streiche, was beim Schmelzen nicht passt, dann was bei der Dichte nicht passt.",
-                    "en": "Cross out what does not fit the melting clue, then what does not fit the density.",
-                  },
-                  { "de": "Übrig bleibt: {{f.r}}.", "en": "What is left: {{f.r}}." },
-                ],
             },
             {
               "type": "single-choice",
@@ -445,35 +371,6 @@
                 },
             },
             {
-              "type": "matching",
-              "id": "verwendung-eigenschaft",
-              "text": { "de": "Welche Eigenschaft braucht man wofür?", "en": "Which property is needed for what?" },
-              "pairs":
-                [
-                  {
-                    "left": { "de": "Hülle um ein Kabel", "en": "Cover of a cable" },
-                    "right": { "de": "leitet keinen Strom", "en": "does not conduct" },
-                  },
-                  {
-                    "left": { "de": "Leichtes Teil am Fahrrad", "en": "Light part of a bike" },
-                    "right": { "de": "kleine Dichte", "en": "low density" },
-                  },
-                  {
-                    "left": { "de": "Glühfaden einer Lampe", "en": "Filament of a bulb" },
-                    "right": { "de": "sehr hohe Schmelztemperatur", "en": "very high melting temperature" },
-                  },
-                  {
-                    "left": { "de": "Salz in der Suppe", "en": "Salt in soup" },
-                    "right": { "de": "löst sich in Wasser", "en": "dissolves in water" },
-                  },
-                ],
-              "explanation":
-                {
-                  "de": "Der Einsatz verlangt genau diese Eigenschaft.",
-                  "en": "The use asks for exactly this property.",
-                },
-            },
-            {
               "type": "single-choice",
               "id": "eine-genuegt",
               "text":
@@ -520,6 +417,89 @@
                   "de": "Je mehr Eigenschaften passen, desto sicherer ist die Antwort.",
                   "en": "The more properties fit, the surer the answer.",
                 },
+            },
+            {
+              "type": "matching",
+              "id": "verwendung-eigenschaft",
+              "text": { "de": "Welche Eigenschaft braucht man wofür?", "en": "Which property is needed for what?" },
+              "pairs":
+                [
+                  {
+                    "left": { "de": "Hülle um ein Kabel", "en": "Cover of a cable" },
+                    "right": { "de": "leitet keinen Strom", "en": "does not conduct" },
+                  },
+                  {
+                    "left": { "de": "Leichtes Teil am Fahrrad", "en": "Light part of a bike" },
+                    "right": { "de": "kleine Dichte", "en": "low density" },
+                  },
+                  {
+                    "left": { "de": "Glühfaden einer Lampe", "en": "Filament of a bulb" },
+                    "right": { "de": "sehr hohe Schmelztemperatur", "en": "very high melting temperature" },
+                  },
+                  {
+                    "left": { "de": "Salz in der Suppe", "en": "Salt in soup" },
+                    "right": { "de": "löst sich in Wasser", "en": "dissolves in water" },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Der Einsatz verlangt genau diese Eigenschaft.",
+                  "en": "The use asks for exactly this property.",
+                },
+            },
+            {
+              "type": "generated",
+              "id": "steckbrief-fall",
+              "given": { "f": { "pick": 1, "from": { "data": "ordnen-fall" } } },
+              "task":
+                {
+                  "text":
+                    {
+                      "de": "Ein silbrig glänzendes Metallstück wird gemessen. {{f.hinweis}} Welcher der vier Stoffe ist es? Die Kartei steht oben.",
+                      "en": "A silvery shiny piece of metal is measured. {{f.hinweis}} Which of the four substances is it? The file is above.",
+                    },
+                },
+              "answer": { "value": "f.r", "compare": { "choice": "[f.o1, f.o2, f.o3, f.o4]" } },
+              "mistakes":
+                [
+                  {
+                    "value": "f.nt",
+                    "message":
+                      {
+                        "de": "{{f.nt}} passt beim Schmelzen, aber nicht bei der Dichte. Prüfe die zweite Angabe.",
+                        "en": "{{f.nt}} fits the melting clue but not the density. Check the second clue.",
+                      },
+                  },
+                  {
+                    "value": "f.nd",
+                    "message":
+                      {
+                        "de": "{{f.nd}} passt bei der Dichte, aber nicht beim Schmelzen. Prüfe die erste Angabe.",
+                        "en": "{{f.nd}} fits the density but not the melting clue. Check the first clue.",
+                      },
+                  },
+                  {
+                    "value": "f.nn",
+                    "message":
+                      {
+                        "de": "{{f.nn}} passt zu keiner der beiden Messungen. Lies seine Zeile in der Kartei.",
+                        "en": "{{f.nn}} fits neither measurement. Read its row in the file.",
+                      },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Prüfe jeden der vier Stoffe in der Kartei: erst die Schmelztemperatur, dann die Dichte.",
+                  "en": "Check each of the four substances in the file: first the melting temperature, then the density.",
+                },
+              "steps":
+                [
+                  {
+                    "de": "Streiche, was beim Schmelzen nicht passt, dann was bei der Dichte nicht passt.",
+                    "en": "Cross out what does not fit the melting clue, then what does not fit the density.",
+                  },
+                  { "de": "Übrig bleibt: {{f.r}}.", "en": "What is left: {{f.r}}." },
+                ],
             },
           ],
       },

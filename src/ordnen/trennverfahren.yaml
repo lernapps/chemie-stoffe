@@ -315,28 +315,6 @@
                 { "de": "Überlege, was der nächste Schritt braucht.", "en": "Think about what the next step needs." },
             },
             {
-              "type": "ordering",
-              "id": "steinsalz-reihenfolge",
-              "text":
-                {
-                  "de": "Ordne die Schritte, um sauberes Salz aus Steinsalz zu gewinnen.",
-                  "en": "Put the steps in order to get clean salt from rock salt.",
-                },
-              "items":
-                [
-                  { "de": "Grob zerstoßen", "en": "Crush lumps" },
-                  { "de": "Salz lösen", "en": "Dissolve salt" },
-                  { "de": "Durch Filter gießen", "en": "Pour through filter" },
-                  { "de": "Wasser weg heizen", "en": "Boil off water" },
-                ],
-              "hint":
-                {
-                  "de": "Was braucht ein Filter, und was muss am Ende verschwinden?",
-                  "en": "What does a filter need, and what has to go at the end?",
-                },
-              "explanation": { "de": "Jeder Schritt bereitet den nächsten vor.", "en": "Each step prepares the next." },
-            },
-            {
               "type": "matching",
               "id": "verfahren-eigenschaft",
               "text":
@@ -366,26 +344,26 @@
                 { "de": "Die Eigenschaft bestimmt das Verfahren.", "en": "The property decides the method." },
             },
             {
-              "type": "generated",
-              "id": "verfahren-waehlen",
-              "given": { "a": { "pick": 1, "from": { "data": "ordnen-verfahren" } } },
-              "task":
+              "type": "ordering",
+              "id": "steinsalz-reihenfolge",
+              "text":
                 {
-                  "text": { "de": "{{a.auftrag}} Welches Verfahren passt?", "en": "{{a.auftrag}} Which method fits?" },
+                  "de": "Ordne die Schritte, um sauberes Salz aus Steinsalz zu gewinnen.",
+                  "en": "Put the steps in order to get clean salt from rock salt.",
                 },
-              "answer": { "value": "a.r", "compare": { "choice": "[a.o1, a.o2, a.o3, a.o4]" } },
-              "mistakes":
+              "items":
                 [
-                  { "value": "a.x1", "message": { "de": "{{a.m1}}", "en": "{{a.m1}}" } },
-                  { "value": "a.x2", "message": { "de": "{{a.m2}}", "en": "{{a.m2}}" } },
-                  { "value": "a.x3", "message": { "de": "{{a.m3}}", "en": "{{a.m3}}" } },
+                  { "de": "Grob zerstoßen", "en": "Crush lumps" },
+                  { "de": "Salz lösen", "en": "Dissolve salt" },
+                  { "de": "Durch Filter gießen", "en": "Pour through filter" },
+                  { "de": "Wasser weg heizen", "en": "Boil off water" },
                 ],
               "hint":
                 {
-                  "de": "Frag zweimal: Ist der Stoff gelöst? Brauchst du am Ende den Feststoff oder die Flüssigkeit?",
-                  "en": "Ask twice: is the substance dissolved? Do you need the solid or the liquid at the end?",
+                  "de": "Was braucht ein Filter, und was muss am Ende verschwinden?",
+                  "en": "What does a filter need, and what has to go at the end?",
                 },
-              "steps": [{ "de": "Passend ist: {{a.r}}.", "en": "The fitting method: {{a.r}}." }],
+              "explanation": { "de": "Jeder Schritt bereitet den nächsten vor.", "en": "Each step prepares the next." },
             },
             {
               "type": "multiple-choice",
@@ -454,6 +432,28 @@
                   "de": "Destillieren trennt Verdampfbares vom Nichtverdampfenden.",
                   "en": "Distilling separates what evaporates from what does not.",
                 },
+            },
+            {
+              "type": "generated",
+              "id": "verfahren-waehlen",
+              "given": { "a": { "pick": 1, "from": { "data": "ordnen-verfahren" } } },
+              "task":
+                {
+                  "text": { "de": "{{a.auftrag}} Welches Verfahren passt?", "en": "{{a.auftrag}} Which method fits?" },
+                },
+              "answer": { "value": "a.r", "compare": { "choice": "[a.o1, a.o2, a.o3, a.o4]" } },
+              "mistakes":
+                [
+                  { "value": "a.x1", "message": { "de": "{{a.m1}}", "en": "{{a.m1}}" } },
+                  { "value": "a.x2", "message": { "de": "{{a.m2}}", "en": "{{a.m2}}" } },
+                  { "value": "a.x3", "message": { "de": "{{a.m3}}", "en": "{{a.m3}}" } },
+                ],
+              "hint":
+                {
+                  "de": "Frag zweimal: Ist der Stoff gelöst? Brauchst du am Ende den Feststoff oder die Flüssigkeit?",
+                  "en": "Ask twice: is the substance dissolved? Do you need the solid or the liquid at the end?",
+                },
+              "steps": [{ "de": "Passend ist: {{a.r}}.", "en": "The fitting method: {{a.r}}." }],
             },
           ],
       },
