@@ -167,6 +167,38 @@ blocks:
               de: Modell (Wikipedia)
               en: Model (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Modell
+      - type: matching
+        id: modell-frage
+        text:
+          de: Welches Modell hilft bei welcher Frage?
+          en: Which model helps with which question?
+        pairs:
+          - left:
+              de: Globus
+              en: Globe
+            right:
+              de: Welches Land liegt neben welchem?
+              en: Which country is next to which?
+          - left:
+              de: Modell einer Kläranlage
+              en: Model of a sewage works
+            right:
+              de: Welchen Weg nimmt das Abwasser?
+              en: Which way does the waste water go?
+          - left:
+              de: Kugelteilchenmodell
+              en: Ball particle model
+            right:
+              de: Warum verteilt sich Tinte von selbst?
+              en: Why does ink spread on its own?
+        explanation:
+          de: Ein Modell taugt für die Fragen nach dem, was es zeigt.
+          en: A model is good for questions about what it shows.
+        links:
+          - title:
+              de: Modell (Wikipedia)
+              en: Model (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Modell
       - type: single-choice
         id: foto
         text:
@@ -204,6 +236,48 @@ blocks:
         explanation:
           de: Trenne, was das Modell zeigen will, von dem, was nur der Zeichnung dient.
           en: Separate what the model wants to show from what only serves the drawing.
+        links:
+          - title:
+              de: Modell (Wikipedia)
+              en: Model (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Modell
+      - type: single-choice
+        id: besser-ist-echter
+        text:
+          de: "Zwei Modelle derselben Kläranlage: eines zeigt nur Becken und Rohre, das andere auch jedes Geländer. Du willst den Weg des Wassers erklären. Welches ist besser?"
+          en: "Two models of the same sewage works: one shows only tanks and pipes, the other every railing too. You want to explain the path of the water. Which is better?"
+        options:
+          - text:
+              de: Das mit Geländern, weil es der Wirklichkeit ähnlicher ist
+              en: The one with railings, because it is closer to reality
+            correct: false
+            info:
+              de: Ähnlicher ist nicht gleich nützlicher. Was braucht deine Frage?
+              en: More similar is not the same as more useful. What does your question need?
+          - text:
+              de: Keines, weil beide kleiner als die echte Anlage sind
+              en: Neither, because both are smaller than the real plant
+            correct: false
+            info:
+              de: Auch ein verkleinertes Modell kann den Weg zeigen.
+              en: A scaled-down model can show the path too.
+          - text:
+              de: Beide gleich gut, weil beide Sachmodelle sind
+              en: Both equally, because both are physical models
+            correct: false
+            info:
+              de: Die Art sagt noch nicht, wie gut es zur Frage passt.
+              en: The kind does not say how well it fits the question.
+          - text:
+              de: Das einfache, weil es zeigt, was die Frage braucht
+              en: The simple one, because it shows what the question needs
+            correct: true
+            info:
+              de: Einzelheiten ohne Nutzen lenken ab.
+              en: Useless detail distracts.
+        explanation:
+          de: Ein Modell misst man an der Frage, die es beantworten soll.
+          en: A model is judged by the question it should answer.
         links:
           - title:
               de: Modell (Wikipedia)
@@ -256,80 +330,6 @@ blocks:
         hint:
           de: "Etwas fehlt. Prüfe bei jeder Beobachtung: Reichen Abstand, Ordnung und Bewegung zum Erklären?"
           en: "Something is missing. For each observation ask: are distance, order and movement enough?"
-        links:
-          - title:
-              de: Modell (Wikipedia)
-              en: Model (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Modell
-      - type: matching
-        id: modell-frage
-        text:
-          de: Welches Modell hilft bei welcher Frage?
-          en: Which model helps with which question?
-        pairs:
-          - left:
-              de: Globus
-              en: Globe
-            right:
-              de: Welches Land liegt neben welchem?
-              en: Which country is next to which?
-          - left:
-              de: Modell einer Kläranlage
-              en: Model of a sewage works
-            right:
-              de: Welchen Weg nimmt das Abwasser?
-              en: Which way does the waste water go?
-          - left:
-              de: Kugelteilchenmodell
-              en: Ball particle model
-            right:
-              de: Warum verteilt sich Tinte von selbst?
-              en: Why does ink spread on its own?
-        explanation:
-          de: Ein Modell taugt für die Fragen nach dem, was es zeigt.
-          en: A model is good for questions about what it shows.
-        links:
-          - title:
-              de: Modell (Wikipedia)
-              en: Model (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Modell
-      - type: single-choice
-        id: besser-ist-echter
-        text:
-          de: "Zwei Modelle derselben Kläranlage: eines zeigt nur Becken und Rohre, das andere auch jedes Geländer. Du willst den Weg des Wassers erklären. Welches ist besser?"
-          en: "Two models of the same sewage works: one shows only tanks and pipes, the other every railing too. You want to explain the path of the water. Which is better?"
-        options:
-          - text:
-              de: Das mit Geländern, weil es der Wirklichkeit ähnlicher ist
-              en: The one with railings, because it is closer to reality
-            correct: false
-            info:
-              de: Ähnlicher ist nicht gleich nützlicher. Was braucht deine Frage?
-              en: More similar is not the same as more useful. What does your question need?
-          - text:
-              de: Keines, weil beide kleiner als die echte Anlage sind
-              en: Neither, because both are smaller than the real plant
-            correct: false
-            info:
-              de: Auch ein verkleinertes Modell kann den Weg zeigen.
-              en: A scaled-down model can show the path too.
-          - text:
-              de: Beide gleich gut, weil beide Sachmodelle sind
-              en: Both equally, because both are physical models
-            correct: false
-            info:
-              de: Die Art sagt noch nicht, wie gut es zur Frage passt.
-              en: The kind does not say how well it fits the question.
-          - text:
-              de: Das einfache, weil es zeigt, was die Frage braucht
-              en: The simple one, because it shows what the question needs
-            correct: true
-            info:
-              de: Einzelheiten ohne Nutzen lenken ab.
-              en: Useless detail distracts.
-        explanation:
-          de: Ein Modell misst man an der Frage, die es beantworten soll.
-          en: A model is judged by the question it should answer.
         links:
           - title:
               de: Modell (Wikipedia)

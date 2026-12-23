@@ -238,12 +238,18 @@ blocks:
             "Weil sich alle Teilchen bewegen, stoßen sie aneinander und geraten nach und nach durcheinander. Deshalb braucht es kein Rühren. **Rühren** macht es nur schneller. Auch kleine Strömungen im Glas helfen mit.
 
 
-            **Gelöst** heißt: Die Salz-Teilchen sind einzeln zwischen den Wasser-Teilchen verteilt. Sie sind noch da. Die Flüssigkeit bleibt klar, weil einzelne Teilchen unsichtbar sind."
+            **Gelöst** heißt: Die Salz-Teilchen sind einzeln zwischen den Wasser-Teilchen verteilt. Sie sind noch da. Die Flüssigkeit bleibt klar, weil einzelne Teilchen unsichtbar sind.
+
+
+            Das Modell erklärt, was durch **Bewegung** geschieht, etwa Mischen und Lösen. Die Farbe eines Stoffs erklärt es **nicht**."
           en:
             "Because all particles move, they bump into each other and gradually get mixed up. That is why no stirring is needed. **Stirring** only makes it faster. Small currents in the beaker help too.
 
 
-            **Dissolved** means: the salt particles are spread one by one among the water particles. They are all still there. The liquid stays clear because single particles cannot be seen."
+            **Dissolved** means: the salt particles are spread one by one among the water particles. They are all still there. The liquid stays clear because single particles cannot be seen.
+
+
+            The model explains what happens through **movement**, such as mixing and dissolving. It does **not** explain the colour of a substance."
       - type: definition
         term:
           de: Diffusion
@@ -284,48 +290,6 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: single-choice
-        id: tinte-warum
-        text:
-          de: Du tropfst Tinte in stilles Wasser. Am nächsten Tag ist alles gleichmäßig gefärbt. Warum?
-          en: You drip ink into still water. The next day everything is evenly coloured. Why?
-        options:
-          - text:
-              de: Die Tinten-Teilchen wachsen, bis sie das Glas füllen.
-              en: The ink particles grow until they fill the beaker.
-            correct: false
-            info:
-              de: Teilchen bleiben immer gleich groß. Was tun sie ständig?
-              en: Particles always stay the same size. What do they do all the time?
-          - text:
-              de: Alle Teilchen bewegen sich und geraten dabei durcheinander.
-              en: All particles move and get mixed up as they do.
-            correct: true
-            info:
-              de: Die Bewegung mischt, auch ohne Rühren.
-              en: The movement mixes them, even without stirring.
-          - text:
-              de: Luft zwischen den Wasser-Teilchen trägt die Tinte mit.
-              en: Air between the water particles carries the ink along.
-            correct: false
-            info:
-              de: Zwischen den Teilchen ist nichts, auch keine Luft.
-              en: There is nothing between the particles, not even air.
-          - text:
-              de: Die Wasser-Teilchen werden nach und nach zu Tinten-Teilchen.
-              en: The water particles gradually turn into ink particles.
-            correct: false
-            info:
-              de: Die Teilchen wechseln nur den Ort.
-              en: Particles only change place.
-        explanation:
-          de: Beim Mischen ändern die Teilchen nur ihren Ort.
-          en: When mixing, particles only change their place.
-        links:
-          - title:
-              de: Diffusion (Wikipedia)
-              en: Diffusion (Wikipedia, German)
-            url: https://de.wikipedia.org/wiki/Diffusion
       - type: single-choice
         id: salz-teilchen
         text:
@@ -369,42 +333,47 @@ blocks:
               en: Diffusion (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Diffusion
       - type: single-choice
-        id: salz-waage
+        id: tinte-warum
         text:
-          de: Du wiegst 100 g Wasser und 5 g Salz ab. Du löst das Salz im Wasser. Was zeigt die Waage für die Lösung ohne das Glas?
-          en: You weigh out 100 g of water and 5 g of salt. You dissolve the salt in the water. What does the balance show for the solution without the beaker?
+          de: Du tropfst Tinte in stilles Wasser. Am nächsten Tag ist alles gleichmäßig gefärbt. Warum?
+          en: You drip ink into still water. The next day everything is evenly coloured. Why?
         options:
           - text:
-              de: 100 g
-              en: 100 g
+              de: Die Tinten-Teilchen wachsen, bis sie das Glas füllen.
+              en: The ink particles grow until they fill the beaker.
             correct: false
             info:
-              de: Dann wären die Salz-Teilchen weg. Sind sie das?
-              en: Then the salt particles would be gone. Are they?
+              de: Teilchen wachsen nie. Was tun sie ständig?
+              en: Particles always stay the same size. What do they do all the time?
           - text:
-              de: 105 g
-              en: 105 g
+              de: Alle Teilchen bewegen sich und geraten dabei durcheinander.
+              en: All particles move and get mixed up as they do.
             correct: true
             info:
-              de: Alle Teilchen sind noch da.
-              en: All particles are still there.
+              de: Die Bewegung mischt, auch ohne Rühren.
+              en: The movement mixes them, even without stirring.
           - text:
-              de: Etwas zwischen 100 g und 105 g
-              en: Something between 100 g and 105 g
+              de: Luft zwischen den Wasser-Teilchen trägt die Tinte mit.
+              en: Air between the water particles carries the ink along.
             correct: false
             info:
-              de: Auch ein gelöstes Teilchen wiegt so viel wie vorher.
-              en: A dissolved particle weighs as much as before.
+              de: Zwischen den Teilchen ist nichts, auch keine Luft.
+              en: There is nothing between the particles, not even air.
           - text:
-              de: Mehr als 105 g
-              en: More than 105 g
+              de: Die Wasser-Teilchen werden nach und nach zu Tinten-Teilchen.
+              en: The water particles gradually turn into ink particles.
             correct: false
             info:
-              de: Beim Lösen kommen keine Teilchen dazu.
-              en: No particles are added when dissolving.
+              de: Die Teilchen wechseln nur den Ort.
+              en: Particles only change place.
         explanation:
-          de: Zähle, welche Teilchen vorher und nachher im Glas sind.
-          en: Count which particles are in the beaker before and after.
+          de: Beim Mischen ändern die Teilchen nur ihren Ort.
+          en: When mixing, particles only change their place.
+        links:
+          - title:
+              de: Diffusion (Wikipedia)
+              en: Diffusion (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Diffusion
       - type: single-choice
         id: diffusion-warm
         text:
@@ -516,8 +485,82 @@ blocks:
               de: Ihre Größe bleibt gleich.
               en: Their size stays the same.
         explanation:
-          de: Trenne, was für den Stoff gilt und was für ein Teilchen.
+          de: Trenne Stoff und Teilchen.
           en: Separate what holds for the substance and what holds for a particle.
         hint:
-          de: Etwas fehlt. Denke an Bewegung, Wärme und daran, ob beim Lösen etwas verschwindet.
+          de: Etwas fehlt. Denke an Bewegung, Wärme und Lösen.
           en: Something is missing. Think of movement, warmth and whether anything vanishes when dissolving.
+      - type: single-choice
+        id: modell-grenze
+        text:
+          de: Was kann das Teilchenmodell mit Kugeln nicht erklären?
+          en: What can the ball particle model not explain?
+        options:
+          - text:
+              de: Kaffeeduft zieht durch die ganze Wohnung.
+              en: The smell of coffee fills the whole flat.
+            correct: false
+            info:
+              de: Duft-Teilchen verteilen sich.
+              en: Scent particles move and spread.
+          - text:
+              de: Schwefel ist gelb.
+              en: Sulfur is yellow.
+            correct: true
+            info:
+              de: Über Farbe sagen die Kugeln nichts.
+              en: The balls say nothing about colour.
+          - text:
+              de: Zucker ist im Tee nicht mehr zu sehen.
+              en: Sugar can no longer be seen in the tea.
+            correct: false
+            info:
+              de: Zucker-Teilchen sind verteilt.
+              en: The sugar particles are spread one by one.
+          - text:
+              de: In warmem Wasser mischt sich Farbe schneller.
+              en: Colour mixes faster in warm water.
+            correct: false
+            info:
+              de: Wärmere Teilchen sind schneller.
+              en: Warmer particles are faster.
+        explanation:
+          de: Denke an die Bewegung.
+          en: The model explains what has to do with movement and arrangement.
+      - type: single-choice
+        id: salz-waage
+        text:
+          de: Du wiegst 100 g Wasser und 5 g Salz ab. Du löst das Salz im Wasser. Was zeigt die Waage für die Lösung ohne das Glas?
+          en: You weigh out 100 g of water and 5 g of salt. You dissolve the salt in the water. What does the balance show for the solution without the beaker?
+        options:
+          - text:
+              de: 100 g
+              en: 100 g
+            correct: false
+            info:
+              de: Dann wären die Salz-Teilchen weg. Sind sie das?
+              en: Then the salt particles would be gone. Are they?
+          - text:
+              de: 105 g
+              en: 105 g
+            correct: true
+            info:
+              de: Alle Teilchen sind noch da.
+              en: All particles are still there.
+          - text:
+              de: Etwas zwischen 100 g und 105 g
+              en: Something between 100 g and 105 g
+            correct: false
+            info:
+              de: Auch ein gelöstes Teilchen wiegt so viel wie vorher.
+              en: A dissolved particle weighs as much as before.
+          - text:
+              de: Mehr als 105 g
+              en: More than 105 g
+            correct: false
+            info:
+              de: Beim Lösen kommen keine Teilchen dazu.
+              en: No particles are added when dissolving.
+        explanation:
+          de: Zähle vorher und nachher.
+          en: Count which particles are in the beaker before and after.

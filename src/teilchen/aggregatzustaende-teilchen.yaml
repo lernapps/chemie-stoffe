@@ -330,6 +330,26 @@ blocks:
               de: Aggregatzustand (Wikipedia)
               en: State of matter (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Aggregatzustand
+      - type: ordering
+        id: erwaermen-ordnen
+        text:
+          de: Ein Stück Eis wird immer weiter erhitzt. Ordne, was die Teilchen nacheinander tun.
+          en: A piece of ice is heated further and further. Put what the particles do in order.
+        items:
+          - de: Sanft schwingen
+            en: Gentle shaking
+          - de: Platz verlassen
+            en: Leave place
+          - de: Eng gleiten
+            en: Slide closely
+          - de: Frei fliegen
+            en: Fly freely
+        explanation:
+          de: Je wärmer, desto stärker die Bewegung.
+          en: The warmer, the stronger the movement.
+        hint:
+          de: Was braucht am wenigsten Bewegung, was am meisten?
+          en: What needs the least movement, what the most?
       - type: single-choice
         id: teilchen-groesser
         text:
@@ -367,6 +387,48 @@ blocks:
         explanation:
           de: Größe und Zahl der Teilchen bleiben gleich.
           en: The size and number of particles stay the same.
+        links:
+          - title:
+              de: Aggregatzustand (Wikipedia)
+              en: State of matter (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Aggregatzustand
+      - type: single-choice
+        id: pfuetze-teilchen
+        text:
+          de: Eine Pfütze ist am Nachmittag verschwunden. Es war nicht heiß. Wo sind ihre Wasser-Teilchen?
+          en: A puddle has disappeared by the afternoon. It was not hot. Where are its water particles?
+        options:
+          - text:
+              de: Sie sind zerstört, weil das Wasser weg ist.
+              en: They are destroyed because the water is gone.
+            correct: false
+            info:
+              de: Teilchen verschwinden nicht. Sie können aber den Ort wechseln.
+              en: Particles do not vanish. But they can change place.
+          - text:
+              de: Einzeln in der Luft verteilt, weit auseinander.
+              en: Spread one by one in the air, far apart.
+            correct: true
+            info:
+              de: Das Wasser ist verdunstet.
+              en: The water has evaporated.
+          - text:
+              de: Sie sind zu Luft-Teilchen geworden.
+              en: They have turned into air particles.
+            correct: false
+            info:
+              de: Ein Wasser-Teilchen bleibt ein Wasser-Teilchen.
+              en: A water particle stays a water particle.
+          - text:
+              de: Sie können nicht weg, weil Wasser erst bei 100 °C siedet.
+              en: They cannot leave because water only boils at 100 °C.
+            correct: false
+            info:
+              de: Verdunsten geht auch unter der Siedetemperatur.
+              en: Evaporation also happens below the boiling temperature.
+        explanation:
+          de: Beim Verdunsten verlassen Teilchen die Oberfläche.
+          en: In evaporation particles leave the surface.
         links:
           - title:
               de: Aggregatzustand (Wikipedia)
@@ -426,64 +488,44 @@ blocks:
           de: Prüfe Zahl, Größe, Abstand und was dazwischen ist.
           en: Check number, size, distance and what is in between.
       - type: single-choice
-        id: pfuetze-teilchen
+        id: beschlagen
         text:
-          de: Eine Pfütze ist am Nachmittag verschwunden. Es war nicht heiß. Wo sind ihre Wasser-Teilchen?
-          en: A puddle has disappeared by the afternoon. It was not hot. Where are its water particles?
+          de: Eine eiskalte Flasche steht im warmen Zimmer. Außen bilden sich Tropfen. Was ist mit den Teilchen geschehen?
+          en: An ice-cold bottle stands in a warm room. Drops form on the outside. What has happened to the particles?
         options:
           - text:
-              de: Sie sind zerstört, weil das Wasser weg ist.
-              en: They are destroyed because the water is gone.
+              de: Wasser-Teilchen sind durch die Wand der Flasche gewandert.
+              en: Water particles have travelled through the wall of the bottle.
             correct: false
             info:
-              de: Teilchen verschwinden nicht. Sie können aber den Ort wechseln.
-              en: Particles do not vanish. But they can change place.
+              de: Die Flasche ist dicht.
+              en: The bottle is sealed. Where outside are there water particles?
           - text:
-              de: Einzeln in der Luft verteilt, weit auseinander.
-              en: Spread one by one in the air, far apart.
+              de: Luft-Teilchen sind durch die Kälte zu Wasser-Teilchen geworden.
+              en: The cold has turned air particles into water particles.
+            correct: false
+            info:
+              de: Kein Teilchen wird zu einem Teilchen eines anderen Stoffs.
+              en: No particle turns into a particle of another substance.
+          - text:
+              de: Wasser-Teilchen aus der Luft wurden langsamer und halten zusammen.
+              en: Water particles from the air slowed down and hold together.
             correct: true
             info:
-              de: Das Wasser ist verdunstet.
-              en: The water has evaporated.
+              de: Das ist Kondensieren.
+              en: This is condensing.
           - text:
-              de: Sie sind zu Luft-Teilchen geworden.
-              en: They have turned into air particles.
+              de: Die Kälte hat die Teilchen geschrumpft, bis sie Tropfen waren.
+              en: The cold shrank the particles until they were drops.
             correct: false
             info:
-              de: Ein Wasser-Teilchen bleibt ein Wasser-Teilchen.
-              en: A water particle stays a water particle.
-          - text:
-              de: Sie können nicht weg, weil Wasser erst bei 100 °C siedet.
-              en: They cannot leave because water only boils at 100 °C.
-            correct: false
-            info:
-              de: Verdunsten geht auch unter der Siedetemperatur.
-              en: Evaporation also happens below the boiling temperature.
+              de: Teilchen schrumpfen nie.
+              en: Particles keep their size. What changes?
         explanation:
-          de: Beim Verdunsten verlassen Teilchen die Oberfläche.
-          en: In evaporation particles leave the surface.
+          de: Woher kommen die Teilchen?
+          en: Think about where the particles come from and what cold does to their movement.
         links:
           - title:
               de: Aggregatzustand (Wikipedia)
               en: State of matter (Wikipedia, German)
             url: https://de.wikipedia.org/wiki/Aggregatzustand
-      - type: ordering
-        id: erwaermen-ordnen
-        text:
-          de: Ein Stück Eis wird immer weiter erhitzt. Ordne, was die Teilchen nacheinander tun.
-          en: A piece of ice is heated further and further. Put what the particles do in order.
-        items:
-          - de: Sanft schwingen
-            en: Gentle shaking
-          - de: Platz verlassen
-            en: Leave place
-          - de: Eng gleiten
-            en: Slide closely
-          - de: Frei fliegen
-            en: Fly freely
-        explanation:
-          de: Je wärmer, desto stärker die Bewegung.
-          en: The warmer, the stronger the movement.
-        hint:
-          de: Was braucht am wenigsten Bewegung, was am meisten?
-          en: What needs the least movement, what the most?
