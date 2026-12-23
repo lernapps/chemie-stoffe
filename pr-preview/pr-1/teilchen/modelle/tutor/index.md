@@ -43,7 +43,7 @@ Du unterscheidest Sachmodelle und Denkmodelle und sagst, was ein Modell zeigt un
 
 ### Ist das ein Foto?
 
-Ein Bild im Labor zeigt Salzwasser. Du siehst darauf blaue und orange Kugeln. Ist das ein Foto?
+Salzwasser sieht klar aus. Ein Bild zeigt darin blaue und orange Kugeln. Ist das ein Foto?
 
 *Danach kannst du sagen, was ein Modell zeigt, was es weglässt und welcher Art es ist.*
 

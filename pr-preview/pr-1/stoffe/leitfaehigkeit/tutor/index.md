@@ -43,7 +43,7 @@ Mit zwei Stäben und einer Lampe prüfen, welche Stoffe Strom leiten: fest und i
 
 ### Zwei weiße Stoffe
 
-Zwei Gläser, kein Etikett: In einem ist Kochsalz, im anderen Zucker. Kann Strom dir im Labor beim Unterscheiden helfen?
+Kochsalz und Zucker sehen fast gleich aus. Ein Prüfgerät hat zwei Stäbe und eine Lampe. Fließt Strom, leuchtet die Lampe. Kannst du die beiden damit unterscheiden?
 
 *Danach kannst du mit einem Versuch prüfen, ob etwas Strom leitet.*
 

@@ -214,12 +214,12 @@ No. | a.name | a.ts | a.tv | b.name | b.ts | b.tv | c.name | c.ts | c.tv | Solut
 3 | Butane | −138 | −1 | Mercury | −39 | 357 | Water | 0 | 100 | 1. Butane, 2. Water, 3. Mercury | Mercury, Water, Butane | Butane, Mercury, Water
 4 | Aluminium | 660 | 2470 | Table salt | 801 | 1461 | Nitrogen | −210 | −196 | 1. Nitrogen, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Nitrogen | Nitrogen, Aluminium, Table salt
 5 | Mercury | −39 | 357 | Acetic acid | 17 | 118 | Table salt | 801 | 1461 | 1. Acetic acid, 2. Mercury, 3. Table salt | Table salt, Mercury, Acetic acid | Mercury, Acetic acid, Table salt
-6 | Iron | 1539 | 3070 | Ethanol | −114.5 | 78 | Acetone | −95 | 56 | 1. Acetone, 2. Ethanol, 3. Iron | Iron, Ethanol, Acetone | Ethanol, Acetone, Iron
+6 | Iron | 1539 | 2861 | Ethanol | −114.5 | 78 | Acetone | −95 | 56 | 1. Acetone, 2. Ethanol, 3. Iron | Iron, Ethanol, Acetone | Ethanol, Acetone, Iron
 7 | Table salt | 801 | 1461 | Ethanol | −114.5 | 78 | Aluminium | 660 | 2470 | 1. Ethanol, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Ethanol | Ethanol, Aluminium, Table salt
 8 | Nitrogen | −210 | −196 | Oxygen | −218 | −183 | Copper | 1085 | 2595 | 1. Nitrogen, 2. Oxygen, 3. Copper | Copper, Oxygen, Nitrogen | Oxygen, Nitrogen, Copper
 9 | Propane | −188 | −42 | Nitrogen | −210 | −196 | Oxygen | −218 | −183 | 1. Nitrogen, 2. Oxygen, 3. Propane | Propane, Oxygen, Nitrogen | Oxygen, Nitrogen, Propane
 10 | Mercury | −39 | 357 | Ethanol | −114.5 | 78 | Water | 0 | 100 | 1. Ethanol, 2. Water, 3. Mercury | Mercury, Water, Ethanol | Ethanol, Mercury, Water
-11 | Iron | 1539 | 3070 | Acetic acid | 17 | 118 | Mercury | −39 | 357 | 1. Acetic acid, 2. Mercury, 3. Iron | Iron, Mercury, Acetic acid | Mercury, Acetic acid, Iron
+11 | Iron | 1539 | 2861 | Acetic acid | 17 | 118 | Mercury | −39 | 357 | 1. Acetic acid, 2. Mercury, 3. Iron | Iron, Mercury, Acetic acid | Mercury, Acetic acid, Iron
 12 | Oxygen | −218 | −183 | Butane | −138 | −1 | Nitrogen | −210 | −196 | 1. Nitrogen, 2. Oxygen, 3. Butane | Butane, Oxygen, Nitrogen | Oxygen, Nitrogen, Butane
 13 | Ethanol | −114.5 | 78 | Water | 0 | 100 | Mercury | −39 | 357 | 1. Ethanol, 2. Water, 3. Mercury | Mercury, Water, Ethanol | Ethanol, Mercury, Water
 14 | Acetone | −95 | 56 | Butane | −138 | −1 | Ethanol | −114.5 | 78 | 1. Butane, 2. Acetone, 3. Ethanol | Ethanol, Acetone, Butane | Butane, Ethanol, Acetone
@@ -230,18 +230,18 @@ No. | a.name | a.ts | a.tv | b.name | b.ts | b.tv | c.name | c.ts | c.tv | Solut
 19 | Propane | −188 | −42 | Acetic acid | 17 | 118 | Mercury | −39 | 357 | 1. Propane, 2. Acetic acid, 3. Mercury | Mercury, Acetic acid, Propane | Propane, Mercury, Acetic acid
 20 | Oxygen | −218 | −183 | Nitrogen | −210 | −196 | Aluminium | 660 | 2470 | 1. Nitrogen, 2. Oxygen, 3. Aluminium | Aluminium, Oxygen, Nitrogen | Oxygen, Nitrogen, Aluminium
 21 | Nitrogen | −210 | −196 | Oxygen | −218 | −183 | Acetone | −95 | 56 | 1. Nitrogen, 2. Oxygen, 3. Acetone | Acetone, Oxygen, Nitrogen | Oxygen, Nitrogen, Acetone
-22 | Oxygen | −218 | −183 | Nitrogen | −210 | −196 | Iron | 1539 | 3070 | 1. Nitrogen, 2. Oxygen, 3. Iron | Iron, Oxygen, Nitrogen | Oxygen, Nitrogen, Iron
+22 | Oxygen | −218 | −183 | Nitrogen | −210 | −196 | Iron | 1539 | 2861 | 1. Nitrogen, 2. Oxygen, 3. Iron | Iron, Oxygen, Nitrogen | Oxygen, Nitrogen, Iron
 23 | Acetic acid | 17 | 118 | Water | 0 | 100 | Mercury | −39 | 357 | 1. Water, 2. Acetic acid, 3. Mercury | Mercury, Acetic acid, Water | Mercury, Water, Acetic acid
 24 | Mercury | −39 | 357 | Nitrogen | −210 | −196 | Oxygen | −218 | −183 | 1. Nitrogen, 2. Oxygen, 3. Mercury | Mercury, Oxygen, Nitrogen | Oxygen, Nitrogen, Mercury
 25 | Mercury | −39 | 357 | Copper | 1085 | 2595 | Acetic acid | 17 | 118 | 1. Acetic acid, 2. Mercury, 3. Copper | Copper, Mercury, Acetic acid | Mercury, Acetic acid, Copper
-26 | Acetone | −95 | 56 | Iron | 1539 | 3070 | Ethanol | −114.5 | 78 | 1. Acetone, 2. Ethanol, 3. Iron | Iron, Ethanol, Acetone | Ethanol, Acetone, Iron
+26 | Acetone | −95 | 56 | Iron | 1539 | 2861 | Ethanol | −114.5 | 78 | 1. Acetone, 2. Ethanol, 3. Iron | Iron, Ethanol, Acetone | Ethanol, Acetone, Iron
 27 | Water | 0 | 100 | Oxygen | −218 | −183 | Nitrogen | −210 | −196 | 1. Nitrogen, 2. Oxygen, 3. Water | Water, Oxygen, Nitrogen | Oxygen, Nitrogen, Water
 28 | Aluminium | 660 | 2470 | Mercury | −39 | 357 | Water | 0 | 100 | 1. Water, 2. Mercury, 3. Aluminium | Aluminium, Mercury, Water | Mercury, Water, Aluminium
 29 | Mercury | −39 | 357 | Ethanol | −114.5 | 78 | Acetone | −95 | 56 | 1. Acetone, 2. Ethanol, 3. Mercury | Mercury, Ethanol, Acetone | Ethanol, Acetone, Mercury
 30 | Table salt | 801 | 1461 | Mercury | −39 | 357 | Aluminium | 660 | 2470 | 1. Mercury, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Mercury | Mercury, Aluminium, Table salt
 31 | Mercury | −39 | 357 | Ethanol | −114.5 | 78 | Acetic acid | 17 | 118 | 1. Ethanol, 2. Acetic acid, 3. Mercury | Mercury, Acetic acid, Ethanol | Ethanol, Mercury, Acetic acid
 32 | Mercury | −39 | 357 | Nitrogen | −210 | −196 | Water | 0 | 100 | 1. Nitrogen, 2. Water, 3. Mercury | Mercury, Water, Nitrogen | Nitrogen, Mercury, Water
-33 | Mercury | −39 | 357 | Acetic acid | 17 | 118 | Iron | 1539 | 3070 | 1. Acetic acid, 2. Mercury, 3. Iron | Iron, Mercury, Acetic acid | Mercury, Acetic acid, Iron
+33 | Mercury | −39 | 357 | Acetic acid | 17 | 118 | Iron | 1539 | 2861 | 1. Acetic acid, 2. Mercury, 3. Iron | Iron, Mercury, Acetic acid | Mercury, Acetic acid, Iron
 34 | Ethanol | −114.5 | 78 | Aluminium | 660 | 2470 | Table salt | 801 | 1461 | 1. Ethanol, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Ethanol | Ethanol, Aluminium, Table salt
 35 | Aluminium | 660 | 2470 | Acetone | −95 | 56 | Table salt | 801 | 1461 | 1. Acetone, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Acetone | Acetone, Aluminium, Table salt
 36 | Acetone | −95 | 56 | Water | 0 | 100 | Ethanol | −114.5 | 78 | 1. Acetone, 2. Ethanol, 3. Water | Water, Ethanol, Acetone | Ethanol, Acetone, Water
@@ -251,21 +251,21 @@ No. | a.name | a.ts | a.tv | b.name | b.ts | b.tv | c.name | c.ts | c.tv | Solut
 40 | Table salt | 801 | 1461 | Copper | 1085 | 2595 | Aluminium | 660 | 2470 | 1. Table salt, 2. Aluminium, 3. Copper | Copper, Aluminium, Table salt | Aluminium, Table salt, Copper
 41 | Copper | 1085 | 2595 | Ethanol | −114.5 | 78 | Acetone | −95 | 56 | 1. Acetone, 2. Ethanol, 3. Copper | Copper, Ethanol, Acetone | Ethanol, Acetone, Copper
 42 | Mercury | −39 | 357 | Aluminium | 660 | 2470 | Water | 0 | 100 | 1. Water, 2. Mercury, 3. Aluminium | Aluminium, Mercury, Water | Mercury, Water, Aluminium
-43 | Iron | 1539 | 3070 | Oxygen | −218 | −183 | Nitrogen | −210 | −196 | 1. Nitrogen, 2. Oxygen, 3. Iron | Iron, Oxygen, Nitrogen | Oxygen, Nitrogen, Iron
+43 | Iron | 1539 | 2861 | Oxygen | −218 | −183 | Nitrogen | −210 | −196 | 1. Nitrogen, 2. Oxygen, 3. Iron | Iron, Oxygen, Nitrogen | Oxygen, Nitrogen, Iron
 44 | Acetone | −95 | 56 | Mercury | −39 | 357 | Ethanol | −114.5 | 78 | 1. Acetone, 2. Ethanol, 3. Mercury | Mercury, Ethanol, Acetone | Ethanol, Acetone, Mercury
 45 | Aluminium | 660 | 2470 | Propane | −188 | −42 | Table salt | 801 | 1461 | 1. Propane, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Propane | Propane, Aluminium, Table salt
 46 | Ethanol | −114.5 | 78 | Acetic acid | 17 | 118 | Mercury | −39 | 357 | 1. Ethanol, 2. Acetic acid, 3. Mercury | Mercury, Acetic acid, Ethanol | Ethanol, Mercury, Acetic acid
 47 | Ethanol | −114.5 | 78 | Water | 0 | 100 | Acetone | −95 | 56 | 1. Acetone, 2. Ethanol, 3. Water | Water, Ethanol, Acetone | Ethanol, Acetone, Water
-48 | Nitrogen | −210 | −196 | Iron | 1539 | 3070 | Oxygen | −218 | −183 | 1. Nitrogen, 2. Oxygen, 3. Iron | Iron, Oxygen, Nitrogen | Oxygen, Nitrogen, Iron
+48 | Nitrogen | −210 | −196 | Iron | 1539 | 2861 | Oxygen | −218 | −183 | 1. Nitrogen, 2. Oxygen, 3. Iron | Iron, Oxygen, Nitrogen | Oxygen, Nitrogen, Iron
 49 | Aluminium | 660 | 2470 | Table salt | 801 | 1461 | Mercury | −39 | 357 | 1. Mercury, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Mercury | Mercury, Aluminium, Table salt
 50 | Acetone | −95 | 56 | Oxygen | −218 | −183 | Nitrogen | −210 | −196 | 1. Nitrogen, 2. Oxygen, 3. Acetone | Acetone, Oxygen, Nitrogen | Oxygen, Nitrogen, Acetone
-51 | Water | 0 | 100 | Mercury | −39 | 357 | Iron | 1539 | 3070 | 1. Water, 2. Mercury, 3. Iron | Iron, Mercury, Water | Mercury, Water, Iron
+51 | Water | 0 | 100 | Mercury | −39 | 357 | Iron | 1539 | 2861 | 1. Water, 2. Mercury, 3. Iron | Iron, Mercury, Water | Mercury, Water, Iron
 52 | Table salt | 801 | 1461 | Propane | −188 | −42 | Aluminium | 660 | 2470 | 1. Propane, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Propane | Propane, Aluminium, Table salt
 53 | Oxygen | −218 | −183 | Ethanol | −114.5 | 78 | Acetone | −95 | 56 | 1. Oxygen, 2. Acetone, 3. Ethanol | Ethanol, Acetone, Oxygen | Oxygen, Ethanol, Acetone
 54 | Ethanol | −114.5 | 78 | Acetone | −95 | 56 | Propane | −188 | −42 | 1. Propane, 2. Acetone, 3. Ethanol | Ethanol, Acetone, Propane | Propane, Ethanol, Acetone
 55 | Acetic acid | 17 | 118 | Copper | 1085 | 2595 | Mercury | −39 | 357 | 1. Acetic acid, 2. Mercury, 3. Copper | Copper, Mercury, Acetic acid | Mercury, Acetic acid, Copper
 56 | Ethanol | −114.5 | 78 | Table salt | 801 | 1461 | Aluminium | 660 | 2470 | 1. Ethanol, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Ethanol | Ethanol, Aluminium, Table salt
-57 | Acetone | −95 | 56 | Ethanol | −114.5 | 78 | Iron | 1539 | 3070 | 1. Acetone, 2. Ethanol, 3. Iron | Iron, Ethanol, Acetone | Ethanol, Acetone, Iron
+57 | Acetone | −95 | 56 | Ethanol | −114.5 | 78 | Iron | 1539 | 2861 | 1. Acetone, 2. Ethanol, 3. Iron | Iron, Ethanol, Acetone | Ethanol, Acetone, Iron
 58 | Oxygen | −218 | −183 | Copper | 1085 | 2595 | Nitrogen | −210 | −196 | 1. Nitrogen, 2. Oxygen, 3. Copper | Copper, Oxygen, Nitrogen | Oxygen, Nitrogen, Copper
 59 | Table salt | 801 | 1461 | Aluminium | 660 | 2470 | Oxygen | −218 | −183 | 1. Oxygen, 2. Table salt, 3. Aluminium | Aluminium, Table salt, Oxygen | Oxygen, Aluminium, Table salt
 60 | Propane | −188 | −42 | Oxygen | −218 | −183 | Nitrogen | −210 | −196 | 1. Nitrogen, 2. Oxygen, 3. Propane | Propane, Oxygen, Nitrogen | Oxygen, Nitrogen, Propane

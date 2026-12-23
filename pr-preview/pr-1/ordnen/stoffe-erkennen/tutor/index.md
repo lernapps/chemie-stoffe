@@ -43,7 +43,7 @@ Ein unbekanntes Pulver an seinen Eigenschaften erkennen und sehen, wofür Stoffe
 
 ### Der Fall: ein Glas ohne Etikett
 
-Im Laborschrank steht ein Glas mit weißem Pulver. Ein Schild fehlt. Wie bekommst du heraus, was darin ist?
+Im Laborschrank steht ein Glas mit weißem Pulver. Auf dem Glas klebt kein Schild. Wie findest du heraus, was darin ist?
 
 *Danach kannst du Stoffe an ihren Eigenschaften erkennen und passend verwenden.*
 

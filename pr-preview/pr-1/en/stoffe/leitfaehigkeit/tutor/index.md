@@ -43,7 +43,7 @@ Use two rods and a lamp to test which substances conduct electricity: as solids 
 
 ### Two white substances
 
-Two jars, no labels: one holds table salt, the other sugar. Can electricity help you tell them apart in the lab?
+Table salt and sugar look almost the same. A tester has two rods and a lamp. If current flows, the lamp lights up. Can you use it to tell the two apart?
 
 *After this page you can test with an experiment whether something conducts electricity.*
 

@@ -77,7 +77,7 @@ Deine Lehrkraft leitet **Gleichstrom** durch Wasser, also Strom, der immer in di
 
 Interaktiv: Zwei Rohre stehen in Wasser, A am Minuspol, B am Pluspol. Fließt Gleichstrom, sammelt sich in Rohr A doppelt so viel Gas wie in Rohr B.
 
-Dann kommen die Gasproben: Das Gas aus Rohr A (Minuspol) verbrennt bei der **Knallgasprobe** mit „Plopp“, es ist **Wasserstoff**. Im Gas aus Rohr B (Pluspol) flammt der Glimmspan auf (**Glimmspanprobe**), es ist **Sauerstoff**. Die Blasen waren also weder Wasserdampf noch Luft. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine Verbindung. Wasserstoff und Sauerstoff sind Elemente.
+Dann kommen die Gasproben: Das Gas aus Rohr A (Minuspol) verbrennt bei der **Knallgasprobe** mit „Plopp“, es ist **Wasserstoff**. Im Gas aus Rohr B (Pluspol) flammt der Glimmspan auf (**Glimmspanprobe**), es ist **Sauerstoff**. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine Verbindung. Wasserstoff und Sauerstoff sind Elemente.
 
 Zum Zerlegen einer Verbindung braucht es also ein **chemisches** Verfahren, etwa elektrischen Strom oder starkes Erhitzen. Dabei entstehen neue Stoffe mit neuen Eigenschaften.
 
@@ -106,10 +106,10 @@ Im nächsten Kapitel schaust du, woraus Stoffe bestehen.
 - Aufgabe: Vermute zuerst: Was bleibt, wenn Zucker im Reagenzglas stark erhitzt wird?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein weißer Stoff: Zucker, der nur geschmolzen war – Idee: „Erhitzen schmilzt nur.“ Schritt 2 und 3 prüfen das.
-  - ✗ Kein Stoff: Der Zucker ist ganz verbrannt – Idee: „Beim Verbrennen verschwindet Stoff.“ Schritt 3 prüft das.
-  - ✓ Ein schwarzer Stoff: etwas anderes als Zucker – Schritt 3 zeigt es.
-- Lösung: Ein schwarzer Stoff: etwas anderes als Zucker
+  - ✗ Weißer Zucker, der nur geschmolzen ist – Dahinter steckt die Idee „Erhitzen schmilzt nur.“ Schritt 2 und 3 prüfen das.
+  - ✗ Gar nichts, weil der Zucker ganz verbrennt – Dahinter steckt die Idee „Beim Verbrennen verschwindet Stoff.“ Schritt 3 prüft das.
+  - ✓ Ein schwarzer Stoff, der kein Zucker mehr ist – Schritt 3 zeigt es.
+- Lösung: Ein schwarzer Stoff, der kein Zucker mehr ist
 - Erklärung: Der Versuch zeigt, was stimmt.
 - Link: [../?via=tutor#vermuten-zucker](../?via=tutor#vermuten-zucker)
 
@@ -118,8 +118,8 @@ Im nächsten Kapitel schaust du, woraus Stoffe bestehen.
 - Aufgabe: Vermute zuerst: Der Strom ist an, und in beiden Rohren sammelt sich Gas. Wo sammelt sich mehr?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ In beiden Rohren gleich viel – Idee: „An beiden Polen passiert dasselbe.“ Schritt 3 prüft das.
-  - ✗ In Rohr B doppelt so viel wie in A – Idee: „Am Pluspol entsteht mehr, denn Plus heißt mehr.“ Schritt 3 prüft das.
+  - ✗ In beiden Rohren gleich viel – Dahinter steckt die Idee „An beiden Polen passiert dasselbe.“ Schritt 3 prüft das.
+  - ✗ In Rohr B doppelt so viel wie in A – Dahinter steckt die Idee „Am Pluspol entsteht mehr, denn Plus heißt mehr.“ Schritt 3 prüft das.
   - ✓ In Rohr A doppelt so viel wie in B – Schritt 3 zeigt es.
 - Lösung: In Rohr A doppelt so viel wie in B
 - Erklärung: Der Versuch zeigt, was stimmt.

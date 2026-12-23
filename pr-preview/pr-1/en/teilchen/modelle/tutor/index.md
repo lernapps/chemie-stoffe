@@ -43,7 +43,7 @@ Tell physical models from mental models and say what a model shows and what it d
 
 ### Is that a photo?
 
-A picture in the lab shows salt water. You see blue and orange balls in it. Is that a photo?
+Salt water looks clear. A picture shows blue and orange balls in it. Is that a photo?
 
 *After this page you can say what a model shows, what it leaves out and which kind it is.*
 

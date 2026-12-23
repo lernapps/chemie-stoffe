@@ -43,7 +43,7 @@ Identify an unknown powder by its properties and see what substances are good fo
 
 ### The case: a jar without a label
 
-A jar of white powder stands in the lab cupboard. It has no label. How can you find out what is inside?
+A jar of white powder stands in the lab cupboard. There is no label on the jar. How can you find out what is inside?
 
 *After this page you can identify substances by their properties and use them suitably.*
 

@@ -77,7 +77,7 @@ Your teacher passes **direct current** through water, that is, current that alwa
 
 Interactive: Two tubes stand in water, A at the minus pole, B at the plus pole. With direct current flowing, tube A collects twice as much gas as tube B.
 
-Then come the gas tests: the gas from tube A (minus pole) burns with a “pop” in the **squeaky pop test**, it is **hydrogen**. In the gas from tube B (plus pole) a glowing splint flares up (**glowing splint test**), it is **oxygen**. So the bubbles were neither water vapour nor air. From **one** substance **two** new ones have formed: water is a compound. Hydrogen and oxygen are elements.
+Then come the gas tests: the gas from tube A (minus pole) burns with a “pop” in the **squeaky pop test**, it is **hydrogen**. In the gas from tube B (plus pole) a glowing splint flares up (**glowing splint test**), it is **oxygen**. From **one** substance **two** new ones have formed: water is a compound. Hydrogen and oxygen are elements.
 
 So to split a compound you need a **chemical** method, such as electric current or strong heating. New substances with new properties are formed.
 
@@ -106,10 +106,10 @@ In the next chapter you look at what substances are made of.
 - Task: Guess first: what remains when sugar in a test tube is heated strongly?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A white substance: sugar that has only melted – Idea: “heating only melts”. Steps 2 and 3 test it.
-  - ✗ No substance: the sugar has burnt up completely – Idea: “burning makes matter vanish”. Step 3 tests it.
-  - ✓ A black substance: something other than sugar – Step 3 shows it.
-- Solution: A black substance: something other than sugar
+  - ✗ White sugar that has only melted – This is the idea “heating only melts”. Steps 2 and 3 test it.
+  - ✗ Nothing at all, as the sugar burns up completely – This is the idea “burning makes matter vanish”. Step 3 tests it.
+  - ✓ A black substance that is no longer sugar – Step 3 shows it.
+- Solution: A black substance that is no longer sugar
 - Explanation: The experiment shows what is right.
 - Link: [../?via=tutor#vermuten-zucker](../?via=tutor#vermuten-zucker)
 
@@ -118,8 +118,8 @@ In the next chapter you look at what substances are made of.
 - Task: Guess first: the current is on and gas collects in both tubes. Where does more collect?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The same amount in both tubes – Idea: “the same happens at both poles”. Step 3 tests it.
-  - ✗ Twice as much in tube B as in A – Idea: “more forms at the plus pole, because plus means more”. Step 3 tests it.
+  - ✗ The same amount in both tubes – This is the idea “the same happens at both poles”. Step 3 tests it.
+  - ✗ Twice as much in tube B as in A – This is the idea “more forms at the plus pole, because plus means more”. Step 3 tests it.
   - ✓ Twice as much in tube A as in B – Step 3 shows it.
 - Solution: Twice as much in tube A as in B
 - Explanation: The experiment shows what is right.
