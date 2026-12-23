@@ -124,3 +124,30 @@ entsprechen den deutschen. Klein: „just added takes you back.“ beginnt klein
   `verbindung-finden` zusätzlich alle 9 Fälle in der Datendatei gelesen.
 - Selbsteinschätzung: nur die Startseiten geöffnet (alle 200, 360 px breit), nicht durchgespielt.
 - Breite 1280 px, Tastatur, Vorlesen, Tutor-Seiten, Glossar, `lernapps check`, End-to-End-Tests, Ziehen mit der Maus.
+
+## Zweite Nachprüfung: Commit `0a41878`
+
+Stand `work` bei `0a41878`, 2026-12-23, derselbe Prüfer. Nur die geänderten Stellen, im Browser bei 360 px, deutsch und
+englisch: jede geänderte Vermutung und Übung einmal richtig und mindestens einmal falsch gelöst, die Texte davor gelesen,
+das Bild angesehen. `npx vp test run`: alle Tests bestehen. Geändert habe ich nur diese Datei.
+
+| Stelle | Stand | Beleg |
+|---|---|---|
+| M1 `vermuten-wasser` | **behoben** | Überschrift „Strom durch Wasser“; die Kästen nennen weder Wasser noch Sauerstoff oder Wasserstoff; drei Optionen gleicher Form („…, weil der Strom …“, 44 bis 50 Zeichen). Dass Wasser eine Verbindung ist, steht erst nach dem Versuch. Die Seitenbeschreibung sagt „Strom durch Wasser leiten“. |
+| M2 `vermuten-eindampfen` | **behoben** | Davor steht nur „Ist es noch da?“; „gelöst“ wird nach dem Versuch erklärt. Vier Optionen, neu „Eine Flüssigkeit, denn das Salz ist flüssig geworden“. Seitenbeschreibung und Zielsatz verraten nichts mehr. |
+| K1 `vermuten-pulver`, `vermuten-sieden` | behoben | Je zwei „Ja“ und „Nein“; alle drei Optionen beginnen mit „Beide“. |
+| K2 `bekannt-ungefaehrlich` | behoben | Zwei „Nicht zurück“ mit verschiedenem Grund. |
+| K3 `neues-modell` | behoben | Tischtennisbälle im Gebläse, kommen auf der Seite sonst nicht vor. |
+| K4 `wasser-fliesst` | behoben | „Was tun die Wasser-Teilchen, sodass Wasser fließt?“ |
+| K5 `geruch-pruefen` | behoben | „kann schaden“; englisch stand schon „can harm“. |
+| K6 `verbindung-finden` | behoben | „Jedes Verfahren liefert nur wieder diesen Stoff“ statt der Definition; Meldung zur Siedetemperatur und Lösungsschritt für das Element ergänzt. |
+| K7 Bild `teilchen-modelle.svg` | behoben | Der Bildnachweis liegt unter den Murmeln, nicht mehr darauf. |
+| K8 `drei-glaeser` | behoben | „Deine Lehrkraft hat nur Glimmspan und Kalkwasser.“ |
+
+Die weiteren Änderungen desselben Commits verraten ebenfalls nichts mehr: `vermuten-zucker` (Frage davor „Was wird aus
+ihm in großer Hitze?“, drei Optionen gleicher Form), `vermuten-dichte` (vierte Option, Gegenstück zur richtigen),
+`vermuten-farbe`, `vermuten-erhitzen` (beide Seiten), `vermuten-schmelzen` und `vermuten-berg` (Text davor ohne Hinweis),
+Beschreibungen von `schmelzen-sieden`, `reinstoffe-gemische`, `stoffeigenschaften`, `teilchenmodell`.
+
+**Muss vor dem Merge: nichts mehr offen.** Unverändert und in `PLAN.md` genannt: Die Ergebnistabellen stehen offen unter
+jedem Versuch. Nicht geprüft: wie oben; dazu die Startseite mit den neuen Beschreibungen nur im Diff gelesen.
