@@ -1,11 +1,235 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: &id001
+title:
   de: Zustand vorhersagen
   en: Predicting the state
-description: *id001
+description:
+  de: Aus Temperatur und Druck vorhersagen, ob ein Stoff fest, flüssig oder gasförmig ist.
+  en: Predict from temperature and pressure whether a substance is solid, liquid or gas.
 competencies:
   - aggregatzustand-bei-aeusseren-bedingungen
 blocks:
+  - type: section
+    id: warum
+    title:
+      de: Nudeln am Berg
+      en: Pasta on a mountain
+    blocks:
+      - type: text
+        text:
+          de:
+            Auf der **Zugspitze**, fast 3000 m hoch, will jemand Nudeln kochen. Das Wasser siedet, und doch dauert es länger
+            als zu Hause.
+          en: On the **Zugspitze**, almost 3000 m high, someone wants to cook pasta. The water boils, and still it takes
+            longer than at home.
+      - type: single-choice
+        id: vermuten-berg
+        text:
+          de: "Vermute zuerst: Das Wasser auf der Zugspitze siedet. Was zeigt das Thermometer?"
+          en: "Guess first: the water on the Zugspitze is boiling. What does the thermometer show?"
+        options:
+          - text:
+              de: Genau 100 °C, wie überall.
+              en: Exactly 100 °C, as everywhere.
+            correct: false
+            info:
+              de: "Idee: „Wasser siedet immer bei 100 °C.“ Schritt 2 prüft das."
+              en: "Idea: “water always boils at 100 °C”. Step 2 tests it."
+          - text:
+              de: Weniger als 100 °C.
+              en: Less than 100 °C.
+            correct: true
+            info:
+              de: Schritt 2 zeigt es.
+              en: Step 2 shows it.
+          - text:
+              de: Mehr als 100 °C, weil die Luft oben dünn ist.
+              en: More than 100 °C, because the air up there is thin.
+            correct: false
+            info:
+              de: "Idee: „Dünne Luft heizt stärker.“ Schritt 2 prüft das."
+              en: "Idea: “thin air heats more”. Step 2 tests it."
+        explanation:
+          de: Der Versuch zeigt, was stimmt.
+          en: The experiment shows what is right.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete:
+            - brenner
+            - thermometer
+          sicherheit:
+            - schutzbrille
+          schritte:
+            - satz:
+                de: Wasser siedet am Meer. Das Thermometer zeigt 100 °C.
+                en: Water boils by the sea. The thermometer shows 100 °C.
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                blasen: true
+              stand:
+                thermometer: 100
+                brenner: true
+            - satz:
+                de: Wasser siedet auf der Zugspitze. Das Thermometer zeigt etwa 90 °C.
+                en: Water boils on the Zugspitze. The thermometer shows about 90 °C.
+              inhalt:
+                fluessig: 0.6
+                farbe: wasser
+                blasen: true
+              stand:
+                thermometer: 90
+                brenner: true
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            thermometer:
+              de: "Thermometer: {t} °C"
+              en: "Thermometer: {t} °C"
+            brennerAn:
+              de: Brenner an
+              en: Burner on
+            brennerAus:
+              de: Brenner aus
+              en: Burner off
+        nojs:
+          de: "Siedendes Wasser: am Meer 100 °C, auf der Zugspitze etwa 90 °C."
+          en: "Boiling water: 100 °C by the sea, about 90 °C on the Zugspitze."
+      - type: note
+        title:
+          de: "Gefahr: Brenner und heißes Wasser"
+          en: "Danger: burner and hot water"
+        blocks:
+          - type: text
+            text:
+              de:
+                Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Heißes Wasser und heißer Dampf verbrühen
+                die Haut. Baue den Versuch nicht zu Hause nach.
+              en:
+                Heat things only in class with your teacher and wear safety goggles. Hot water and hot steam scald the skin.
+                Do not repeat the experiment at home.
+  - type: section
+    id: regel
+    title:
+      de: Temperatur und Druck
+      en: Temperature and pressure
+    blocks:
+      - type: text
+        text:
+          de: "Ob ein Stoff fest, flüssig oder gasförmig ist, erkennst du durch zwei Vergleiche:"
+          en: "Whether a substance is solid, liquid or gas, you find out by two comparisons:"
+      - type: figure
+        image:
+          de: images/zustaende-strahl-de.svg
+          en: images/zustaende-strahl-en.svg
+        alt:
+          de:
+            "Temperaturstrahl: unterhalb der Schmelztemperatur fest, zwischen Schmelz- und Siedetemperatur flüssig, oberhalb
+            der Siedetemperatur gasförmig."
+          en:
+            "Temperature line: solid below the melting temperature, liquid between melting and boiling temperature, gas
+            above the boiling temperature."
+        caption:
+          de: Ebene Stoff. Die beiden Marken sind bei jedem Stoff anders.
+          en: Substance level. The two marks are different for every substance.
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: "Es gibt aber noch eine zweite Größe: den **Luftdruck**. Die Luft über der Flüssigkeit drückt auf sie. Auf
+            dem Berg liegt weniger Luft darüber, deshalb ist der Druck kleiner. Dampfblasen entstehen dann schon bei niedrigerer
+            Temperatur.
+
+
+            Im **Schnellkochtopf** ist es umgekehrt: Der Deckel schließt dicht, der Dampf kann nicht weg, und der Druck steigt.
+            Darum siedet Wasser erst bei höherer Temperatur."
+          en: "There is a second quantity: **air pressure**. The air above the liquid presses on it. On a mountain there
+            is less air above, so the pressure is lower. Then bubbles of vapour form at a lower temperature already.
+
+
+            In a **pressure cooker** it is the other way round: the lid seals tight, the vapour cannot escape and the pressure
+            rises. So water only boils at a higher temperature."
+      - type: table
+        caption:
+          de: Wo siedet Wasser bei welcher Temperatur?
+          en: Where does water boil at which temperature?
+        header:
+          - de: Ort
+            en: Place
+          - de: Druck
+            en: Pressure
+          - de: Wasser siedet bei
+            en: Water boils at
+        rowHeaders: true
+        rows:
+          - - de: Mount Everest
+              en: Mount Everest
+            - de: etwa 312 hPa
+              en: about 312 hPa
+            - de: etwa 70 °C
+              en: about 70 °C
+          - - de: Zugspitze
+              en: Zugspitze
+            - de: etwa 700 hPa
+              en: about 700 hPa
+            - de: etwa 90 °C
+              en: about 90 °C
+          - - de: Meeresspiegel
+              en: Sea level
+            - de: 1013 hPa
+              en: 1013 hPa
+            - de: 100 °C
+              en: 100 °C
+          - - de: Schnellkochtopf
+              en: Pressure cooker
+            - de: etwa 1800 hPa
+              en: about 1800 hPa
+            - de: etwa 117 °C
+              en: about 117 °C
+      - type: text
+        text:
+          de:
+            "„hPa“ ist die Einheit des Drucks. Je größer die Zahl, desto stärker der Druck. In den folgenden Aufgaben gilt:
+            Ohne Angabe ist normaler Druck gemeint."
+          en:
+            "“hPa” is the unit of pressure. The bigger the number, the stronger the pressure. In the tasks below: if nothing
+            is said, normal pressure is meant."
+  - type: section
+    id: beispiel
+    title:
+      de: Zustand vorhersagen
+      en: Predicting the state
+    blocks:
+      - type: text
+        text:
+          de:
+            "Ethanol schmilzt bei −114,5 °C und siedet bei 78 °C. In welchem Zustand ist es bei 90 °C? Die 90 °C liegen
+            **über** der Siedetemperatur, also ist Ethanol gasförmig. Bei −130 °C liegt die Temperatur **unter** der Schmelztemperatur:
+            Ethanol ist fest."
+          en:
+            "Ethanol melts at −114.5 °C and boils at 78 °C. What state is it in at 90 °C? 90 °C is **above** the boiling
+            temperature, so ethanol is a gas. At −130 °C the temperature is **below** the melting temperature: ethanol is
+            solid."
   - type: section
     id: uebung
     title:
@@ -13,25 +237,181 @@ blocks:
       en: Practice
     blocks:
       - type: single-choice
-        id: platzhalter
+        id: berg-kochen
         text:
-          de: Diese Seite ist im Aufbau. Was stimmt?
-          en: This page is under construction. What is true?
-        explanation:
-          de: Platzhalter, wird ersetzt.
-          en: Placeholder, will be replaced.
+          de: Warum dauert das Nudelkochen auf der Zugspitze länger?
+          en: Why does cooking pasta take longer on the Zugspitze?
         options:
           - text:
-              de: Die Seite ist im Aufbau.
-              en: The page is under construction.
-            correct: true
-            info:
-              de: Richtig, der Inhalt folgt.
-              en: Right, the content follows.
-          - text:
-              de: Die Seite ist fertig.
-              en: The page is finished.
+              de: Der Herd liefert auf dem Berg weniger Wärme.
+              en: The stove gives less heat on the mountain.
             correct: false
             info:
-              de: Nein, hier fehlt noch der Inhalt.
-              en: No, the content is still missing.
+              de: Das Wasser siedet ja. Schau, wie heiß es dabei ist.
+              en: The water does boil. Look at how hot it is then.
+          - text:
+              de: Das Wasser braucht länger, bis es überhaupt siedet.
+              en: The water takes longer until it boils at all.
+            correct: false
+            info:
+              de: Die Siedetemperatur ist dort niedriger, nicht höher.
+              en: The boiling temperature is lower there, not higher.
+          - text:
+              de: Das siedende Wasser ist dort weniger heiß als zu Hause.
+              en: The boiling water is less hot there than at home.
+            correct: true
+            info:
+              de: Weniger Druck, niedrigere Siedetemperatur.
+              en: Less pressure, lower boiling temperature.
+          - text:
+              de: Die Nudeln schwimmen in dünner Luft oben.
+              en: The pasta floats up in the thin air.
+            correct: false
+            info:
+              de: Gefragt ist, wie heiß das Wasser ist.
+              en: The question is how hot the water is.
+        explanation:
+          de: Die Siedetemperatur hängt vom Druck ab.
+          en: The boiling temperature depends on the pressure.
+        links:
+          - title:
+              de: Sieden und Kondensieren (Lernhelfer)
+              en: Boiling and condensing (Lernhelfer, German)
+            url: https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/sieden-und-kondensieren
+      - type: generated
+        id: zustand-bestimmen
+        practice:
+          de: "Übe selbst, mit immer neuen Temperaturen:"
+          en: "Practise with new temperatures every time:"
+        given:
+          f:
+            pick: 1
+            from:
+              data: zustaende-temperaturen
+        task:
+          text:
+            de:
+              "Normaler Druck, {{f.t}} °C. Welcher Stoff ist bei dieser Temperatur flüssig? In Klammern stehen Schmelz-
+              und Siedetemperatur: {{f.a}} ({{f.as}} °C / {{f.av}} °C) · {{f.b}} ({{f.bs}} °C / {{f.bv}} °C) · {{f.c}} ({{f.cs}}
+              °C / {{f.cv}} °C) · {{f.d}} ({{f.ds}} °C / {{f.dv}} °C)"
+            en:
+              "Normal pressure, {{f.t}} °C. Which substance is liquid at this temperature? In brackets: melting and boiling
+              temperature. {{f.a}} ({{f.as}} °C / {{f.av}} °C) · {{f.b}} ({{f.bs}} °C / {{f.bv}} °C) · {{f.c}} ({{f.cs}}
+              °C / {{f.cv}} °C) · {{f.d}} ({{f.ds}} °C / {{f.dv}} °C)"
+        answer:
+          value: f.richtig
+          compare:
+            choice: "[f.a, f.b, f.c, f.d]"
+        mistakes:
+          - value: f.fest
+            message:
+              de: Bei diesem Stoff liegt die Temperatur noch unter der Schmelztemperatur. Vergleiche mit beiden Werten.
+              en: For this substance the temperature is still below the melting temperature. Compare with both values.
+          - value: f.gas
+            message:
+              de: Bei diesem Stoff liegt die Temperatur schon über der Siedetemperatur. Vergleiche mit beiden Werten.
+              en: For this substance the temperature is already above the boiling temperature. Compare with both values.
+        hint:
+          de: Flüssig ist ein Stoff nur, wenn die Temperatur zwischen seinen beiden Werten liegt. Vorsicht bei Minuszahlen.
+          en: A substance is liquid only if the temperature lies between its two values. Take care with negative numbers.
+        steps:
+          - de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < {{f.t}} °C < Siedetemperatur."
+            en: "Find the substance with: melting temperature < {{f.t}} °C < boiling temperature."
+          - de: Das ist {{answer}}.
+            en: That is {{answer}}.
+      - type: ordering
+        id: orte-ordnen
+        text:
+          de: Ordne nach der Temperatur, bei der Wasser siedet. Beginne mit der niedrigsten.
+          en: Order by the temperature at which water boils. Start with the lowest.
+        items:
+          - de: Everest
+            en: Everest
+          - de: Zugspitze
+            en: Zugspitze
+          - de: Am Meer
+            en: By the sea
+          - de: Drucktopf
+            en: Pressure pot
+        explanation:
+          de: Je größer der Druck, desto höher die Siedetemperatur.
+          en: The higher the pressure, the higher the boiling temperature.
+        hint:
+          de: Überlege zuerst, wo der Druck am kleinsten und wo er am größten ist.
+          en: First think about where the pressure is smallest and where it is largest.
+      - type: single-choice
+        id: wasser-zugspitze
+        text:
+          de:
+            Auf der Zugspitze soll Wasser auf 95 °C gebracht werden, in einem offenen Topf. In welchem Zustand ist Wasser
+            dort bei 95 °C?
+          en: On the Zugspitze, water is to be brought to 95 °C in an open pot. What state is water in at 95 °C there?
+        options:
+          - text:
+              de: Flüssig, denn 95 °C liegt unter 100 °C.
+              en: Liquid, because 95 °C is below 100 °C.
+            correct: false
+            info:
+              de: 100 °C gilt nur bei 1013 hPa. Nimm den Wert dieses Ortes aus der Tabelle.
+              en: 100 °C only holds at 1013 hPa. Use the value for this place from the table.
+          - text:
+              de: Gasförmig, denn 95 °C liegt über der Siedetemperatur dort.
+              en: Gas, because 95 °C is above the boiling temperature there.
+            correct: true
+            info:
+              de: Im offenen Topf siedet es schon vorher weg.
+              en: In an open pot it boils away before that.
+          - text:
+              de: Fest, denn der Druck ist oben sehr klein.
+              en: Solid, because the pressure up there is very small.
+            correct: false
+            info:
+              de: Der Druck verschiebt hier das Sieden. Die Temperatur ist weit über 0 °C.
+              en: Here pressure shifts boiling. The temperature is far above 0 °C.
+        explanation:
+          de: Vergleiche mit der Siedetemperatur des Ortes, nicht mit 100 °C.
+          en: Compare with the boiling temperature of the place, not with 100 °C.
+        links:
+          - title:
+              de: Sieden und Kondensieren (Lernhelfer)
+              en: Boiling and condensing (Lernhelfer, German)
+            url: https://www.lernhelfer.de/schuelerlexikon/chemie/artikel/sieden-und-kondensieren
+      - type: single-choice
+        id: wasser-schnellkochtopf
+        text:
+          de:
+            Im Schnellkochtopf hat das Wasser 110 °C. Der Topf ist dicht und arbeitet normal. In welchem Zustand ist das
+            Wasser?
+          en:
+            In a pressure cooker the water is at 110 °C. The cooker is sealed and working normally. What state is the water
+            in?
+        options:
+          - text:
+              de: Gasförmig, denn 110 °C liegt über 100 °C.
+              en: Gas, because 110 °C is above 100 °C.
+            correct: false
+            info:
+              de: Im Topf ist der Druck höher als normal. Schau in die Zeile Schnellkochtopf.
+              en: The pressure in the cooker is higher than normal. Look at its row in the table.
+          - text:
+              de: Fest, denn der große Druck presst es zusammen.
+              en: Solid, because the high pressure squeezes it.
+            correct: false
+            info:
+              de: Der Druck verschiebt hier das Sieden. Die Temperatur ist weit über 0 °C.
+              en: Here pressure shifts boiling. The temperature is far above 0 °C.
+          - text:
+              de: Flüssig, denn 110 °C liegt unter der Siedetemperatur dort.
+              en: Liquid, because 110 °C is below the boiling temperature there.
+            correct: true
+            info:
+              de: Darum gart das Essen bei mehr als 100 °C.
+              en: That is why food cooks at more than 100 °C.
+        explanation:
+          de: Der Druck im Topf hebt die Siedetemperatur an.
+          en: The pressure in the cooker raises the boiling temperature.
+        links:
+          - title:
+              de: Schnellkochtopf (Wikipedia)
+              en: Pressure cooker (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Schnellkochtopf

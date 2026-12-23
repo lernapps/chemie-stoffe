@@ -1,0 +1,480 @@
+- t: -190
+  richtig:
+    de: Sauerstoff
+    en: Oxygen
+  fest:
+    de: Kochsalz
+    en: Table salt
+  gas:
+    de: Stickstoff
+    en: Nitrogen
+  a:
+    de: Stickstoff
+    en: Nitrogen
+  as: -210
+  av: -196
+  b:
+    de: Kochsalz
+    en: Table salt
+  bs: 801
+  bv: 1461
+  c:
+    de: Sauerstoff
+    en: Oxygen
+  cs: -218
+  cv: -183
+  d:
+    de: Wasser
+    en: Water
+  ds: 0
+  dv: 100
+- t: -160
+  richtig:
+    de: Propan
+    en: Propane
+  fest:
+    de: Eisen
+    en: Iron
+  gas:
+    de: Sauerstoff
+    en: Oxygen
+  a:
+    de: Propan
+    en: Propane
+  as: -188
+  av: -42
+  b:
+    de: Eisen
+    en: Iron
+  bs: 1539
+  bv: 3070
+  c:
+    de: Wasser
+    en: Water
+  cs: 0
+  cv: 100
+  d:
+    de: Sauerstoff
+    en: Oxygen
+  ds: -218
+  dv: -183
+- t: -100
+  richtig:
+    de: Butan
+    en: Butane
+  fest:
+    de: Essigsäure
+    en: Acetic acid
+  gas:
+    de: Stickstoff
+    en: Nitrogen
+  a:
+    de: Stickstoff
+    en: Nitrogen
+  as: -210
+  av: -196
+  b:
+    de: Essigsäure
+    en: Acetic acid
+  bs: 17
+  bv: 118
+  c:
+    de: Butan
+    en: Butane
+  cs: -138
+  cv: -1
+  d:
+    de: Wasser
+    en: Water
+  ds: 0
+  dv: 100
+- t: -60
+  richtig:
+    de: Aceton
+    en: Acetone
+  fest:
+    de: Kochsalz
+    en: Table salt
+  gas:
+    de: Sauerstoff
+    en: Oxygen
+  a:
+    de: Sauerstoff
+    en: Oxygen
+  as: -218
+  av: -183
+  b:
+    de: Kochsalz
+    en: Table salt
+  bs: 801
+  bv: 1461
+  c:
+    de: Wasser
+    en: Water
+  cs: 0
+  cv: 100
+  d:
+    de: Aceton
+    en: Acetone
+  ds: -95
+  dv: 56
+- t: -20
+  richtig:
+    de: Ethanol
+    en: Ethanol
+  fest:
+    de: Wasser
+    en: Water
+  gas:
+    de: Propan
+    en: Propane
+  a:
+    de: Propan
+    en: Propane
+  as: -188
+  av: -42
+  b:
+    de: Wasser
+    en: Water
+  bs: 0
+  bv: 100
+  c:
+    de: Ethanol
+    en: Ethanol
+  cs: -114.5
+  cv: 78
+  d:
+    de: Stickstoff
+    en: Nitrogen
+  ds: -210
+  dv: -196
+- t: 10
+  richtig:
+    de: Quecksilber
+    en: Mercury
+  fest:
+    de: Eisen
+    en: Iron
+  gas:
+    de: Stickstoff
+    en: Nitrogen
+  a:
+    de: Eisen
+    en: Iron
+  as: 1539
+  av: 3070
+  b:
+    de: Quecksilber
+    en: Mercury
+  bs: -39
+  bv: 357
+  c:
+    de: Stickstoff
+    en: Nitrogen
+  cs: -210
+  cv: -196
+  d:
+    de: Sauerstoff
+    en: Oxygen
+  ds: -218
+  dv: -183
+- t: 30
+  richtig:
+    de: Essigsäure
+    en: Acetic acid
+  fest:
+    de: Eisen
+    en: Iron
+  gas:
+    de: Stickstoff
+    en: Nitrogen
+  a:
+    de: Eisen
+    en: Iron
+  as: 1539
+  av: 3070
+  b:
+    de: Kupfer
+    en: Copper
+  bs: 1085
+  bv: 2595
+  c:
+    de: Stickstoff
+    en: Nitrogen
+  cs: -210
+  cv: -196
+  d:
+    de: Essigsäure
+    en: Acetic acid
+  ds: 17
+  dv: 118
+- t: 60
+  richtig:
+    de: Quecksilber
+    en: Mercury
+  fest:
+    de: Kochsalz
+    en: Table salt
+  gas:
+    de: Sauerstoff
+    en: Oxygen
+  a:
+    de: Quecksilber
+    en: Mercury
+  as: -39
+  av: 357
+  b:
+    de: Sauerstoff
+    en: Oxygen
+  bs: -218
+  bv: -183
+  c:
+    de: Kochsalz
+    en: Table salt
+  cs: 801
+  cv: 1461
+  d:
+    de: Eisen
+    en: Iron
+  ds: 1539
+  dv: 3070
+- t: 70
+  richtig:
+    de: Ethanol
+    en: Ethanol
+  fest:
+    de: Kochsalz
+    en: Table salt
+  gas:
+    de: Aceton
+    en: Acetone
+  a:
+    de: Aceton
+    en: Acetone
+  as: -95
+  av: 56
+  b:
+    de: Kochsalz
+    en: Table salt
+  bs: 801
+  bv: 1461
+  c:
+    de: Eisen
+    en: Iron
+  cs: 1539
+  cv: 3070
+  d:
+    de: Ethanol
+    en: Ethanol
+  ds: -114.5
+  dv: 78
+- t: 90
+  richtig:
+    de: Essigsäure
+    en: Acetic acid
+  fest:
+    de: Eisen
+    en: Iron
+  gas:
+    de: Propan
+    en: Propane
+  a:
+    de: Essigsäure
+    en: Acetic acid
+  as: 17
+  av: 118
+  b:
+    de: Propan
+    en: Propane
+  bs: -188
+  bv: -42
+  c:
+    de: Eisen
+    en: Iron
+  cs: 1539
+  cv: 3070
+  d:
+    de: Sauerstoff
+    en: Oxygen
+  ds: -218
+  dv: -183
+- t: 110
+  richtig:
+    de: Essigsäure
+    en: Acetic acid
+  fest:
+    de: Kochsalz
+    en: Table salt
+  gas:
+    de: Wasser
+    en: Water
+  a:
+    de: Kochsalz
+    en: Table salt
+  as: 801
+  av: 1461
+  b:
+    de: Wasser
+    en: Water
+  bs: 0
+  bv: 100
+  c:
+    de: Essigsäure
+    en: Acetic acid
+  cs: 17
+  cv: 118
+  d:
+    de: Eisen
+    en: Iron
+  ds: 1539
+  dv: 3070
+- t: 200
+  richtig:
+    de: Quecksilber
+    en: Mercury
+  fest:
+    de: Eisen
+    en: Iron
+  gas:
+    de: Propan
+    en: Propane
+  a:
+    de: Eisen
+    en: Iron
+  as: 1539
+  av: 3070
+  b:
+    de: Propan
+    en: Propane
+  bs: -188
+  bv: -42
+  c:
+    de: Wasser
+    en: Water
+  cs: 0
+  cv: 100
+  d:
+    de: Quecksilber
+    en: Mercury
+  ds: -39
+  dv: 357
+- t: 700
+  richtig:
+    de: Aluminium
+    en: Aluminium
+  fest:
+    de: Eisen
+    en: Iron
+  gas:
+    de: Wasser
+    en: Water
+  a:
+    de: Wasser
+    en: Water
+  as: 0
+  av: 100
+  b:
+    de: Aceton
+    en: Acetone
+  bs: -95
+  bv: 56
+  c:
+    de: Aluminium
+    en: Aluminium
+  cs: 660
+  cv: 2470
+  d:
+    de: Eisen
+    en: Iron
+  ds: 1539
+  dv: 3070
+- t: 900
+  richtig:
+    de: Kochsalz
+    en: Table salt
+  fest:
+    de: Eisen
+    en: Iron
+  gas:
+    de: Aceton
+    en: Acetone
+  a:
+    de: Kochsalz
+    en: Table salt
+  as: 801
+  av: 1461
+  b:
+    de: Aceton
+    en: Acetone
+  bs: -95
+  bv: 56
+  c:
+    de: Wasser
+    en: Water
+  cs: 0
+  cv: 100
+  d:
+    de: Eisen
+    en: Iron
+  ds: 1539
+  dv: 3070
+- t: 1200
+  richtig:
+    de: Kupfer
+    en: Copper
+  fest:
+    de: Eisen
+    en: Iron
+  gas:
+    de: Wasser
+    en: Water
+  a:
+    de: Eisen
+    en: Iron
+  as: 1539
+  av: 3070
+  b:
+    de: Kupfer
+    en: Copper
+  bs: 1085
+  bv: 2595
+  c:
+    de: Wasser
+    en: Water
+  cs: 0
+  cv: 100
+  d:
+    de: Propan
+    en: Propane
+  ds: -188
+  dv: -42
+- t: 1300
+  richtig:
+    de: Aluminium
+    en: Aluminium
+  fest:
+    de: Eisen
+    en: Iron
+  gas:
+    de: Wasser
+    en: Water
+  a:
+    de: Wasser
+    en: Water
+  as: 0
+  av: 100
+  b:
+    de: Eisen
+    en: Iron
+  bs: 1539
+  bv: 3070
+  c:
+    de: Ethanol
+    en: Ethanol
+  cs: -114.5
+  cv: 78
+  d:
+    de: Aluminium
+    en: Aluminium
+  ds: 660
+  dv: 2470

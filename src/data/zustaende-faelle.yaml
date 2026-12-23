@@ -1,0 +1,324 @@
+- fall:
+    de: Ein Lötdraht wird unter dem heißen Lötkolben zu einem glänzenden Tropfen.
+    en: A solder wire turns into a shiny drop under a hot soldering iron.
+  name:
+    de: Schmelzen
+    en: melting
+  gegen:
+    de: Erstarren
+    en: freezing
+  vorher:
+    de: fest
+    en: solid
+  nachher:
+    de: flüssig
+    en: liquid
+  a:
+    de: Schmelzen
+    en: melting
+  b:
+    de: Kondensieren
+    en: condensing
+  c:
+    de: Sublimieren
+    en: subliming
+  d:
+    de: Erstarren
+    en: freezing
+- fall:
+    de: Butter in der heißen Pfanne verläuft.
+    en: Butter spreads out in a hot pan.
+  name:
+    de: Schmelzen
+    en: melting
+  gegen:
+    de: Erstarren
+    en: freezing
+  vorher:
+    de: fest
+    en: solid
+  nachher:
+    de: flüssig
+    en: liquid
+  a:
+    de: Sublimieren
+    en: subliming
+  b:
+    de: Verdampfen
+    en: vaporising
+  c:
+    de: Erstarren
+    en: freezing
+  d:
+    de: Schmelzen
+    en: melting
+- fall:
+    de: Aus flüssigem Zinn in einer Form wird eine harte Figur.
+    en: Liquid tin in a mould becomes a hard figure.
+  name:
+    de: Erstarren
+    en: freezing
+  gegen:
+    de: Schmelzen
+    en: melting
+  vorher:
+    de: flüssig
+    en: liquid
+  nachher:
+    de: fest
+    en: solid
+  a:
+    de: Erstarren
+    en: freezing
+  b:
+    de: Schmelzen
+    en: melting
+  c:
+    de: Kondensieren
+    en: condensing
+  d:
+    de: Verdampfen
+    en: vaporising
+- fall:
+    de: Lava kühlt ab und wird zu Gestein.
+    en: Lava cools down and becomes rock.
+  name:
+    de: Erstarren
+    en: freezing
+  gegen:
+    de: Schmelzen
+    en: melting
+  vorher:
+    de: flüssig
+    en: liquid
+  nachher:
+    de: fest
+    en: solid
+  a:
+    de: Sublimieren
+    en: subliming
+  b:
+    de: Resublimieren
+    en: deposition
+  c:
+    de: Erstarren
+    en: freezing
+  d:
+    de: Schmelzen
+    en: melting
+- fall:
+    de: Ein feuchtes Tafelstück ist nach ein paar Minuten trocken.
+    en: A wet patch on the blackboard is dry after a few minutes.
+  name:
+    de: Verdampfen
+    en: vaporising
+  gegen:
+    de: Kondensieren
+    en: condensing
+  vorher:
+    de: flüssig
+    en: liquid
+  nachher:
+    de: gasförmig
+    en: gas
+  a:
+    de: Kondensieren
+    en: condensing
+  b:
+    de: Sublimieren
+    en: subliming
+  c:
+    de: Resublimieren
+    en: deposition
+  d:
+    de: Verdampfen
+    en: vaporising
+- fall:
+    de: Parfüm auf der Haut ist bald nicht mehr zu sehen und riecht im Zimmer.
+    en: Perfume on the skin soon cannot be seen and you smell it in the room.
+  name:
+    de: Verdampfen
+    en: vaporising
+  gegen:
+    de: Kondensieren
+    en: condensing
+  vorher:
+    de: flüssig
+    en: liquid
+  nachher:
+    de: gasförmig
+    en: gas
+  a:
+    de: Erstarren
+    en: freezing
+  b:
+    de: Sublimieren
+    en: subliming
+  c:
+    de: Kondensieren
+    en: condensing
+  d:
+    de: Verdampfen
+    en: vaporising
+- fall:
+    de: Die Brille beschlägt, wenn du aus der Kälte in ein warmes Zimmer kommst.
+    en: Your glasses fog up when you come from the cold into a warm room.
+  name:
+    de: Kondensieren
+    en: condensing
+  gegen:
+    de: Verdampfen
+    en: vaporising
+  vorher:
+    de: gasförmig
+    en: gas
+  nachher:
+    de: flüssig
+    en: liquid
+  a:
+    de: Kondensieren
+    en: condensing
+  b:
+    de: Verdampfen
+    en: vaporising
+  c:
+    de: Sublimieren
+    en: subliming
+  d:
+    de: Erstarren
+    en: freezing
+- fall:
+    de: Am Morgen liegt Tau auf dem Gras, obwohl es nicht geregnet hat.
+    en: In the morning there is dew on the grass although it did not rain.
+  name:
+    de: Kondensieren
+    en: condensing
+  gegen:
+    de: Verdampfen
+    en: vaporising
+  vorher:
+    de: gasförmig
+    en: gas
+  nachher:
+    de: flüssig
+    en: liquid
+  a:
+    de: Resublimieren
+    en: deposition
+  b:
+    de: Verdampfen
+    en: vaporising
+  c:
+    de: Kondensieren
+    en: condensing
+  d:
+    de: Sublimieren
+    en: subliming
+- fall:
+    de: Gefrorene Wäsche wird bei Frost trocken, ohne aufzutauen.
+    en: Frozen washing dries in frost without thawing.
+  name:
+    de: Sublimieren
+    en: subliming
+  gegen:
+    de: Resublimieren
+    en: deposition
+  vorher:
+    de: fest
+    en: solid
+  nachher:
+    de: gasförmig
+    en: gas
+  a:
+    de: Schmelzen
+    en: melting
+  b:
+    de: Sublimieren
+    en: subliming
+  c:
+    de: Kondensieren
+    en: condensing
+  d:
+    de: Resublimieren
+    en: deposition
+- fall:
+    de: Schnee auf einem Dach wird bei Frost und Wind weniger, ohne dass Wasser läuft.
+    en: Snow on a roof shrinks in frost and wind, with no water running off.
+  name:
+    de: Sublimieren
+    en: subliming
+  gegen:
+    de: Resublimieren
+    en: deposition
+  vorher:
+    de: fest
+    en: solid
+  nachher:
+    de: gasförmig
+    en: gas
+  a:
+    de: Sublimieren
+    en: subliming
+  b:
+    de: Resublimieren
+    en: deposition
+  c:
+    de: Verdampfen
+    en: vaporising
+  d:
+    de: Kondensieren
+    en: condensing
+- fall:
+    de: Im Gefrierfach wächst Reif aus der Luftfeuchtigkeit.
+    en: In the freezer frost grows from the moisture in the air.
+  name:
+    de: Resublimieren
+    en: deposition
+  gegen:
+    de: Sublimieren
+    en: subliming
+  vorher:
+    de: gasförmig
+    en: gas
+  nachher:
+    de: fest
+    en: solid
+  a:
+    de: Resublimieren
+    en: deposition
+  b:
+    de: Sublimieren
+    en: subliming
+  c:
+    de: Kondensieren
+    en: condensing
+  d:
+    de: Verdampfen
+    en: vaporising
+- fall:
+    de: In einer frostigen Nacht wachsen Eiskristalle aus der Luft an der Fensterscheibe.
+    en: On a frosty night ice crystals grow out of the air on the window pane.
+  name:
+    de: Resublimieren
+    en: deposition
+  gegen:
+    de: Sublimieren
+    en: subliming
+  vorher:
+    de: gasförmig
+    en: gas
+  nachher:
+    de: fest
+    en: solid
+  a:
+    de: Kondensieren
+    en: condensing
+  b:
+    de: Resublimieren
+    en: deposition
+  c:
+    de: Verdampfen
+    en: vaporising
+  d:
+    de: Sublimieren
+    en: subliming
