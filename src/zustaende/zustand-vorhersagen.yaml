@@ -357,7 +357,7 @@ blocks:
           - de: "{{f.regel}}"
             en: "{{f.regel}}"
           - de: Das ist {{answer}}.
-            en: That is {{answer}}.
+            en: "The substance is: {{answer}}."
       - type: single-choice
         id: wasser-zugspitze
         text:

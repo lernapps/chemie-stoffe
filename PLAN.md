@@ -33,6 +33,9 @@ Aufbau und Darstellung:
 - Kein Kasten und kein Bildtext sagt die Reihenfolge oder Antwort einer Übung, auch nicht sinngemäß („sauberes Glas,
   saubere Stäbe“ verriet die Fehlersuche). Die Seite nennt den Grundsatz, die Übung wendet ihn an.
 
+- Kein Gefahrzeichen beantwortet eine Vermutung darüber („brandfördernd“ verriet den Glimmspan): die Vermutung an
+  eine Probe setzen, deren Zeichen nichts sagt, und das Zeichen im Text offen nutzen.
+
 Übungen:
 
 - **Richtige Option an wechselnden Stellen** (die Plattform mischt `single-choice`/`multiple-choice` nicht): über die

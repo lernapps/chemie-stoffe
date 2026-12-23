@@ -238,58 +238,6 @@
         "blocks":
           [
             {
-              type: single-choice,
-              id: vermuten-wasser,
-              text:
-                {
-                  de: "Vermute zuerst: Du leitest Strom durch Wasser. Was entsteht?",
-                  en: "Guess first: you pass current through water. What is formed?",
-                },
-              options:
-                [
-                  {
-                    text:
-                      {
-                        de: "Wasserdampf, weil der Strom das Wasser heizt",
-                        en: "Water vapour, because the current heats the water",
-                      },
-                    correct: false,
-                    info:
-                      {
-                        de: "Idee: „Strom heizt nur.“ Schritt 3 prüft das.",
-                        en: "Idea: “current only heats”. Step 3 tests it.",
-                      },
-                  },
-                  {
-                    text:
-                      {
-                        de: "Zwei neue Gase, weil der Strom das Wasser verändert",
-                        en: "Two new gases, because the current changes the water",
-                      },
-                    correct: true,
-                    info:
-                      {
-                        de: "Schritt 3 zeigt die Mengen, die Proben darunter die Gase.",
-                        en: "Step 3 shows the amounts, the tests below the gases.",
-                      },
-                  },
-                  {
-                    text:
-                      {
-                        de: "Luft, weil der Strom sie aus dem Wasser treibt",
-                        en: "Air, because the current drives it out of the water",
-                      },
-                    correct: false,
-                    info:
-                      {
-                        de: "Idee: „Blasen sind Luft.“ Die Gasproben prüfen das.",
-                        en: "Idea: “bubbles are air”. The gas tests check it.",
-                      },
-                  },
-                ],
-              explanation: { de: "Der Versuch zeigt, was stimmt.", en: The experiment shows what is right. },
-            },
-            {
               "type": "text",
               "text":
                 {
@@ -297,13 +245,50 @@
                     "Deine Lehrkraft leitet **Gleichstrom** durch Wasser, also Strom, der immer in dieselbe Richtung fließt, wie aus
                     einer Batterie. Die Stromquelle hat einen **Minuspol (−)** und einen **Pluspol (+)**. Dem Wasser ist
                     etwas **Natriumsulfat** zugesetzt, ein Salz, damit es gut leitet. Es ist nicht als Gefahrstoff
-                    eingestuft. Oben in zwei Rohren wird gesammelt, was entsteht.",
+                    eingestuft. Oben in zwei Rohren wird gesammelt, was entsteht:
+                    Rohr A steht am Minuspol, Rohr B am Pluspol.",
                   "en":
                     "Your teacher passes **direct current** through water, that is, current that always flows the same way, as from a
                     battery. The source has a **minus pole (−)** and a **plus pole (+)**. A little **sodium sulfate**, a
                     salt, is added to the water so that it conducts well. It is not classified as hazardous. Two tubes
-                    collect at the top whatever forms.",
+                    collect at the top whatever forms: tube A is at the minus pole, tube B at the plus pole.",
                 },
+            },
+            {
+              type: single-choice,
+              id: vermuten-wasser,
+              text:
+                {
+                  de: "Vermute zuerst: Der Strom ist an, und in beiden Rohren sammelt sich Gas. Wo sammelt sich mehr?",
+                  en: "Guess first: the current is on and gas collects in both tubes. Where does more collect?",
+                },
+              options:
+                [
+                  {
+                    text: { de: "In beiden Rohren gleich viel", en: "The same amount in both tubes" },
+                    correct: false,
+                    info:
+                      {
+                        de: "Idee: „An beiden Polen passiert dasselbe.“ Schritt 3 prüft das.",
+                        en: "Idea: “the same happens at both poles”. Step 3 tests it.",
+                      },
+                  },
+                  {
+                    text: { de: "In Rohr B doppelt so viel wie in A", en: "Twice as much in tube B as in A" },
+                    correct: false,
+                    info:
+                      {
+                        de: "Idee: „Am Pluspol entsteht mehr, denn Plus heißt mehr.“ Schritt 3 prüft das.",
+                        en: "Idea: “more forms at the plus pole, because plus means more”. Step 3 tests it.",
+                      },
+                  },
+                  {
+                    text: { de: "In Rohr A doppelt so viel wie in B", en: "Twice as much in tube A as in B" },
+                    correct: true,
+                    info: { de: "Schritt 3 zeigt es.", en: "Step 3 shows it." },
+                  },
+                ],
+              explanation: { de: "Der Versuch zeigt, was stimmt.", en: The experiment shows what is right. },
             },
             {
               type: vue-component,
@@ -377,7 +362,7 @@
                   "de":
                     "Dann kommen die Gasproben: Das Gas aus Rohr A (Minuspol) verbrennt bei der **Knallgasprobe** mit „Plopp“, es ist
                     **Wasserstoff**. Im Gas aus Rohr B (Pluspol) flammt der Glimmspan auf (**Glimmspanprobe**), es ist
-                    **Sauerstoff**. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine
+                    **Sauerstoff**. Die Blasen waren also weder Wasserdampf noch Luft. Aus **einem** Stoff sind also **zwei** neue entstanden: Wasser ist eine
                     Verbindung. Wasserstoff und Sauerstoff sind Elemente.
 
 
@@ -386,7 +371,7 @@
                   "en":
                     "Then come the gas tests: the gas from tube A (minus pole) burns with a “pop” in the **squeaky pop test**, it is **hydrogen**.
                     In the gas from tube B (plus pole) a glowing splint flares up (**glowing splint test**), it is **oxygen**.
-                    So from **one** substance **two** new ones have formed: water is a compound. Hydrogen and oxygen
+                    So the bubbles were neither water vapour nor air. From **one** substance **two** new ones have formed: water is a compound. Hydrogen and oxygen
                     are elements.
 
 

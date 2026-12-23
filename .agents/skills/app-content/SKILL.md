@@ -39,7 +39,8 @@ with particles. At least four exercises a page.
 Device choice (single-choice before the experiment), observe or explain (multiple-choice), one sample of four
 (`generated`, data file, `naiv(task)` test over 67 seeds), read a value (number), match (matching, labelled figure),
 order a procedure (ordering, no numbers), misconception (true-false). Feedback names the mistake and the way, never the
-result. Predict the state from temperature and place or pressure (`src/zustaende/zustand-vorhersagen.yaml`; `zustand-bestimmen` asks
+result. A safety sign must not answer the prediction next to it (GHS03 gave away the glowing splint): predict at a test
+whose sign says nothing about the outcome, and use the sign openly in the text. Predict the state from temperature and place or pressure (`src/zustaende/zustand-vorhersagen.yaml`; `zustand-bestimmen` asks
 for solid, liquid and gas, data field `frage`). An element or metal "cannot be split into other substances": never write that
 heat or current never turn it into another substance (copper turns into copper oxide).
 

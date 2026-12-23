@@ -42,7 +42,7 @@
   d: *id004
   ds: −218
   dv: −183
-  tt: -160
+  tt: "−160"
   regel:
     de: Gesucht ist der Stoff, dessen Schmelztemperatur über −160 °C liegt.
     en: Find the substance whose melting temperature is above −160 °C.
@@ -84,7 +84,7 @@
   d: *id006
   ds: −138
   dv: −1
-  tt: -130
+  tt: "−130"
   regel:
     de: Gesucht ist der Stoff, dessen Schmelztemperatur über −130 °C liegt.
     en: Find the substance whose melting temperature is above −130 °C.
@@ -124,7 +124,7 @@
   d: *id004
   ds: −218
   dv: −183
-  tt: -120
+  tt: "−120"
   regel:
     de: Gesucht ist der Stoff, dessen Schmelztemperatur über −120 °C liegt.
     en: Find the substance whose melting temperature is above −120 °C.
@@ -166,7 +166,7 @@
   d: *id001
   ds: "660"
   dv: "2470"
-  tt: 900
+  tt: "900"
   regel:
     de: Gesucht ist der Stoff, dessen Schmelztemperatur über 900 °C liegt.
     en: Find the substance whose melting temperature is above 900 °C.
@@ -206,7 +206,7 @@
   d: *id006
   ds: −138
   dv: −1
-  tt: -100
+  tt: "−100"
   regel:
     de: Gesucht ist der Stoff, dessen Schmelztemperatur über −100 °C liegt.
     en: Find the substance whose melting temperature is above −100 °C.
@@ -246,7 +246,7 @@
   d: *id007
   ds: "17"
   dv: "118"
-  tt: 8
+  tt: "8"
   regel:
     de: Gesucht ist der Stoff, dessen Schmelztemperatur über 8 °C liegt.
     en: Find the substance whose melting temperature is above 8 °C.
@@ -284,7 +284,7 @@
   d: *id011
   ds: −39
   dv: "357"
-  tt: -20
+  tt: "−20"
   regel:
     de: Gesucht ist der Stoff, dessen Schmelztemperatur über −20 °C liegt.
     en: Find the substance whose melting temperature is above −20 °C.
@@ -322,7 +322,7 @@
   d: *id004
   ds: −218
   dv: −183
-  tt: -60
+  tt: "−60"
   regel:
     de: Gesucht ist der Stoff, dessen Schmelztemperatur über −60 °C liegt.
     en: Find the substance whose melting temperature is above −60 °C.
@@ -360,7 +360,7 @@
   d: *id004
   ds: −218
   dv: −183
-  tt: -70
+  tt: "−70"
   regel:
     de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < −70 °C < Siedetemperatur."
     en: "Find the substance with: melting temperature < −70 °C < boiling temperature."
@@ -402,7 +402,7 @@
   d: *id007
   ds: "17"
   dv: "118"
-  tt: -20
+  tt: "−20"
   regel:
     de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < −20 °C < Siedetemperatur."
     en: "Find the substance with: melting temperature < −20 °C < boiling temperature."
@@ -442,7 +442,7 @@
   d: *id009
   ds: "1085"
   dv: "2595"
-  tt: 1200
+  tt: "1200"
   regel:
     de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < 1200 °C < Siedetemperatur."
     en: "Find the substance with: melting temperature < 1200 °C < boiling temperature."
@@ -480,7 +480,7 @@
   d: *id010
   ds: −95
   dv: "56"
-  tt: -130
+  tt: "−130"
   regel:
     de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < −130 °C < Siedetemperatur."
     en: "Find the substance with: melting temperature < −130 °C < boiling temperature."
@@ -518,7 +518,7 @@
   d: *id012
   ds: *id014
   dv: "78"
-  tt: -160
+  tt: "−160"
   regel:
     de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < −160 °C < Siedetemperatur."
     en: "Find the substance with: melting temperature < −160 °C < boiling temperature."
@@ -556,7 +556,7 @@
   d: *id001
   ds: "660"
   dv: "2470"
-  tt: 700
+  tt: "700"
   regel:
     de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < 700 °C < Siedetemperatur."
     en: "Find the substance with: melting temperature < 700 °C < boiling temperature."
@@ -594,7 +594,7 @@
   d: *id006
   ds: −138
   dv: −1
-  tt: 90
+  tt: "90"
   regel:
     de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < 90 °C < Siedetemperatur."
     en: "Find the substance with: melting temperature < 90 °C < boiling temperature."
@@ -632,13 +632,13 @@
   d: *id005
   ds: "0"
   dv: "100"
-  tt: 130
+  tt: "130"
   regel:
     de: "Gesucht ist der Stoff, für den gilt: Schmelztemperatur < 130 °C < Siedetemperatur."
     en: "Find the substance with: melting temperature < 130 °C < boiling temperature."
 - frage:
     de: gasförmig
-    en: gas
+    en: a gas
   richtig: *id006
   x1: *id013
   m1:
@@ -670,13 +670,13 @@
   d: *id006
   ds: −138
   dv: −1
-  tt: 130
+  tt: "130"
   regel:
     de: Gesucht ist der Stoff, dessen Siedetemperatur unter 130 °C liegt.
     en: Find the substance whose boiling temperature is below 130 °C.
 - frage:
     de: gasförmig
-    en: gas
+    en: a gas
   richtig: *id011
   x1: *id013
   m1:
@@ -708,13 +708,13 @@
   d: *id011
   ds: −39
   dv: "357"
-  tt: 900
+  tt: "900"
   regel:
     de: Gesucht ist der Stoff, dessen Siedetemperatur unter 900 °C liegt.
     en: Find the substance whose boiling temperature is below 900 °C.
 - frage:
     de: gasförmig
-    en: gas
+    en: a gas
   richtig: *id010
   x1: *id013
   m1:
@@ -746,13 +746,13 @@
   d: *id010
   ds: −95
   dv: "56"
-  tt: 1500
+  tt: "1500"
   regel:
     de: Gesucht ist der Stoff, dessen Siedetemperatur unter 1500 °C liegt.
     en: Find the substance whose boiling temperature is below 1500 °C.
 - frage:
     de: gasförmig
-    en: gas
+    en: a gas
   richtig: *id012
   x1: *id013
   m1:
@@ -784,13 +784,13 @@
   d: *id008
   ds: "801"
   dv: "1461"
-  tt: 200
+  tt: "200"
   regel:
     de: Gesucht ist der Stoff, dessen Siedetemperatur unter 200 °C liegt.
     en: Find the substance whose boiling temperature is below 200 °C.
 - frage:
     de: gasförmig
-    en: gas
+    en: a gas
   richtig: *id003
   x1: *id007
   m1:
@@ -822,13 +822,13 @@
   d: *id007
   ds: "17"
   dv: "118"
-  tt: -190
+  tt: "−190"
   regel:
     de: Gesucht ist der Stoff, dessen Siedetemperatur unter −190 °C liegt.
     en: Find the substance whose boiling temperature is below −190 °C.
 - frage:
     de: gasförmig
-    en: gas
+    en: a gas
   richtig: *id012
   x1: *id009
   m1:
@@ -860,13 +860,13 @@
   d: *id009
   ds: "1085"
   dv: "2595"
-  tt: 90
+  tt: "90"
   regel:
     de: Gesucht ist der Stoff, dessen Siedetemperatur unter 90 °C liegt.
     en: Find the substance whose boiling temperature is below 90 °C.
 - frage:
     de: gasförmig
-    en: gas
+    en: a gas
   richtig: *id005
   x1: *id013
   m1:
@@ -898,7 +898,7 @@
   d: *id009
   ds: "1085"
   dv: "2595"
-  tt: 700
+  tt: "700"
   regel:
     de: Gesucht ist der Stoff, dessen Siedetemperatur unter 700 °C liegt.
     en: Find the substance whose boiling temperature is below 700 °C.

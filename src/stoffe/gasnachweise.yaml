@@ -30,40 +30,18 @@ blocks:
         text:
           de:
             "**Gas A:** Glimmspanprobe. Ein **Glimmspan** ist ein dünner Holzstab, der nicht mehr mit einer Flamme brennt,
-            sondern nur noch glimmt."
+            sondern nur noch glimmt.
+
+
+            Am Versuch steht „brandfördernd“: Gas A lässt Feuer stärker brennen. Schau, was das bei einem Span heißt, der
+            nur noch glimmt."
           en:
             "**Gas A:** glowing splint test. A **splint** is a thin strip of wood. A **glowing splint** no longer burns with a
-            flame, it only glows."
-      - type: single-choice
-        id: vermuten-gase
-        text:
-          de: "Vermute zuerst: Was tut der glimmende Span, wenn er in Gas A kommt?"
-          en: "Guess first: what does the glowing splint do when it enters gas A?"
-        options:
-          - text:
-              de: Er geht im Gas sofort ganz aus.
-              en: It goes out completely in the gas.
-            correct: false
-            info:
-              de: "Idee: „Gas erstickt jedes Feuer.“ Schritt 2 prüft das."
-              en: "Idea: “gas smothers every fire”. Step 2 tests it."
-          - text:
-              de: Er glimmt im Gas einfach weiter.
-              en: It simply keeps glowing in the gas.
-            correct: false
-            info:
-              de: "Idee: „Was man nicht sieht, tut nichts.“ Schritt 2 prüft das."
-              en: "Idea: “what you cannot see does nothing”. Step 2 tests it."
-          - text:
-              de: Er brennt im Gas mit Flamme auf.
-              en: It bursts into flame in the gas.
-            correct: true
-            info:
-              de: Schritt 2 zeigt es.
-              en: Step 2 shows it.
-        explanation:
-          de: Die Versuche zeigen, was stimmt.
-          en: The experiments show what is right.
+            flame, it only glows.
+
+
+            The experiment is marked “oxidising”: gas A makes fires burn harder. Watch what that means for a splint that
+            only glows."
       - type: vue-component
         component: VersuchAnzeige
         props:
@@ -132,6 +110,36 @@ blocks:
           en:
             "**Gas B:** limewater test. **Limewater** is a clear liquid with a little slaked lime (calcium hydroxide) dissolved
             in it. It is corrosive."
+      - type: single-choice
+        id: vermuten-gase
+        text:
+          de: "Vermute zuerst: Was passiert mit dem klaren Kalkwasser, wenn Gas B hindurchströmt?"
+          en: "Guess first: what happens to the clear limewater when gas B flows through it?"
+        options:
+          - text:
+              de: Es bleibt so klar wie vorher.
+              en: It stays as clear as before.
+            correct: false
+            info:
+              de: "Idee: „Ein farbloses Gas ändert nichts.“ Schritt 2 prüft das."
+              en: "Idea: “a colourless gas changes nothing”. Step 2 tests it."
+          - text:
+              de: Es wird nach und nach trüb.
+              en: It gradually turns cloudy.
+            correct: true
+            info:
+              de: Schritt 2 zeigt es.
+              en: Step 2 shows it.
+          - text:
+              de: Es wird nach und nach blau.
+              en: It gradually turns blue.
+            correct: false
+            info:
+              de: "Idee: „Ein Nachweis zeigt sich immer als Farbe.“ Schritt 2 prüft das."
+              en: "Idea: “a test always shows as a colour”. Step 2 tests it."
+        explanation:
+          de: Der Versuch zeigt, was stimmt.
+          en: The experiment shows what is right.
       - type: vue-component
         component: VersuchAnzeige
         props:
