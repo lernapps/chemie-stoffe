@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 276" width="320" height="276" font-family="sans-serif" font-size="14" fill="#111111">
+<rect width="320" height="276" fill="#ffffff"/>
+<rect x="6" y="6" width="84" height="22" rx="4" fill="#dcfce7" stroke="#166534"/><text x="48" y="22" text-anchor="middle" fill="#14532d">Stoff</text>
+<circle cx="80" cy="120" r="42" fill="#ffffff" stroke="#334155" stroke-width="2"/><path d="M42 135 Q80 148 118 135 A42 42 0 0 1 42 135 Z" fill="#93c5fd"/><path d="M70 80 V50 H92 V80" fill="#ffffff" stroke="#334155" stroke-width="2"/><path d="M92 56 L250 140 L250 166" fill="none" stroke="#334155" stroke-width="3"/><path d="M128 58 L220 108 L206 134 L114 84 Z" fill="#bfdbfe" fill-opacity="0.6" stroke="#334155" stroke-width="1.5"/><path d="M225 170 V222 H285 V170" fill="none" stroke="#334155" stroke-width="2"/><rect x="227" y="200" width="56" height="20" fill="#93c5fd"/><path d="M80 172 C66 188 70 204 80 204 C90 204 94 188 80 172 Z" fill="#f59e0b"/><rect x="72" y="206" width="16" height="22" fill="#64748b"/><circle cx="250" cy="179" r="3" fill="#2563eb"/><circle cx="250" cy="190" r="3" fill="#2563eb"/>
+</svg>
