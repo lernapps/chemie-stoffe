@@ -1,0 +1,683 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+{
+  "title": { "de": "Reinstoffe und Gemische", "en": "Pure substances and mixtures" },
+  "description":
+    {
+      "de": "Reinstoffe und Gemische unterscheiden: mit den Augen und mit dem Thermometer.",
+      "en": "Tell pure substances from mixtures: with your eyes and with a thermometer.",
+    },
+  "competencies": ["reinstoffe-und-gemische"],
+  "blocks":
+    [
+      {
+        "type": "section",
+        "id": "warum",
+        "title": { "de": "Zwei klare Flüssigkeiten", "en": "Two clear liquids" },
+        "blocks":
+          [
+            {
+              type: text,
+              text:
+                {
+                  de: "Auf deinem Labortisch stehen zwei klare Flüssigkeiten. Ist in beiden nur Wasser?",
+                  en: "Two clear liquids stand on your lab bench. Is there only water in both?",
+                },
+            },
+            {
+              type: text,
+              text:
+                {
+                  de: "*Danach kannst du Reinstoffe und Gemische unterscheiden.*",
+                  en: "*After this page you can tell pure substances from mixtures.*",
+                },
+            },
+            {
+              type: text,
+              text:
+                {
+                  de: "Beide Flüssigkeiten sind farblos und sehen gleich aus. Sie heißen hier Probe A und Probe B.",
+                  en: "Both liquids are colourless and look the same. Here they are called sample A and sample B.",
+                },
+            },
+            {
+              "type": "single-choice",
+              "id": "vermuten-sieden",
+              "text":
+                {
+                  "de": "Vermute zuerst: Was zeigt das Thermometer, wenn beide Proben eine Weile sieden?",
+                  "en": "Guess first: what does the thermometer show when both samples boil for a while?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Beide bleiben bei 100 °C, weil beide klar sind.",
+                        "en": "Both stay at 100 °C because both are clear.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Idee: „Klar heißt Wasser.“ Das Thermometer prüft das.",
+                        "en": "Idea: “clear means water”. The thermometer tests it.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Beide werden immer heißer, solange der Brenner brennt.",
+                        "en": "Both get hotter as long as the burner runs.",
+                      },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Idee: „Mehr heizen, mehr Grad.“ Schritt 2 und 3 prüfen das.",
+                        "en": "Idea: “more heat, more degrees”. Steps 2 and 3 test it.",
+                      },
+                  },
+                  {
+                    "text":
+                      {
+                        "de": "Beide sieden, aber bei verschiedenen Temperaturen.",
+                        "en": "Both boil, but at different temperatures.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Schritt 4 bis 6 zeigen es.", "en": "Steps 4 to 6 show it." },
+                  },
+                ],
+              "explanation": { "de": "Der Versuch zeigt, was stimmt.", "en": "The experiment shows what is right." },
+            },
+            {
+              "type": "vue-component",
+              "component": "VersuchAnzeige",
+              "props":
+                {
+                  "gefaess": "becherglas",
+                  "geraete": ["thermometer", "brenner"],
+                  "sicherheit": ["schutzbrille"],
+                  "schritte":
+                    [
+                      {
+                        "satz":
+                          {
+                            "de": "Probe A wird erhitzt. Sie ist klar, das Thermometer zeigt 20 °C.",
+                            "en": "Sample A is heated. It is clear, the thermometer shows 20 °C.",
+                          },
+                        "inhalt": { "fluessig": 0.7, "farbe": "wasser", "name": { "de": "Probe A", "en": "Sample A" } },
+                        "stand": { "thermometer": 20, "brenner": true },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Probe A siedet. Das Thermometer zeigt 100 °C.",
+                            "en": "Sample A boils. The thermometer shows 100 °C.",
+                          },
+                        "inhalt":
+                          {
+                            "fluessig": 0.6,
+                            "farbe": "wasser",
+                            "blasen": true,
+                            "name": { "de": "Probe A", "en": "Sample A" },
+                          },
+                        "stand": { "thermometer": 100, "brenner": true },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Viel Wasser ist verdampft. Das Thermometer zeigt immer noch 100 °C.",
+                            "en": "Much water has evaporated. The thermometer still shows 100 °C.",
+                          },
+                        "inhalt":
+                          {
+                            "fluessig": 0.3,
+                            "farbe": "wasser",
+                            "blasen": true,
+                            "name": { "de": "Probe A", "en": "Sample A" },
+                          },
+                        "stand": { "thermometer": 100, "brenner": true },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Probe B ist klar und wird erhitzt. Das Thermometer zeigt 20 °C.",
+                            "en": "Sample B is clear and is heated. The thermometer shows 20 °C.",
+                          },
+                        "inhalt": { "fluessig": 0.7, "farbe": "wasser", "name": { "de": "Probe B", "en": "Sample B" } },
+                        "stand": { "thermometer": 20, "brenner": true },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Probe B siedet. Das Thermometer zeigt 102 °C.",
+                            "en": "Sample B boils. The thermometer shows 102 °C.",
+                          },
+                        "inhalt":
+                          {
+                            "fluessig": 0.6,
+                            "farbe": "wasser",
+                            "blasen": true,
+                            "name": { "de": "Probe B", "en": "Sample B" },
+                          },
+                        "stand": { "thermometer": 102, "brenner": true },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de": "Viel Flüssigkeit ist verdampft. Das Thermometer zeigt 104 °C.",
+                            "en": "Much liquid has evaporated. The thermometer shows 104 °C.",
+                          },
+                        "inhalt":
+                          {
+                            "fluessig": 0.3,
+                            "farbe": "wasser",
+                            "blasen": true,
+                            "name": { "de": "Probe B", "en": "Sample B" },
+                          },
+                        "stand": { "thermometer": 104, "brenner": true },
+                      },
+                      {
+                        "satz":
+                          {
+                            "de":
+                              "Auch Probe B wird ganz eingedampft: Ein weißer Rest bleibt im Glas. Probe A wurde ebenso eingedampft, dort blieb
+                              nichts.",
+                            "en":
+                              "Sample B is boiled dry as well: a white residue is left in the beaker. Sample A was boiled dry the same way and
+                              left nothing.",
+                          },
+                        "inhalt":
+                          {
+                            "feststoff": "weiss",
+                            "name": { "de": "Probe B, eingedampft", "en": "Sample B, boiled dry" },
+                          },
+                        "stand": { "brenner": false },
+                      },
+                    ],
+                  "texte":
+                    {
+                      "bild":
+                        {
+                          "de": "Aufbau des Versuchs. Was man sieht, steht im Satz darunter.",
+                          "en": "Set-up of the experiment. The sentence below says what you see.",
+                        },
+                      "ebene": { "de": "Stoff", "en": "Substance" },
+                      "schritt": { "de": "Schritt {n} von {m}:", "en": "Step {n} of {m}:" },
+                      "zurueck": { "de": "Zurück", "en": "Back" },
+                      "weiter": { "de": "Nächster Schritt", "en": "Next step" },
+                      "sicherheit": { "schutzbrille": { "de": "Schutzbrille tragen", "en": "Wear safety goggles" } },
+                      "thermometer": { "de": "Thermometer: {t} °C", "en": "Thermometer: {t} °C" },
+                      "brennerAn": { "de": "Brenner an", "en": "Burner on" },
+                      "brennerAus": { "de": "Brenner aus", "en": "Burner off" },
+                    },
+                },
+              "nojs":
+                {
+                  "de":
+                    "Probe A siedet bei 100 °C, die Temperatur bleibt gleich, nichts bleibt zurück. Probe B siedet bei 102 °C, später
+                    104 °C, ein weißer Rest bleibt.",
+                  "en":
+                    "Sample A boils at 100 °C, the temperature stays the same, nothing is left. Sample B boils at 102 °C, later 104
+                    °C, a white residue is left.",
+                },
+            },
+            {
+              "type": "note",
+              "title": { "de": "Gefahr: Brenner und Spritzer", "en": "Danger: burner and splashes" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de":
+                          "Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Beim Eindampfen kann es spritzen. Heißes
+                          Wasser und heißer Dampf verbrühen die Haut. Baue den Versuch nicht zu Hause nach.",
+                        "en":
+                          "Heat things only in class with your teacher and wear safety goggles. Liquid can spit while boiling down. Hot
+                          water and hot steam scald the skin. Do not repeat the experiment at home.",
+                      },
+                  },
+                ],
+            },
+            {
+              "type": "table",
+              "caption": { "de": "Ergebnisse beider Proben", "en": "Results of both samples" },
+              "header":
+                [
+                  { "de": "Probe", "en": "Sample" },
+                  { "de": "beim Sieden", "en": "while boiling" },
+                  { "de": "Rest", "en": "Residue" },
+                ],
+              "rowHeaders": true,
+              "rows":
+                [
+                  [
+                    { "de": "A", "en": "A" },
+                    { "de": "bleibt 100 °C", "en": "stays 100 °C" },
+                    { "de": "keiner", "en": "none" },
+                  ],
+                  [
+                    { "de": "B", "en": "B" },
+                    { "de": "102, dann 104 °C", "en": "102, then 104 °C" },
+                    { "de": "weiß", "en": "white" },
+                  ],
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "regel",
+        "title": { "de": "Rein oder gemischt?", "en": "Pure or mixed?" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de":
+                    "Probe A ist destilliertes Wasser, Probe B Salzwasser. Beim Salzwasser verdampft nur das Wasser. Das Salz bleibt
+                    zurück, deshalb wird die Lösung immer salziger. Je salziger sie ist, desto höher siedet sie.",
+                  "en":
+                    "Sample A is distilled water, sample B salt water. In salt water only the water evaporates. The salt stays behind,
+                    so the solution gets saltier and saltier. The saltier it is, the higher it boils.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Reinstoff", "en": "Pure substance" },
+              "explanation":
+                {
+                  "de":
+                    "Ein Reinstoff besteht nur aus einem Stoff. Er hat feste Eigenschaften, zum Beispiel eine gleichbleibende
+                    Siedetemperatur.",
+                  "en":
+                    "A pure substance consists of one substance only. It has fixed properties, for example a constant boiling
+                    temperature.",
+                },
+            },
+            {
+              "type": "definition",
+              "term": { "de": "Gemisch", "en": "Mixture" },
+              "explanation":
+                {
+                  "de":
+                    "Ein Gemisch besteht aus mehreren Stoffen. Seine Eigenschaften hängen davon ab, wie viel von jedem Stoff darin
+                    ist.",
+                  "en": "A mixture consists of several substances. Its properties depend on how much of each one it contains.",
+                },
+            },
+            {
+              "type": "text",
+              "text":
+                {
+                  "de":
+                    "**Die Siedetemperatur** ist die Temperatur, bei der eine Flüssigkeit siedet. Bei destilliertem Wasser sind es 100
+                    °C (in Meereshöhe).",
+                  "en":
+                    "The **boiling temperature** is the temperature at which a liquid boils. For distilled water it is 100 °C (at sea
+                    level).",
+                },
+            },
+            {
+              "type": "figure",
+              "image": { "de": "images/ordnen-leiter-1-de.svg", "en": "images/ordnen-leiter-1-en.svg" },
+              "alt":
+                {
+                  "de": "Ordnungsleiter: Stoff, darunter Reinstoff und Gemisch.",
+                  "en": "Order ladder: substance, below it pure substance and mixture.",
+                },
+              "caption":
+                {
+                  "de": "Die Ordnungsleiter, Stufe 1. Ebene: Stoff.",
+                  "en": "The order ladder, step 1. Level: substance.",
+                },
+              "source": { "de": "eigene Zeichnung", "en": "own drawing" },
+              "licence": "CC0-1.0",
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "beispiel",
+        "title": { "de": "Was das Auge verschweigt", "en": "What the eye does not tell" },
+        "blocks":
+          [
+            {
+              "type": "text",
+              "text":
+                {
+                  "de":
+                    "Milch sieht überall gleich weiß aus. Unter dem Mikroskop siehst du aber Fetttröpfchen im Wasser: Milch ist ein
+                    Gemisch. **Luft** ist ein Gemisch aus Gasen, vor allem Stickstoff und Sauerstoff. **Granit**
+                    zeigt seine Körnchen schon mit bloßem Auge. Und Brennspiritus enthält neben Ethanol auch Wasser
+                    und weitere Stoffe: Er ist nie ein Reinstoff.",
+                  "en":
+                    "Milk looks white everywhere. Under the microscope you see fat droplets in water: milk is a mixture. **Air** is a
+                    mixture of gases, mainly nitrogen and oxygen. **Granite** shows its grains to the naked eye. And
+                    methylated spirit contains water and other substances besides ethanol: it is never a pure
+                    substance.",
+                },
+            },
+            {
+              "type": "note",
+              "title": { "de": "Rein heißt nicht gesund", "en": "Pure does not mean healthy" },
+              "blocks":
+                [
+                  {
+                    "type": "text",
+                    "text":
+                      {
+                        "de": "„Rein“ bedeutet in der Chemie nur: aus einem einzigen Stoff. Es sagt nicht, ob der Stoff harmlos ist.",
+                        "en": "In chemistry “pure” only means: made of a single substance. It does not say whether it is harmless.",
+                      },
+                  },
+                ],
+            },
+          ],
+      },
+      {
+        "type": "section",
+        "id": "uebung",
+        "title": { "de": "Übung", "en": "Practice" },
+        "blocks":
+          [
+            {
+              "type": "single-choice",
+              "id": "klar-rein",
+              "text":
+                {
+                  "de": "Eine Flüssigkeit ist klar und farblos. Was weißt du damit über sie?",
+                  "en": "A liquid is clear and colourless. What do you know about it?",
+                },
+              "options":
+                [
+                  {
+                    "text":
+                      {
+                        "de": "Sie kann ein Reinstoff oder ein Gemisch sein.",
+                        "en": "It can be a pure substance or a mixture.",
+                      },
+                    "correct": true,
+                    "info": { "de": "Erst weitere Prüfungen entscheiden.", "en": "Only further tests decide." },
+                  },
+                  {
+                    "text":
+                      { "de": "Sie ist ganz sicher ein einzelner Reinstoff.", "en": "It is surely a pure substance." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Probe B war auch klar und enthielt Salz.",
+                        "en": "Sample B was clear too and contained salt.",
+                      },
+                  },
+                  {
+                    "text":
+                      { "de": "Sie ist ganz sicher destilliertes Wasser.", "en": "It is surely distilled water." },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Viele Flüssigkeiten sehen so aus, auch Salzwasser.",
+                        "en": "Many liquids look like this, salt water too.",
+                      },
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Das Aussehen entscheidet nicht über rein oder gemischt.",
+                  "en": "Looks do not decide between pure and mixed.",
+                },
+            },
+            {
+              type: single-choice,
+              id: salzwasser-reinstoff,
+              text:
+                {
+                  de: Salzwasser ist klar und sieht überall gleich aus. Ist es ein Reinstoff?,
+                  en: Salt water is clear and looks the same everywhere. Is it a pure substance?,
+                },
+              options:
+                [
+                  {
+                    text:
+                      {
+                        de: "Ja, denn man kann das Salz darin nicht sehen.",
+                        en: "Yes, because you cannot see the salt in it.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Unsichtbar heißt nicht weg. Was blieb von Probe B?,
+                        en: Invisible does not mean gone. What was left of sample B?,
+                      },
+                  },
+                  {
+                    text: { de: "Nein, Eindampfen lässt Salz zurück.", en: "No, boiling down leaves salt behind." },
+                    correct: true,
+                    info: { de: Wasser und Salz sind zwei Stoffe., en: Water and salt are two substances. },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Ja, denn es sieht an jeder Stelle gleich aus.",
+                        en: "Yes, because it looks the same at every spot.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: "Gleiches Aussehen sagt nicht, wie viele Stoffe darin sind.",
+                        en: Looking the same does not tell how many substances are in it.,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Nein, denn jede Flüssigkeit ist ein Gemisch.",
+                        en: "No, because every liquid is a mixture.",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Destilliertes Wasser ist flüssig und ein Reinstoff.,
+                        en: Distilled water is liquid and a pure substance.,
+                      },
+                  },
+                ],
+              explanation:
+                {
+                  de: "Entscheidend ist, wie viele Stoffe darin sind, nicht wie es aussieht.",
+                  en: "What counts is how many substances are in it, not how it looks.",
+                },
+            },
+            {
+              type: single-choice,
+              id: siedeverlauf-deuten,
+              text:
+                {
+                  de: "Die Kurven zeigen, wie sich die Temperatur beim Erhitzen ändert. Welche Kurve passt zu einem Gemisch?",
+                  en: The curves show how the temperature changes on heating. Which curve fits a mixture?,
+                },
+              options:
+                [
+                  {
+                    text:
+                      {
+                        de: "Kurve 1, weil sie beim Sieden flach wird",
+                        en: "Curve 1, because it levels off while boiling",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Eine gleichbleibende Temperatur beim Sieden zeigt destilliertes Wasser.,
+                        en: A constant temperature while boiling is what distilled water shows.,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Kurve 2, weil sie beim Sieden weiter steigt",
+                        en: "Curve 2, because it keeps rising while boiling",
+                      },
+                    correct: true,
+                    info:
+                      {
+                        de: Die Lösung wird beim Sieden konzentrierter.,
+                        en: The solution gets more concentrated while boiling.,
+                      },
+                  },
+                  {
+                    text:
+                      {
+                        de: "Beide, weil beide zu Beginn gleich steigen",
+                        en: "Both, because both rise alike at first",
+                      },
+                    correct: false,
+                    info:
+                      {
+                        de: Vor dem Sieden steigen beide. Entscheidend ist danach.,
+                        en: Before boiling both rise. What matters comes after.,
+                      },
+                  },
+                ],
+              material:
+                [
+                  {
+                    type: figure,
+                    image: { de: images/ordnen-siedeverlauf-de.svg, en: images/ordnen-siedeverlauf-en.svg },
+                    alt:
+                      {
+                        de:
+                          "Zwei Temperaturkurven: Kurve 1 steigt bis 100 Grad und bleibt dort. Kurve 2 steigt über 100 Grad und steigt danach
+                          langsam weiter.",
+                        en:
+                          "Two temperature curves: curve 1 rises to 100 degrees and stays there. Curve 2 rises above 100 degrees and then
+                          keeps rising slowly.",
+                      },
+                    caption:
+                      {
+                        de: "Temperatur beim Erhitzen. Ebene: Stoff.",
+                        en: "Temperature on heating. Level: substance.",
+                      },
+                    source: { de: eigene Zeichnung, en: own drawing },
+                    licence: CC0-1.0,
+                  },
+                ],
+              explanation:
+                {
+                  de: "Schau auf den Teil der Kurve, in dem die Flüssigkeit siedet.",
+                  en: Look at the part of the curve where the liquid boils.,
+                },
+            },
+            {
+              "type": "matching",
+              "id": "proben-ordnen",
+              "text":
+                { "de": "Was schließt du aus jeder Beobachtung?", "en": "What do you conclude from each observation?" },
+              "pairs":
+                [
+                  {
+                    "left":
+                      {
+                        "de": "Nach dem Eindampfen bleibt ein weißer Rest.",
+                        "en": "After boiling down, a white residue is left.",
+                      },
+                    "right": { "de": "Gemisch mit gelöstem Feststoff", "en": "Mixture with a dissolved solid" },
+                  },
+                  {
+                    "left":
+                      {
+                        "de": "Die Siedetemperatur bleibt bei 100 °C, nichts bleibt zurück.",
+                        "en": "The boiling temperature stays at 100 °C, nothing is left.",
+                      },
+                    "right": { "de": "Spricht für reines Wasser", "en": "Suggests pure water" },
+                  },
+                  {
+                    "left":
+                      {
+                        "de": "Unter dem Mikroskop schwimmen Tröpfchen.",
+                        "en": "Under the microscope droplets float.",
+                      },
+                    "right": { "de": "Gemisch mit sichtbaren Teilen", "en": "Mixture with visible parts" },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Frage bei jeder Beobachtung: Steckt mehr als ein Stoff darin? Die Ergebnistabelle zeigt, woran man das merkt.",
+                  "en": "For each observation ask: is there more than one substance? The table of results shows how you notice.",
+                },
+              "explanation":
+                {
+                  "de": "Ein Rest und eine steigende Siedetemperatur verraten ein Gemisch.",
+                  "en": "A residue and a rising boiling temperature reveal a mixture.",
+                },
+            },
+            {
+              "type": "multiple-choice",
+              "id": "gemische-finden",
+              "text": { "de": "Welche davon sind Gemische?", "en": "Which of these are mixtures?" },
+              "options":
+                [
+                  {
+                    "text": { "de": "Sauerstoff, ganz rein", "en": "Oxygen, completely pure" },
+                    "correct": false,
+                    "info": { "de": "Es ist nur ein Stoff darin.", "en": "There is only one substance in it." },
+                  },
+                  {
+                    "text": { "de": "Zuckerwasser, das ganz klar ist", "en": "Sugar water that is perfectly clear" },
+                    "correct": true,
+                    "info":
+                      {
+                        "de": "Zucker und Wasser sind zwei Stoffe, auch wenn man sie nicht sieht.",
+                        "en": "Sugar and water are two substances, even if you cannot see them.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Destilliertes Wasser", "en": "Distilled water" },
+                    "correct": false,
+                    "info":
+                      {
+                        "de": "Probe A: nur Wasser, gleiche Siedetemperatur.",
+                        "en": "Sample A: water only, constant boiling temperature.",
+                      },
+                  },
+                  {
+                    "text": { "de": "Leitungswasser", "en": "Tap water" },
+                    "correct": true,
+                    "info":
+                      { "de": "Darin sind weitere Stoffe gelöst.", "en": "Further substances are dissolved in it." },
+                  },
+                  {
+                    "text": { "de": "Kupfer, ganz rein", "en": "Copper, completely pure" },
+                    "correct": false,
+                    "info":
+                      { "de": "Ein einziger Stoff, fest oder flüssig.", "en": "A single substance, solid or liquid." },
+                  },
+                  {
+                    "text": { "de": "Luft", "en": "Air" },
+                    "correct": true,
+                    "info": { "de": "Vor allem Stickstoff und Sauerstoff.", "en": "Mainly nitrogen and oxygen." },
+                  },
+                ],
+              "hint":
+                {
+                  "de": "Es fehlt noch etwas. Frag bei jeder Probe ohne Haken: Ist wirklich nur ein Stoff darin, auch wenn sie klar ist?",
+                  "en": "Something is missing. For each unticked one ask: is there really only one substance, even if clear?",
+                },
+              "links":
+                [
+                  {
+                    "title": { "de": "Reinstoff (Wikipedia)", "en": "Pure substance (Wikipedia, German)" },
+                    "url": "https://de.wikipedia.org/wiki/Reinstoff",
+                  },
+                ],
+              "explanation":
+                {
+                  "de": "Gemisch heißt: mehr als ein Stoff, ob man es sieht oder nicht.",
+                  "en": "Mixture means more than one substance, visible or not.",
+                },
+            },
+            { type: text, text: { de: Als Nächstes trennst du Gemische., en: Next you separate mixtures. } },
+          ],
+      },
+    ],
+}

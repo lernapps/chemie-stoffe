@@ -1,0 +1,471 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Zustände und Übergänge
+  en: States and changes of state
+description:
+  de: "Fest, flüssig und gasförmig: Eis erhitzen und die sechs Übergänge benennen."
+  en: "Solid, liquid and gas: heat ice and name the six changes of state."
+competencies:
+  - aggregatzustaende-beschreiben
+blocks:
+  - type: section
+    id: warum
+    title:
+      de: Ein Wintertag
+      en: A winter day
+    blocks:
+      - type: text
+        text:
+          de: "Auf der Pfütze liegt heute Eis. Du holst ein Stück ins Labor und erhitzt es: Was wirst du sehen?"
+          en: "There is ice on the puddle today. You take a piece into the lab and heat it: what will you see?"
+      - type: text
+        text:
+          de: "*Danach kannst du die drei Zustände und die sechs Übergänge benennen.*"
+          en: "*After this page you can name the three states and the six changes.*"
+      - type: single-choice
+        id: vermuten-erhitzen
+        text:
+          de: "Vermute zuerst: Du erhitzt Eis lange in einem offenen Becherglas. Was passiert am Ende?"
+          en: "Guess first: you heat ice for a long time in an open beaker. What happens in the end?"
+        options:
+          - text:
+              de: Das Wasser bleibt gleich viel und wird immer heißer.
+              en: The water stays the same amount and gets ever hotter.
+            correct: false
+            info:
+              de: "Idee: „Wärme ändert nur die Temperatur.“ Schritt 4 prüft die Menge."
+              en: "Idea: “heat only changes the temperature”. Step 4 tests the amount."
+          - text:
+              de: Das Wasser bildet Blasen und wird immer weniger.
+              en: The water forms bubbles and gets ever less.
+            correct: true
+            info:
+              de: Schritt 4 zeigt es.
+              en: Step 4 shows it.
+          - text:
+              de: Das Eis verbrennt zu Rauch und wird nie flüssig.
+              en: The ice burns to smoke and never gets liquid.
+            correct: false
+            info:
+              de: "Idee: „Hitze verbrennt das Eis.“ Schritt 2 prüft das."
+              en: "Idea: “heat burns the ice”. Step 2 tests it."
+        explanation:
+          de: Der Versuch zeigt, was stimmt.
+          en: The experiment shows what is right.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete:
+            - brenner
+          sicherheit:
+            - schutzbrille
+          schritte:
+            - satz:
+                de: Im Becherglas liegt Eis. Der Brenner ist aus.
+                en: There is ice in the beaker. The burner is off.
+              inhalt:
+                eis: viel
+              stand:
+                brenner: false
+            - satz:
+                de: Der Brenner ist an. Ein Teil des Eises ist zu Wasser geworden.
+                en: The burner is on. Part of the ice has turned into water.
+              inhalt:
+                fluessig: 0.5
+                farbe: wasser
+                eis: wenig
+              stand:
+                brenner: true
+            - satz:
+                de: Das Eis ist weg. Im Becherglas steht Wasser.
+                en: The ice is gone. There is water in the beaker.
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+              stand:
+                brenner: true
+            - satz:
+                de: Im Wasser steigen große Blasen auf. Das Wasser wird weniger.
+                en: Large bubbles rise in the water. There is less water now.
+              inhalt:
+                fluessig: 0.4
+                farbe: wasser
+                blasen: true
+              stand:
+                brenner: true
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            brennerAn:
+              de: Brenner an
+              en: Burner on
+            brennerAus:
+              de: Brenner aus
+              en: Burner off
+        nojs:
+          de: Eis im Becherglas wird erhitzt. Zuerst wird es zu Wasser. Dann steigen Blasen auf und das Wasser wird weniger.
+          en: Ice in a beaker is heated. First it turns into water. Then bubbles rise and there is less water.
+      - type: table
+        caption:
+          de: "Ergebnisse: Was sieht man beim Erhitzen?"
+          en: "Results: what do you see while heating?"
+        header:
+          - de: Zeitpunkt
+            en: Moment
+          - de: Im Becherglas
+            en: In the beaker
+        rowHeaders: true
+        rows:
+          - - de: am Anfang
+              en: at the start
+            - de: festes Eis
+              en: solid ice
+          - - de: nach einiger Zeit
+              en: after a while
+            - de: flüssiges Wasser
+              en: liquid water
+          - - de: am Ende
+              en: at the end
+            - de: Blasen, weniger Wasser
+              en: bubbles, less water
+      - type: note
+        title:
+          de: "Gefahr: Brenner und heißes Wasser"
+          en: "Danger: burner and hot water"
+        blocks:
+          - type: text
+            text:
+              de:
+                Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Heißes Wasser und heißer Dampf verbrühen die
+                Haut. Baue den Versuch nicht zu Hause nach.
+              en:
+                Heat things only in class with your teacher and wear safety goggles. Hot water and hot steam scald the skin. Do not
+                repeat the experiment at home.
+  - type: section
+    id: regel
+    title:
+      de: Drei Zustände, sechs Übergänge
+      en: Three states, six changes
+    blocks:
+      - type: text
+        text:
+          de: "Eis, Wasser und Wasserdampf sind **derselbe Stoff**: Wasser. Er kommt nur in verschiedenen Formen vor."
+          en: "Ice, water and water vapour are **the same substance**: water. It only appears in different forms."
+      - type: definition
+        term:
+          de: Aggregatzustand
+          en: State of matter
+        explanation:
+          de: "Die Form, in der ein Stoff gerade vorliegt: fest, flüssig oder gasförmig."
+          en: "The form a substance is in right now: solid, liquid or gas."
+      - type: text
+        text:
+          de:
+            "**Fest** behält seine Form. **Flüssig** fließt und nimmt die Form des Gefäßes an. **Gasförmig** füllt den ganzen
+            Raum, den es bekommt.
+
+
+            Die Blasen im siedenden Wasser sind **Wasserdampf**: gasförmiges Wasser. Er ist unsichtbar. Die weißen
+            Schwaden über dem Topf sind schon wieder winzige Wassertröpfchen."
+          en:
+            "**Solid** keeps its shape. **Liquid** flows and takes the shape of its container. **Gas** fills all the space it
+            gets.
+
+
+            The bubbles in boiling water are **water vapour**: water as a gas. It is invisible. The white clouds above a
+            pot are already tiny drops of water again.
+
+
+            Every change from one state to another has a name:"
+      - type: table
+        caption:
+          de: Die sechs Übergänge
+          en: The six changes of state
+        header:
+          - de: Von → nach
+            en: From → to
+          - de: Name
+            en: Name
+        rowHeaders: true
+        rows:
+          - - de: fest → flüssig
+              en: solid → liquid
+            - de: Schmelzen
+              en: melting
+          - - de: flüssig → fest
+              en: liquid → solid
+            - de: Erstarren
+              en: freezing
+          - - de: flüssig → gasförmig
+              en: liquid → gas
+            - de: Verdampfen
+              en: vaporising
+          - - de: gasförmig → flüssig
+              en: gas → liquid
+            - de: Kondensieren
+              en: condensing
+          - - de: fest → gasförmig
+              en: solid → gas
+            - de: Sublimieren
+              en: subliming
+          - - de: gasförmig → fest
+              en: gas → solid
+            - de: Resublimieren
+              en: deposition
+      - type: definition
+        term:
+          de: Sieden
+          en: Boiling
+        explanation:
+          de: "Verdampfen im ganzen Stoff: Auch im Inneren der Flüssigkeit entstehen Dampfblasen."
+          en: "Vaporising throughout the liquid: bubbles of vapour form inside it too."
+      - type: definition
+        term:
+          de: Verdunsten
+          en: Evaporating
+        explanation:
+          de: Verdampfen nur an der Oberfläche, ohne Blasen. Das geht auch, wenn die Flüssigkeit viel kälter ist als beim Sieden.
+          en: Vaporising only at the surface, without bubbles. This also happens when the liquid is much colder than at boiling.
+  - type: section
+    id: beispiel
+    title:
+      de: "Ohne Pfütze: fest wird gasförmig"
+      en: "No puddle: solid turns into gas"
+    blocks:
+      - type: text
+        text:
+          de:
+            "**Trockeneis** ist festes Kohlenstoffdioxid. Es liegt offen auf einem Teller und wird kleiner, aber es entsteht
+            keine Pfütze: Es **sublimiert**. Fass Trockeneis nie mit bloßen Händen an: Es verursacht Erfrierungen. Auch
+            der umgekehrte Weg kommt vor: In kalten Nächten wächst **Reif** direkt aus dem Wasserdampf der Luft. Das ist
+            **Resublimieren**.
+
+
+            Und der Deckel auf dem Kochtopf? Heißer Dampf trifft auf das kühlere Metall und wird dort zu Tropfen: Er
+            **kondensiert**."
+          en: "**Dry ice** is solid carbon dioxide. It lies open on a plate and gets smaller, but no puddle forms: it
+            **sublimes**. Never touch dry ice with bare hands: it causes frostbite. The reverse happens too: on cold
+            nights **frost** grows straight from the water vapour in the air. That is **deposition**.
+
+
+            And the lid on a pot? Hot vapour meets the cooler metal and turns into drops there: it **condenses**."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: pfuetze
+        text:
+          de:
+            Nach einem warmen Tag ist die Pfütze auf dem Asphalt weg. Was ist mit dem Wasser geschehen, das nicht versickert
+            ist?
+          en: After a warm day the puddle on the tarmac is gone. What happened to the water that did not soak away?
+        options:
+          - text:
+              de: Es ist gasförmig geworden und jetzt in der Luft.
+              en: It has turned into a gas and is now in the air.
+            correct: true
+            info:
+              de: Das ist Verdunsten an der Oberfläche.
+              en: This is evaporating at the surface.
+          - text:
+              de: Es ist verschwunden und existiert nicht mehr.
+              en: It has vanished and no longer exists.
+            correct: false
+            info:
+              de: Ein Übergang ändert nur den Zustand, der Stoff bleibt.
+              en: A change of state changes the state only; the substance stays.
+          - text:
+              de: Es hat sich in Luft verwandelt, einen anderen Stoff.
+              en: It has turned into air, a different substance.
+            correct: false
+            info:
+              de: "Wasserdampf ist Wasser, nicht Luft: siehe „derselbe Stoff“."
+              en: "Water vapour is water, not air: see “the same substance”."
+          - text:
+              de: Es kann nicht gasförmig sein, denn es war nie siedend heiß.
+              en: It cannot be a gas, because it was never boiling hot.
+            correct: false
+            info:
+              de: Sieden ist nur eine der zwei Arten zu verdampfen.
+              en: Boiling is only one of the two ways of vaporising.
+        explanation:
+          de: Es gibt zwei Arten zu verdampfen. Eine braucht keine Blasen.
+          en: There are two ways of vaporising. One needs no bubbles.
+        links:
+          - title:
+              de: Verdunstung (Wikipedia)
+              en: Evaporation (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Verdunstung
+      - type: single-choice
+        id: neuer-stoff
+        text:
+          de: "Wasser ist in einem Topf vollständig verdampft. Lea sagt: „Jetzt ist ein neuer Stoff entstanden.“ Was stimmt?"
+          en: "All the water in a pot has vaporised. Lea says: “Now a new substance has formed.” What is true?"
+        options:
+          - text:
+              de: "Lea hat recht: Der Dampf ist Luft."
+              en: "Lea is right: the vapour is air."
+            correct: false
+            info:
+              de: Die Dampfblasen sind gasförmiges Wasser, keine Luft.
+              en: The bubbles of vapour are water as a gas, not air.
+          - text:
+              de: "Lea hat recht: Gas kann nicht wieder Wasser werden."
+              en: "Lea is right: a gas can never become water again."
+            correct: false
+            info:
+              de: Die Tabelle nennt den Weg zurück von gasförmig zu flüssig.
+              en: The table names the way back from gas to liquid.
+          - text:
+              de: Es ist weiter Wasser, nur in einem anderen Zustand.
+              en: It is still water, only in another state.
+            correct: true
+            info:
+              de: Kondensiert der Dampf, ist wieder flüssiges Wasser da.
+              en: If the vapour condenses, there is liquid water again.
+          - text:
+              de: Es ist kein Stoff mehr, denn man sieht ihn nicht.
+              en: It is no substance any more, because you cannot see it.
+            correct: false
+            info:
+              de: "Unsichtbar heißt nicht weg: siehe Wasserdampf."
+              en: "Invisible does not mean gone: see water vapour."
+        explanation:
+          de: Bei einem Wechsel des Aggregatzustands bleibt der Stoff derselbe.
+          en: In a change of state the substance stays the same.
+        links:
+          - title:
+              de: Aggregatzustand (Wikipedia)
+              en: State of matter (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Aggregatzustand
+      - type: matching
+        id: uebergaenge-zuordnen
+        text:
+          de: Welcher Übergang passiert? Überlege bei jedem Fall, was vorher und was nachher da ist.
+          en: Which change happens? For each case, think about what is there before and after.
+        pairs:
+          - left:
+              de: Schokolade läuft in der warmen Tasche auseinander
+              en: Chocolate runs in a warm pocket
+            right:
+              de: Schmelzen
+              en: melting
+          - left:
+              de: Außen an der kalten Flasche entstehen Tropfen
+              en: Drops form on the outside of a cold bottle
+            right:
+              de: Kondensieren
+              en: condensing
+          - left:
+              de: Ein Stück Trockeneis wird kleiner und bleibt trocken
+              en: A piece of dry ice shrinks and stays dry
+            right:
+              de: Sublimieren
+              en: subliming
+          - left:
+              de: Flüssiges Kerzenwachs wird auf dem Tisch hart
+              en: Liquid candle wax turns hard on the table
+            right:
+              de: Erstarren
+              en: freezing
+        distractors:
+          - de: Verdampfen
+            en: vaporising
+          - de: Resublimieren
+            en: deposition
+        explanation:
+          de: Bestimme zuerst beide Zustände, dann den Namen in der Tabelle.
+          en: First find both states, then look up the name in the table.
+        hint:
+          de: Schreib zu jedem Fall „vorher → nachher“ auf und suche genau diese Zeile in der Tabelle.
+          en: Write “before → after” for each case and find exactly that row in the table.
+      - type: generated
+        id: uebergang-nennen
+        practice:
+          de: "Übe selbst, mit immer neuen Fällen:"
+          en: "Practise with new cases every time:"
+        given:
+          u:
+            pick: 1
+            from:
+              data: zustaende-faelle
+        task:
+          text:
+            de: "{{u.fall}} Welcher Übergang ist das?"
+            en: "{{u.fall}} Which change of state is this?"
+        answer:
+          value: u.name
+          compare:
+            choice: "[u.a, u.b, u.c, u.d]"
+        mistakes:
+          - value: u.gegen
+            message:
+              de: Das ist die Gegenrichtung. Welcher Zustand ist vorher da und welcher nachher?
+              en: That is the reverse direction. Which state comes before and which after?
+          - value: u.start
+            message:
+              de: Der Zustand vorher passt, der Zustand nachher nicht. Was ist am Ende da?
+              en: The state before fits, the state after does not. What is there at the end?
+          - value: u.ende
+            message:
+              de: Der Zustand nachher passt, der Zustand vorher nicht. Was war am Anfang da?
+              en: The state after fits, the state before does not. What was there at the start?
+        hint:
+          de: Schreib „vorher → nachher“ auf und suche die Zeile in der Tabelle der sechs Übergänge.
+          en: Write down “before → after” and find the row in the table of the six changes.
+        steps:
+          - de: "Vorher: {{u.vorher}}. Nachher: {{u.nachher}}."
+            en: "Before: {{u.vorher}}. After: {{u.nachher}}."
+          - de: Der Übergang heißt {{answer}}.
+            en: The change is called {{answer}}.
+      - type: ordering
+        id: kreislauf-ordnen
+        text:
+          de:
+            "Ordne die Ereignisse so, dass nacheinander diese Übergänge passieren: Resublimieren, Schmelzen, Verdunsten,
+            Kondensieren, Erstarren."
+          en:
+            "Order the events so that these changes happen one after the other: deposition, melting, evaporating, condensing,
+            freezing."
+        items:
+          - de: Reif wächst
+            en: Frost grows
+          - de: Reif taut
+            en: Frost thaws
+          - de: Dach trocknet
+            en: Roof dries
+          - de: Tau entsteht
+            en: Dew appears
+          - de: Tau friert
+            en: Dew freezes
+        explanation:
+          de: Jedes Ereignis gehört zu genau einem Übergang.
+          en: Each event belongs to exactly one change.
+        hint:
+          de: Schreib zu jedem Ereignis „vorher → nachher“ auf und suche den Namen in der Tabelle.
+          en: Write “before → after” for each event and look up the name in the table.
+      - type: text
+        text:
+          de: Als Nächstes misst du, bei welcher Temperatur ein Stoff schmilzt und siedet.
+          en: Next you measure at which temperature a substance melts and boils.

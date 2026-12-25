@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: chemie/stoffe-und-teilchen
+title:
+  de: Stoffe und Teilchen
+  en: Substances and particles
+intro:
+  de: >-
+    Du machst Versuche in einem Labor am Bildschirm. Du vermutest, was passiert, und schaust dann genau hin. In Übungen
+    erklärst du, was du gesehen hast, auch mit kleinen Teilchen.
+  en: >-
+    You do experiments in a lab on your screen. You guess what will happen and then watch closely. In exercises you
+    explain what you saw, using tiny particles too.
+languages:
+  - de
+  - en
+chapters:
+  - stoffe
+  - zustaende
+  - ordnen
+  - teilchen

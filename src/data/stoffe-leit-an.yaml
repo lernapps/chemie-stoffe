@@ -1,0 +1,13 @@
+# Gläser, in denen die Lampe leuchtet: Salziges. `rang` ordnet die vier Optionen; alle Ränge der vier Dateien sind verschieden.
+- name: { de: "Ein Brühwürfel", en: "A stock cube" }
+  rang: 0
+- name: { de: "Ein Löffel Meerwasser", en: "A spoonful of seawater" }
+  rang: 15
+- name: { de: "Ein Löffel Gurkenwasser aus dem Glas", en: "A spoonful of pickle brine" }
+  rang: 5
+- name: { de: "Ein Löffel Sauerkrautsaft", en: "A spoonful of sauerkraut juice" }
+  rang: 9
+- name: { de: "Ein Löffel Wasser aus dem Olivenglas", en: "A spoonful of liquid from an olive jar" }
+  rang: 12
+- name: { de: "Ein Löffel Suppenbrühe", en: "A spoonful of soup broth" }
+  rang: 4

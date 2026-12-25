@@ -1,0 +1,706 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Schmelz- und Siedetemperatur
+  en: Melting and boiling temperature
+description:
+  de: "Eine Erwärmungskurve aufnehmen und deuten: Was die Temperatur beim Schmelzen und Sieden tut."
+  en: "Record and read a heating curve: what the temperature does during melting and boiling."
+competencies:
+  - schmelz-und-siedetemperatur
+blocks:
+  - type: section
+    id: warum
+    title:
+      de: Eis über dem Brenner
+      en: Ice over the burner
+    blocks:
+      - type: text
+        text:
+          de: "Ein Glas mit Eis steht in deinem Labor über dem Brenner. Ein Thermometer steckt darin. Was zeigt es beim Heizen?"
+          en: "A beaker of ice stands over the burner in your lab. A thermometer is in it. What does it show while heating?"
+      - type: text
+        text:
+          de: "*Danach kannst du Schmelz- und Siedetemperatur aus Messungen ablesen und deuten.*"
+          en: "*After this page you can read and interpret melting and boiling temperatures from measurements.*"
+      - type: text
+        text:
+          de: "Der Brenner bleibt an. Du liest immer wieder die Temperatur ab. Alle Werte zusammen heißen **Messreihe**."
+          en: "The burner stays on. You read the temperature again and again. All the readings are called a **series of measurements**."
+      - type: single-choice
+        id: vermuten-schmelzen
+        text:
+          de: "Vermute zuerst: Das Eis schmilzt und der Brenner bleibt an. Was zeigt das Thermometer, solange noch Eis da ist?"
+          en: "Guess first: the ice is melting and the burner stays on. What does the thermometer show while there is still ice?"
+        options:
+          - text:
+              de: Es bleibt eine Zeit lang gleich.
+              en: It stays the same for a while.
+            correct: true
+            info:
+              de: Schritt 2 und 3 zeigen es.
+              en: Steps 2 and 3 show it.
+          - text:
+              de: Es steigt gleichmäßig weiter.
+              en: It keeps rising steadily.
+            correct: false
+            info:
+              de: "Idee: „Wärme macht immer heißer.“ Schritt 2 und 3 prüfen das."
+              en: "Idea: “heat always makes things hotter”. Steps 2 and 3 test it."
+          - text:
+              de: Es sinkt eine Zeit lang wieder.
+              en: It falls again for a while.
+            correct: false
+            info:
+              de: "Idee: „Eis macht beim Schmelzen kälter.“ Schritt 3 prüft das."
+              en: "Idea: “melting ice cools things down”. Step 3 tests it."
+        explanation:
+          de: Der Versuch zeigt, was stimmt.
+          en: The experiment shows what is right.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete:
+            - brenner
+            - thermometer
+          sicherheit:
+            - schutzbrille
+          schritte:
+            - satz:
+                de: Im Becherglas ist Eis. Das Thermometer zeigt −10 °C.
+                en: There is ice in the beaker. The thermometer shows −10 °C.
+              inhalt:
+                eis: viel
+              stand:
+                thermometer: -10
+                brenner: false
+            - satz:
+                de: Der Brenner ist an. Das Eis schmilzt. Das Thermometer zeigt 0 °C.
+                en: The burner is on. The ice melts. The thermometer shows 0 °C.
+              inhalt:
+                fluessig: 0.3
+                farbe: wasser
+                eis: viel
+              stand:
+                thermometer: 0
+                brenner: true
+            - satz:
+                de: Weniger Eis, mehr Wasser. Das Thermometer zeigt immer noch 0 °C.
+                en: Less ice, more water. The thermometer still shows 0 °C.
+              inhalt:
+                fluessig: 0.55
+                farbe: wasser
+                eis: wenig
+              stand:
+                thermometer: 0
+                brenner: true
+            - satz:
+                de: Alles ist flüssig. Das Thermometer steigt auf 50 °C.
+                en: Everything is liquid. The thermometer rises to 50 °C.
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+              stand:
+                thermometer: 50
+                brenner: true
+            - satz:
+                de: Große Blasen steigen auf. Das Thermometer zeigt 100 °C.
+                en: Large bubbles rise. The thermometer shows 100 °C.
+              inhalt:
+                fluessig: 0.65
+                farbe: wasser
+                blasen: true
+              stand:
+                thermometer: 100
+                brenner: true
+            - satz:
+                de: Es blubbert weiter. Weniger Wasser. Das Thermometer zeigt immer noch 100 °C.
+                en: It keeps bubbling. Less water. The thermometer still shows 100 °C.
+              inhalt:
+                fluessig: 0.4
+                farbe: wasser
+                blasen: true
+              stand:
+                thermometer: 100
+                brenner: true
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            thermometer:
+              de: "Thermometer: {t} °C"
+              en: "Thermometer: {t} °C"
+            brennerAn:
+              de: Brenner an
+              en: Burner on
+            brennerAus:
+              de: Brenner aus
+              en: Burner off
+        nojs:
+          de:
+            Eis wird erhitzt. Das Thermometer steigt von −10 °C auf 0 °C und bleibt dort, solange Eis schmilzt. Dann steigt es
+            bis 100 °C und bleibt dort, solange das Wasser siedet.
+          en:
+            Ice is heated. The thermometer rises from −10 °C to 0 °C and stays there while ice melts. Then it rises to 100 °C
+            and stays there while the water boils.
+      - type: table
+        caption:
+          de: "Messwerte: Wann zeigt das Thermometer was?"
+          en: "Readings: what does the thermometer show when?"
+        header:
+          - de: Im Becherglas
+            en: In the beaker
+          - de: Temperatur
+            en: Temperature
+        rowHeaders: true
+        rows:
+          - - de: nur Eis
+              en: only ice
+            - de: −10 °C
+              en: −10 °C
+          - - de: Eis und Wasser
+              en: ice and water
+            - de: 0 °C
+              en: 0 °C
+          - - de: mehr Wasser, wenig Eis
+              en: more water, little ice
+            - de: 0 °C
+              en: 0 °C
+          - - de: nur Wasser
+              en: only water
+            - de: 50 °C
+              en: 50 °C
+          - - de: siedendes Wasser
+              en: boiling water
+            - de: 100 °C
+              en: 100 °C
+          - - de: noch länger gesiedet
+              en: boiled for longer
+            - de: 100 °C
+              en: 100 °C
+      - type: note
+        title:
+          de: "Gefahr: Brenner und heißes Wasser"
+          en: "Danger: burner and hot water"
+        blocks:
+          - type: text
+            text:
+              de:
+                Erhitze nur im Unterricht mit deiner Lehrkraft und mit Schutzbrille. Heißes Wasser und heißer Dampf verbrühen die
+                Haut. Baue den Versuch nicht zu Hause nach.
+              en:
+                Heat things only in class with your teacher and wear safety goggles. Hot water and hot steam scald the skin. Do not
+                repeat the experiment at home.
+  - type: section
+    id: regel
+    title:
+      de: Stufen in der Kurve
+      en: Steps in the curve
+    blocks:
+      - type: text
+        text:
+          de: "Trägst du die Temperatur über der Zeit auf, entsteht eine **Erwärmungskurve**. Waagerechte Stücke heißen
+            **Haltepunkte**: Dort steigt die Temperatur nicht."
+          en:
+            "If you plot temperature against time, you get a **heating curve**. The flat parts are called **plateaus**: there
+            the temperature does not rise."
+      - type: figure
+        image:
+          de: images/zustaende-wasser-de.svg
+          en: images/zustaende-wasser-en.svg
+        alt:
+          de:
+            "Erwärmungskurve von Wasser: Sie steigt von −10 auf 0 °C, bleibt waagerecht, steigt auf 100 °C und bleibt wieder
+            waagerecht."
+          en: "Heating curve of water: it rises from −10 to 0 °C, stays flat, rises to 100 °C and stays flat again."
+        caption:
+          de: "Ebene Stoff. Vereinfachte Kurve: Die Zeitachse ist nicht maßstäblich."
+          en: "Level: substance. Simplified curve: the time axis is not to scale."
+        source:
+          de: eigene Zeichnung
+          en: own drawing
+        licence: CC0-1.0
+      - type: text
+        text:
+          de:
+            "Die Wärme geht an einem Haltepunkt in den **Übergang**: in das Schmelzen oder in das Sieden. Erst wenn der Übergang
+            fertig ist, steigt die Temperatur wieder. Beim Sieden ist der Übergang fertig, wenn alles Dampf ist."
+          en:
+            "At a plateau the heat goes into the **change of state**: into melting or into boiling. Only when the change is
+            finished does the temperature rise again. For boiling, finished means: everything is vapour."
+      - type: definition
+        term:
+          de: Schmelztemperatur
+          en: Melting temperature
+        explanation:
+          de: Die Temperatur, bei der ein fester Stoff flüssig wird. Beim Abkühlen erstarrt er bei derselben Temperatur.
+          en: The temperature at which a solid becomes liquid. On cooling it freezes at the same temperature.
+      - type: definition
+        term:
+          de: Siedetemperatur
+          en: Boiling temperature
+        explanation:
+          de:
+            Die Temperatur, bei der eine Flüssigkeit siedet. Sie gilt für den normalen Luftdruck, also den Druck der Luft um
+            uns. Was der Druck ändert, zeigt die nächste Seite.
+          en:
+            The temperature at which a liquid boils. It holds for normal air pressure, that is, the pressure of the air around
+            us. The next page shows what pressure changes.
+  - type: section
+    id: beispiel
+    title:
+      de: Viel oder wenig Wasser
+      en: A lot or a little water
+    blocks:
+      - type: single-choice
+        id: vermuten-menge
+        text:
+          de:
+            "Vermute zuerst: Ein Becherglas ist fast voll, das andere nur wenig gefüllt. Beide sieden. Wo ist das Wasser
+            heißer?"
+          en: "Guess first: one beaker is nearly full, the other only a little. Both are boiling. Where is the water hotter?"
+        options:
+          - text:
+              de: Im vollen Glas, denn es hat mehr Wärme bekommen.
+              en: In the full beaker, as it got more heat.
+            correct: false
+            info:
+              de: "Idee: „Mehr Menge, höhere Temperatur.“ Beide Gläser werden geprüft."
+              en: "Idea: “more substance, higher temperature”. Both beakers are tested."
+          - text:
+              de: In beiden gleich, denn es ist derselbe Stoff.
+              en: The same in both, as it is the same substance.
+            correct: true
+            info:
+              de: Das Thermometer zeigt es.
+              en: The thermometer shows it.
+          - text:
+              de: Im fast leeren Glas, denn wenig wird leichter heiß.
+              en: In the nearly empty one, as little heats more easily.
+            correct: false
+            info:
+              de: Schneller heiß ist nicht dasselbe wie heißer. Die Schritte prüfen das.
+              en: Heating faster is not the same as being hotter. The steps test it.
+        explanation:
+          de: Der Versuch zeigt, was stimmt.
+          en: The experiment shows what is right.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete:
+            - brenner
+            - thermometer
+          sicherheit:
+            - schutzbrille
+          schritte:
+            - satz:
+                de: Viel Wasser siedet. Das Thermometer zeigt 100 °C.
+                en: A lot of water is boiling. The thermometer shows 100 °C.
+              inhalt:
+                fluessig: 0.85
+                farbe: wasser
+                blasen: true
+              stand:
+                thermometer: 100
+                brenner: true
+            - satz:
+                de: Wenig Wasser siedet. Das Thermometer zeigt 100 °C.
+                en: A little water is boiling. The thermometer shows 100 °C.
+              inhalt:
+                fluessig: 0.25
+                farbe: wasser
+                blasen: true
+              stand:
+                thermometer: 100
+                brenner: true
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+            thermometer:
+              de: "Thermometer: {t} °C"
+              en: "Thermometer: {t} °C"
+            brennerAn:
+              de: Brenner an
+              en: Burner on
+            brennerAus:
+              de: Brenner aus
+              en: Burner off
+        nojs:
+          de: "Viel und wenig Wasser sieden: Beide Male zeigt das Thermometer 100 °C."
+          en: "A lot and a little water boil: both times the thermometer shows 100 °C."
+      - type: table
+        caption:
+          de: "Ergebnisse: Siedetemperatur und Menge"
+          en: "Results: boiling temperature and amount"
+        header:
+          - de: Wassermenge
+            en: Amount of water
+          - de: Temperatur
+            en: Temperature
+        rowHeaders: true
+        rows:
+          - - de: viel
+              en: a lot
+            - de: 100 °C
+              en: 100 °C
+          - - de: wenig
+              en: a little
+            - de: 100 °C
+              en: 100 °C
+      - type: text
+        text:
+          de: "Die Menge ändert die Siedetemperatur nicht. Deshalb gehören Schmelz- und Siedetemperatur zu den
+            **Stoffeigenschaften**: Mit ihnen kann man Stoffe erkennen. Sie kommen in den **Steckbrief**. **Ethanol**,
+            der Hauptteil von Spiritus, ist leicht entzündbar."
+          en:
+            "The amount does not change the boiling temperature. So melting and boiling temperature are **properties of a
+            substance**: you can use them to recognise substances. They go into the **fact file**. **Ethanol**, the main
+            part of methylated spirit, is highly flammable."
+      - type: table
+        caption:
+          de: "Steckbrief: Wann wird der Stoff flüssig und gasförmig?"
+          en: "Fact file: when does the substance become liquid and gas?"
+        header:
+          - de: Eigenschaft
+            en: Property
+          - de: Wasser
+            en: Water
+          - de: Ethanol
+            en: Ethanol
+        rowHeaders: true
+        rows:
+          - - de: Aussehen
+              en: Looks
+            - de: klar, farblos
+              en: clear, colourless
+            - de: klar, farblos
+              en: clear, colourless
+          - - de: Bei 20 °C
+              en: At 20 °C
+            - de: flüssig
+              en: liquid
+            - de: flüssig
+              en: liquid
+          - - de: Schmelz­temperatur
+              en: Melting temp.
+            - de: 0 °C
+              en: 0 °C
+            - de: −114,5 °C
+              en: −114.5 °C
+          - - de: Siede­temperatur
+              en: Boiling temp.
+            - de: 100 °C
+              en: 100 °C
+            - de: 78 °C
+              en: 78 °C
+      - type: table
+        caption:
+          de: "Steckbrief: die weißen Stoffe"
+          en: "Fact file: the white substances"
+        header:
+          - de: Eigenschaft
+            en: Property
+          - de: Kochsalz
+            en: Salt
+          - de: Zucker
+            en: Sugar
+        rowHeaders: true
+        rows:
+          - - de: Aussehen
+              en: Looks
+            - de: weiße Kristalle
+              en: white crystals
+            - de: weiße Kristalle
+              en: white crystals
+          - - de: Bei 20 °C
+              en: At 20 °C
+            - de: fest
+              en: solid
+            - de: fest
+              en: solid
+          - - de: Schmelz­temperatur
+              en: Melting temp.
+            - de: 801 °C
+              en: 801 °C
+            - de: zersetzt sich
+              en: decomposes
+          - - de: Siede­temperatur
+              en: Boiling temp.
+            - de: 1461 °C
+              en: 1461 °C
+            - de: zersetzt sich
+              en: decomposes
+      - type: text
+        text:
+          de:
+            "„Zersetzt sich“ heißt: Der Stoff bleibt beim Erhitzen nicht derselbe. Zucker wird zwar flüssig, zersetzt sich
+            dabei aber. Eine Schmelztemperatur, bei der er derselbe bleibt, hat er nicht."
+          en: "“Decomposes” means: the substance does not stay the same when heated. Sugar does turn liquid, but it
+            decomposes while doing so. It has no melting temperature at which it stays the same substance."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: number
+        id: schmelzwert-ablesen
+        text:
+          de: Der unbekannte Stoff X wurde erwärmt. Bei welcher Temperatur schmilzt er?
+          en: The unknown substance X was heated. At what temperature does it melt?
+        material:
+          - type: figure
+            image:
+              de: images/zustaende-x-de.svg
+              en: images/zustaende-x-en.svg
+            alt:
+              de:
+                "Erwärmungskurve von Stoff X: Sie steigt von 20 °C bis 60 °C, bleibt waagerecht, steigt bis 140 °C und bleibt wieder
+                waagerecht."
+              en: "Heating curve of substance X: it rises from 20 °C to 60 °C, stays flat, rises to 140 °C and stays flat again."
+            caption:
+              de: Ebene Stoff. Messkurve von Stoff X.
+              en: Substance level. Curve of substance X.
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+        answer: 60
+        tolerance: 0
+        unit:
+          de: °C
+          en: °C
+        mistakes:
+          - answer: 140
+            message:
+              de: Das ist der zweite Haltepunkt. Welcher Übergang kommt beim Erwärmen zuerst?
+              en: That is the second plateau. Which change comes first when heating?
+          - answer: 20
+            message:
+              de: Dort beginnt die Messung. Suche das erste waagerechte Stück.
+              en: That is where the measuring starts. Look for the first flat part.
+        explanation:
+          de: Die Schmelztemperatur ist die Höhe des ersten Haltepunkts.
+          en: The melting temperature is the height of the first plateau.
+        hint:
+          de: Suche das erste waagerechte Stück und lies links die Temperatur ab.
+          en: Find the first flat part and read the temperature on the left.
+      - type: single-choice
+        id: plateau-deuten
+        text:
+          de:
+            Ein Eis-Wasser-Gemisch steht auf der Flamme. Das Thermometer bleibt einige Minuten bei 0 °C. Wohin geht die Wärme in
+            dieser Zeit?
+          en:
+            A mix of ice and water stands on the flame. The thermometer stays at 0 °C for some minutes. Where does the heat go
+            during this time?
+        options:
+          - text:
+              de: Nirgendwohin, die Flamme gibt keine Wärme mehr ab.
+              en: Nowhere, the flame gives no more heat.
+            correct: false
+            info:
+              de: Der Brenner ist an. Danach steigt die Temperatur ja weiter.
+              en: The burner is on. Afterwards the temperature does rise.
+          - text:
+              de: In das Thermometer, das deshalb stehen bleibt.
+              en: Into the thermometer, which therefore stops.
+            correct: false
+            info:
+              de: Das Thermometer zeigt nur an, was um es herum ist.
+              en: The thermometer only shows what is around it.
+          - text:
+              de: In die Siedeblasen, die gleichzeitig aufsteigen.
+              en: Into the boiling bubbles that rise at the same time.
+            correct: false
+            info:
+              de: Gesiedet wird erst bei 100 °C, siehe Messwerte.
+              en: Boiling only happens at 100 °C, see the readings.
+          - text:
+              de: "In das Schmelzen: Aus festem Wasser wird flüssiges."
+              en: "Into melting: solid water turns into liquid water."
+            correct: true
+            info:
+              de: Am Haltepunkt läuft ein Übergang.
+              en: At a plateau a change of state is going on.
+        explanation:
+          de: Solange der Übergang läuft, steigt die Temperatur nicht.
+          en: While the change of state goes on, the temperature does not rise.
+        links:
+          - title:
+              de: Schmelzpunkt (Wikipedia)
+              en: Melting point (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Schmelzpunkt
+      - type: number
+        id: erstarren-ablesen
+        text:
+          de:
+            Nun kühlt der flüssige Stoff X von 100 °C langsam ab. Die Kurve zeigt sein Erwärmen. Bei welcher Temperatur erstarrt
+            er?
+          en:
+            Now liquid substance X slowly cools down from 100 °C. The curve shows it being heated. At what temperature does it
+            freeze?
+        material:
+          - type: figure
+            image:
+              de: images/zustaende-x-de.svg
+              en: images/zustaende-x-en.svg
+            alt:
+              de:
+                "Erwärmungskurve von Stoff X: Sie steigt von 20 °C bis 60 °C, bleibt waagerecht, steigt bis 140 °C und bleibt wieder
+                waagerecht."
+              en: "Heating curve of substance X: it rises from 20 °C to 60 °C, stays flat, rises to 140 °C and stays flat again."
+            caption:
+              de: Ebene Stoff. Messkurve von Stoff X.
+              en: Substance level. Curve of substance X.
+            source:
+              de: eigene Zeichnung
+              en: own drawing
+            licence: CC0-1.0
+        answer: 60
+        tolerance: 0
+        unit:
+          de: °C
+          en: °C
+        mistakes:
+          - answer: 140
+            message:
+              de: Das ist der Haltepunkt des Siedens. Erstarren ist die Umkehrung von welchem Übergang?
+              en: That is the boiling plateau. Freezing is the reverse of which change?
+          - answer: 100
+            message:
+              de: Dort beginnt das Abkühlen, der Stoff ist noch flüssig. Wo wird er fest?
+              en: That is where cooling starts, the substance is still liquid. Where does it turn solid?
+        explanation:
+          de: Erstarren läuft bei derselben Temperatur ab wie das Schmelzen.
+          en: Freezing happens at the same temperature as melting.
+        hint:
+          de: Welcher Übergang ist das Gegenteil von Erstarren?
+          en: Which change is the opposite of freezing?
+      - type: single-choice
+        id: sieden-steigt
+        text:
+          de: Die Kartoffeln kochen. Tom dreht den Herd ganz auf, obwohl das Wasser schon siedet. Was geschieht mit dem Wasser?
+          en:
+            The potatoes are boiling. Tom turns the stove to full although the water is already boiling. What happens to the
+            water?
+        options:
+          - text:
+              de: Es siedet heftiger und wird schneller weniger, aber nicht heißer.
+              en: It boils harder and runs low sooner, but gets no hotter.
+            correct: true
+            info:
+              de: Die zusätzliche Wärme geht in den Übergang.
+              en: The extra heat goes into the change of state.
+          - text:
+              de: Es wird heißer als beim kleinen Feuer, deshalb gart alles schneller.
+              en: It gets hotter than on a low flame, so food cooks faster.
+            correct: false
+            info:
+              de: Auch nach langem Sieden zeigt das Thermometer denselben Wert.
+              en: Even after long boiling the thermometer shows the same value.
+          - text:
+              de: Es bleibt gleich viel und wird nur ein wenig heißer.
+              en: The amount stays the same and it gets a little hotter.
+            correct: false
+            info:
+              de: Beim Sieden wird aus Wasser Dampf, die Menge sinkt.
+              en: When water boils it turns into vapour, so the amount goes down.
+        explanation:
+          de: Am Haltepunkt bringt mehr Wärme den Übergang schneller voran.
+          en: At a plateau more heat only speeds up the change of state.
+        links:
+          - title:
+              de: Siedepunkt (Wikipedia)
+              en: Boiling point (Wikipedia, German)
+            url: https://de.wikipedia.org/wiki/Siedepunkt
+      - type: generated
+        id: siedetemperatur-ordnen
+        practice:
+          de: "Übe selbst, mit immer neuen Stoffen:"
+          en: "Practise with new substances every time:"
+        given:
+          a:
+            pick: 1
+            from:
+              data: zustaende-stoffe
+          b:
+            pick: 1
+            from:
+              data: zustaende-stoffe
+          c:
+            pick: 1
+            from:
+              data: zustaende-stoffe
+        where:
+          - a.nr != b.nr
+          - a.nr != c.nr
+          - b.nr != c.nr
+          - (a.schmelz - b.schmelz) * (a.siede - b.siede) < 0 or (a.schmelz - c.schmelz) * (a.siede - c.siede) < 0 or
+            (b.schmelz - c.schmelz) * (b.siede - c.siede) < 0
+        task:
+          text:
+            de: Jede Erwärmungskurve hat zwei Haltepunkte. {{a.name}} ({{a.ts}} °C und {{a.tv}} °C) · {{b.name}}
+              ({{b.ts}} °C und {{b.tv}} °C) · {{c.name}} ({{c.ts}} °C und {{c.tv}} °C). Ordne nach der
+              Siedetemperatur, die niedrigste zuerst.
+            en: Each heating curve has two plateaus. {{a.name}} ({{a.ts}} °C and {{a.tv}} °C) · {{b.name}} ({{b.ts}} °C
+              and {{b.tv}} °C) · {{c.name}} ({{c.ts}} °C and {{c.tv}} °C). Put them in order of boiling
+              temperature, the lowest first.
+        answer:
+          value: map(sortBy([a, b, c], siede), name)
+          compare: order
+        mistakes:
+          - value: map(reverse(sortBy([a, b, c], siede)), name)
+            message:
+              de: Du hast von hoch nach niedrig geordnet. Die niedrigste kommt zuerst.
+              en: You ordered from high to low. The lowest comes first.
+          - value: map(sortBy([a, b, c], schmelz), name)
+            message:
+              de: Du hast nach dem ersten Haltepunkt geordnet. Welcher der beiden gehört zum Sieden?
+              en: You ordered by the first plateau. Which of the two belongs to boiling?
+        hint:
+          de: Beim Erwärmen kommt erst das Schmelzen, dann das Sieden. Welcher Haltepunkt ist also der höhere?
+          en: When heating, melting comes first, then boiling. So which plateau is the higher one?
+        steps:
+          - de: "Siedetemperatur ist der höhere Haltepunkt: {{a.name}} {{a.tv}} °C, {{b.name}} {{b.tv}} °C, {{c.name}}
+              {{c.tv}} °C."
+            en: "Boiling temperature is the higher plateau: {{a.name}} {{a.tv}} °C, {{b.name}} {{b.tv}} °C, {{c.name}}
+              {{c.tv}} °C."
+      - type: text
+        text:
+          de: Als Nächstes sagst du den Zustand vorher, auch auf einem Berg.
+          en: Next you predict the state, even on a mountain.

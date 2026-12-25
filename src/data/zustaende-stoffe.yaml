@@ -1,0 +1,106 @@
+- name:
+    de: Wasser
+    en: Water
+  nr: 0
+  schmelz: 0
+  siede: 100
+  ts: "0"
+  tv: "100"
+- name:
+    de: Ethanol
+    en: Ethanol
+  nr: 1
+  schmelz: -114.5
+  siede: 78
+  ts:
+    de: −114,5
+    en: −114.5
+  tv: "78"
+- name:
+    de: Essigsäure
+    en: Acetic acid
+  nr: 2
+  schmelz: 17
+  siede: 118
+  ts: "17"
+  tv: "118"
+- name:
+    de: Aceton
+    en: Acetone
+  nr: 3
+  schmelz: -95
+  siede: 56
+  ts: −95
+  tv: "56"
+- name:
+    de: "Queck­silber"
+    en: Mercury
+  nr: 4
+  schmelz: -39
+  siede: 357
+  ts: −39
+  tv: "357"
+- name:
+    de: Propan
+    en: Propane
+  nr: 5
+  schmelz: -188
+  siede: -42
+  ts: −188
+  tv: −42
+- name:
+    de: Butan
+    en: Butane
+  nr: 6
+  schmelz: -138
+  siede: -1
+  ts: −138
+  tv: −1
+- name:
+    de: Sauerstoff
+    en: Oxygen
+  nr: 7
+  schmelz: -218
+  siede: -183
+  ts: −218
+  tv: −183
+- name:
+    de: Stickstoff
+    en: Nitrogen
+  nr: 8
+  schmelz: -210
+  siede: -196
+  ts: −210
+  tv: −196
+- name:
+    de: Kochsalz
+    en: Table salt
+  nr: 9
+  schmelz: 801
+  siede: 1461
+  ts: "801"
+  tv: "1461"
+- name:
+    de: Aluminium
+    en: Aluminium
+  nr: 10
+  schmelz: 660
+  siede: 2470
+  ts: "660"
+  tv: "2470"
+- name:
+    de: Kupfer
+    en: Copper
+  nr: 11
+  schmelz: 1085
+  siede: 2595
+  ts: "1085"
+  tv: "2595"
+- name:
+    de: Eisen
+    en: Iron
+  nr: 12
+  schmelz: 1539
+  siede: 2861
+  ts: "1539"
+  tv: "2861"

@@ -1,0 +1,536 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Stoffeigenschaften
+  en: Properties of substances
+description:
+  de: "Farbe, Geruch, Härte und Dichte: Daran unterscheidest du Stoffe."
+  en: "Colour, smell, hardness and density: how you tell substances apart."
+competencies:
+  - stoffeigenschaften-beschreiben
+blocks:
+  - type: section
+    id: warum
+    title:
+      de: Pulver ohne Etikett
+      en: Powders without labels
+    blocks:
+      - type: text
+        text:
+          de: "Kochsalz, Zucker und Gips stehen im Labor. Woran erkennst du sie, wenn die Etiketten fehlen?"
+          en: "Table salt, sugar and gypsum are in the lab. How can you tell which is which without labels?"
+      - type: text
+        text:
+          de: "*Danach kannst du Stoffe mit ihren Eigenschaften beschreiben und unterscheiden.*"
+          en: "*After this page you can describe substances by their properties and tell them apart.*"
+      - type: single-choice
+        id: vermuten-farbe
+        text:
+          de: "Vermute zuerst: Was siehst du, wenn die drei Pulver nebeneinander liegen?"
+          en: "Guess first: what do you see when the three powders lie side by side?"
+        options:
+          - text:
+              de: Alle drei sehen weiß aus, die Farbe hilft nicht.
+              en: All three look white, colour does not help.
+            correct: true
+            info:
+              de: Der Versuch zeigt es.
+              en: The experiment shows it.
+          - text:
+              de: Jedes hat eine eigene Farbe, die Farbe genügt.
+              en: Each has its own colour, colour is enough.
+            correct: false
+            info:
+              de: "Idee: „Verschiedene Stoffe sehen verschieden aus.“ Schau im Versuch nach."
+              en: "Idea: “different substances look different”. Check the experiment."
+          - text:
+              de: Eines ist klar wie Wasser, die Farbe hilft bei einem.
+              en: One is clear like water, colour helps with one.
+            correct: false
+            info:
+              de: "Idee: „Salz ist wie Wasser.“ Schau im Versuch nach."
+              en: "Idea: “salt is like water”. Check the experiment."
+        explanation:
+          de: Der Versuch zeigt, was stimmt.
+          en: The experiment shows what is right.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: []
+          sicherheit:
+            - schutzbrille
+          schritte:
+            - satz:
+                de: "Im Becherglas liegt ein weißes Pulver. Auf dem Zettel steht: Kochsalz."
+                en: "A white powder lies in the beaker. The note says: Table salt."
+              inhalt:
+                feststoff: weiss
+                name:
+                  de: Kochsalz
+                  en: Table salt
+              stand: {}
+            - satz:
+                de: "Im Becherglas liegt ein weißes Pulver. Auf dem Zettel steht: Zucker."
+                en: "A white powder lies in the beaker. The note says: Sugar."
+              inhalt:
+                feststoff: weiss
+                name:
+                  de: Zucker
+                  en: Sugar
+              stand: {}
+            - satz:
+                de: "Im Becherglas liegt ein weißes Pulver. Auf dem Zettel steht: Gips."
+                en: "A white powder lies in the beaker. The note says: Gypsum."
+              inhalt:
+                feststoff: weiss
+                name:
+                  de: Gips
+                  en: Gypsum
+              stand: {}
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+        nojs:
+          de: Drei Bechergläser nacheinander mit Kochsalz, Zucker und Gips. Alle drei Pulver sehen weiß aus.
+          en: Three beakers in turn with table salt, sugar and gypsum. All three powders look white.
+  - type: section
+    id: regel
+    title:
+      de: Vier Dinge, die du vergleichst
+      en: Four things to compare
+    blocks:
+      - type: definition
+        term:
+          de: Stoff
+          en: Substance
+        explanation:
+          de: Ein Stoff ist das Material, aus dem etwas besteht, zum Beispiel Eisen, Zucker oder Wasser.
+          en: A substance is the material something is made of, for example iron, sugar or water.
+      - type: definition
+        term:
+          de: Stoffeigenschaft
+          en: Property of a substance
+        explanation:
+          de: Eine Stoffeigenschaft gehört zum Stoff selbst. Form und Größe eines Stücks gehören nicht dazu.
+          en: A property of a substance belongs to the material itself. The shape and size of a piece do not.
+      - type: text
+        text:
+          de: "Die Farbe allein reicht nicht. Deshalb vergleichst du noch mehr.
+
+
+            - **Farbe:** Du siehst sie, am besten vor weißem Papier.
+
+            - **Geruch:** Du fächelst Luft vom Gefäß zu dir. Du schnupperst nie direkt.
+
+            - **Härte:** Ein härterer Stoff **ritzt** einen weicheren. Gips ist sehr weich.
+
+            - **Dichte:** Sie sagt, wie viel **1 cm³** eines Stoffs wiegt. 1 cm³ ist ein Würfel mit 1 cm Kantenlänge."
+          en: "Colour alone is not enough. So you compare more.
+
+
+            - **Colour:** you see it, best against white paper.
+
+            - **Smell:** you waft air from the jar towards you. Never sniff directly.
+
+            - **Hardness:** a harder substance **scratches** a softer one. Gypsum is very soft.
+
+            - **Density:** it tells how much **1 cm³** of a substance weighs. 1 cm³ is a cube with edges of 1 cm."
+  - type: section
+    id: beispiel
+    title:
+      de: Schwimmt oder sinkt?
+      en: Float or sink?
+    blocks:
+      - type: text
+        text:
+          de: Wasser hat eine Dichte von etwa 1 g/cm³. Was passiert mit Stücken, die sich nicht lösen?
+          en: Water has a density of about 1 g/cm³. What happens to pieces that do not dissolve?
+      - type: single-choice
+        id: vermuten-dichte
+        text:
+          de: "Vermute zuerst: Was passiert mit Eis und mit Kupfer in Wasser?"
+          en: "Guess first: what happens to ice and to copper in water?"
+        options:
+          - text:
+              de: Beide gehen unter, weil beide fest sind.
+              en: Both sink because both are solid.
+            correct: false
+            info:
+              de: "Idee: „Festes sinkt.“ Schritt 1 prüft das."
+              en: "Idea: “solids sink”. Step 1 tests it."
+          - text:
+              de: Beide schwimmen, wenn die Stücke klein sind.
+              en: Both float if the pieces are small.
+            correct: false
+            info:
+              de: "Idee: „Klein ist leicht.“ Schritt 2 prüft ein kleines Stück."
+              en: "Idea: “small is light”. Step 2 tests a small piece."
+          - text:
+              de: Das Eis geht unter, das Kupfer schwimmt.
+              en: The ice sinks, the copper floats.
+            correct: false
+            info:
+              de: "Idee: „Kaltes ist schwer.“ Schritt 1 und 2 prüfen das."
+              en: "Idea: “cold things are heavy”. Steps 1 and 2 test it."
+          - text:
+              de: Das Eis schwimmt, das Kupfer geht unter.
+              en: The ice floats, the copper sinks.
+            correct: true
+            info:
+              de: Schritt 1 und 2 zeigen es.
+              en: Steps 1 and 2 show it.
+        explanation:
+          de: Der Versuch zeigt, was stimmt.
+          en: The experiment shows what is right.
+      - type: vue-component
+        component: VersuchAnzeige
+        props:
+          gefaess: becherglas
+          geraete: []
+          sicherheit: []
+          schritte:
+            - satz:
+                de: Eisstücke liegen oben auf dem Wasser.
+                en: Pieces of ice lie on top of the water.
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+                eis: wenig
+                name:
+                  de: Eis
+                  en: Ice
+              stand: {}
+            - satz:
+                de: Ein Stück Kupfer liegt am Boden des Wassers.
+                en: A piece of copper lies at the bottom of the water.
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+                feststoff: braun
+                stueck: true
+                name:
+                  de: Kupfer
+                  en: Copper
+              stand: {}
+            - satz:
+                de: Ein Stück Eisen liegt am Boden des Wassers.
+                en: A piece of iron lies at the bottom of the water.
+              inhalt:
+                fluessig: 0.7
+                farbe: wasser
+                feststoff: grau
+                stueck: true
+                name:
+                  de: Eisen
+                  en: Iron
+              stand: {}
+          texte:
+            bild:
+              de: Aufbau des Versuchs. Was man sieht, steht im Satz darunter.
+              en: Set-up of the experiment. The sentence below says what you see.
+            ebene:
+              de: Stoff
+              en: Substance
+            schritt:
+              de: "Schritt {n} von {m}:"
+              en: "Step {n} of {m}:"
+            zurueck:
+              de: Zurück
+              en: Back
+            weiter:
+              de: Nächster Schritt
+              en: Next step
+            sicherheit:
+              schutzbrille:
+                de: Schutzbrille tragen
+                en: Wear safety goggles
+        nojs:
+          de: Im Wasser schwimmt Eis oben. Kupfer und Eisen liegen am Boden.
+          en: In water ice floats on top. Copper and iron lie at the bottom.
+      - type: table
+        caption:
+          de: "Ergebnisse: Dichte und Verhalten in Wasser"
+          en: "Results: density and behaviour in water"
+        header:
+          - de: Stoff
+            en: Substance
+          - de: g/cm³
+            en: g/cm³
+          - de: In Wasser
+            en: In water
+        rowHeaders: true
+        rows:
+          - - de: Wasser
+              en: Water
+            - de: 0,998
+              en: "0.998"
+            - de: Vergleich
+              en: reference
+          - - de: Eis
+              en: Ice
+            - de: 0,92
+              en: "0.92"
+            - de: schwimmt
+              en: floats
+          - - de: Eisen
+              en: Iron
+            - de: 7,87
+              en: "7.87"
+            - de: sinkt
+              en: sinks
+          - - de: Kupfer
+              en: Copper
+            - de: 8,96
+              en: "8.96"
+            - de: sinkt
+              en: sinks
+      - type: definition
+        term:
+          de: Dichte
+          en: Density
+        explanation:
+          de: Die Dichte ist die Masse von 1 cm³ eines Stoffs, in g/cm³.
+          en: Density is the mass of 1 cm³ of a substance, in g/cm³.
+      - type: text
+        text:
+          de:
+            "Ein Stoff mit **größerer Dichte** als Wasser sinkt, einer mit kleinerer schwimmt. Das gilt für Stücke, die sich
+            nicht auflösen. Größe und Form ändern die Dichte nicht.
+
+
+            Was du weißt, kommt in den **Steckbrief**. Er sammelt die Eigenschaften eines Stoffs."
+          en:
+            "A substance with a **higher density** than water sinks, one with a lower density floats. This holds for pieces that
+            do not dissolve. Size and shape do not change the density.
+
+
+            What you know goes into the **fact file**. It collects the properties of a substance."
+      - type: table
+        caption:
+          de: "Steckbrief: Erste Zeilen"
+          en: "Fact file: first lines"
+        header:
+          - de: Eigenschaft
+            en: Property
+          - de: Kochsalz
+            en: Salt
+          - de: Zucker
+            en: Sugar
+        rowHeaders: true
+        rows:
+          - - de: Aussehen
+              en: Looks
+            - de: weiße Kristalle
+              en: white crystals
+            - de: weiße Kristalle
+              en: white crystals
+          - - de: Dichte
+              en: Density
+            - de: 2,16 g/cm³
+              en: 2.16 g/cm³
+            - de: 1,57 g/cm³
+              en: 1.57 g/cm³
+      - type: text
+        text:
+          de: Gips sieht ebenfalls weiß aus. Er hat 2,31 g/cm³ und lässt sich leicht ritzen.
+          en: Gypsum also looks white. It has 2.31 g/cm³ and is easy to scratch.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: pulver-unterscheiden
+        text:
+          de: Zwei weiße Pulver, beide ohne Geruch. Womit kommst du weiter?
+          en: Two white powders, neither has a smell. What gets you further?
+        options:
+          - text:
+              de: "Mit der Menge im Glas: Das volle Glas ist das andere Pulver."
+              en: "With the amount in the jar: the full jar is the other powder."
+            correct: false
+            info:
+              de: Die Menge gehört nicht zum Stoff.
+              en: The amount does not belong to the substance.
+          - text:
+              de: "Mit der Form der Häufchen: Sie zeigt, welcher Stoff es ist."
+              en: "With the shape of the heaps: it shows the substance."
+            correct: false
+            info:
+              de: Form ist keine Stoffeigenschaft.
+              en: Shape is not a property of a substance.
+          - text:
+              de: "Mit dem Gewicht: Du wiegst beide vollen Gläser."
+              en: "With the weight: you weigh both full jars."
+            correct: false
+            info:
+              de: Verschiedene Mengen wiegen verschieden viel. Vergleiche gleiche Würfel.
+              en: Different amounts weigh differently. Compare equal cubes.
+          - text:
+              de: "Mit zwei gleich großen Würfeln daraus, die du wiegst."
+              en: "With two equally large cubes of them that you weigh."
+            correct: true
+            info:
+              de: Die Dichte gehört zum Stoff selbst.
+              en: Density belongs to the material itself.
+        explanation:
+          de: Vergleichbar sind nur Eigenschaften, die nicht von der Menge oder Form abhängen.
+          en: Only properties that do not depend on amount or shape can be compared.
+      - type: multiple-choice
+        id: eigenschaft-oder-nicht
+        text:
+          de: Ein Eisennagel wird zu einer flachen Platte geschlagen. Was bleibt beim Stoff gleich?
+          en: An iron nail is hammered into a flat plate. What stays the same about the material?
+        options:
+          - text:
+              de: Die Dichte
+              en: The density
+            correct: true
+            info:
+              de: 1 cm³ Eisen wiegt immer gleich viel.
+              en: 1 cm³ of iron always weighs the same.
+          - text:
+              de: Die Länge des Stücks
+              en: The length of the piece
+            correct: false
+            info:
+              de: Die Länge gehört zur Form.
+              en: Length belongs to the shape.
+          - text:
+              de: Die Farbe
+              en: The colour
+            correct: true
+            info:
+              de: Der Stoff bleibt derselbe.
+              en: The material stays the same.
+          - text:
+              de: Die Form
+              en: The shape
+            correct: false
+            info:
+              de: Die Form wird gerade geändert.
+              en: The shape is being changed.
+        explanation:
+          de: Stoffeigenschaften bleiben, solange der Stoff derselbe ist.
+          en: Properties of substances stay as long as the material is the same.
+        hint:
+          de: Etwas fehlt. Was hängt am Material, nicht am Aussehen des Stücks als Ganzem?
+          en: Something is missing. What depends on the material, not on the piece as a whole?
+      - type: matching
+        id: eigenschaft-untersuchung
+        text:
+          de: Womit untersuchst du welche Eigenschaft?
+          en: How do you test which property?
+        pairs:
+          - left:
+              de: Farbe
+              en: Colour
+            right:
+              de: vor weißem Papier ansehen
+              en: look against white paper
+          - left:
+              de: Geruch
+              en: Smell
+            right:
+              de: Luft zu dir wedeln
+              en: waft air towards you
+          - left:
+              de: Härte
+              en: Hardness
+            right:
+              de: mit etwas anderem ritzen
+              en: scratch with something else
+          - left:
+              de: Dichte
+              en: Density
+            right:
+              de: Masse von 1 cm³ vergleichen
+              en: compare the mass of 1 cm³
+        explanation:
+          de: Jede Eigenschaft hat ihr eigenes Vorgehen.
+          en: Each property has its own method.
+        hint:
+          de: Welches Vorgehen braucht die Nase, welches ein Werkzeug?
+          en: Which method needs your nose, which a tool?
+      - type: ordering
+        id: haerte-ordnen
+        text:
+          de: "Vier Steine: Rot ritzt Blau. Grün ritzt Rot. Blau ritzt Gelb. Ordne vom weichsten zum härtesten."
+          en: "Four stones: red scratches blue. Green scratches red. Blue scratches yellow. Order from softest to hardest."
+        items:
+          - de: Gelb
+            en: Yellow
+          - de: Blau
+            en: Blue
+          - de: Rot
+            en: Red
+          - de: Grün
+            en: Green
+        explanation:
+          de: Wer ritzt, ist härter als das Geritzte. Setze die Paare zu einer Kette zusammen.
+          en: The one that scratches is harder than the scratched one. Join the pairs into a chain.
+        hint:
+          de: Such den Stein, den keiner ritzt, und baue von dort rückwärts.
+          en: Find the stone that nobody scratches and work backwards.
+      - type: multiple-choice
+        id: dichte-sinkt
+        text:
+          de: Vier Stücke, die sich nicht lösen. Welche gehen in Wasser unter?
+          en: Four pieces that do not dissolve. Which sink in water?
+        options:
+          - text:
+              de: Ein kleines Stück B mit 1,2 g/cm³
+              en: A small piece B with 1.2 g/cm³
+            correct: true
+            info:
+              de: Seine Dichte ist größer als die von Wasser.
+              en: Its density is higher than that of water.
+          - text:
+              de: Ein großes Stück A mit 0,9 g/cm³
+              en: A large piece A with 0.9 g/cm³
+            correct: false
+            info:
+              de: Vergleiche die Dichte mit der von Wasser, nicht die Größe.
+              en: Compare the density with water, not the size.
+          - text:
+              de: Ein kleines Stück C mit 0,5 g/cm³
+              en: A small piece C with 0.5 g/cm³
+            correct: false
+            info:
+              de: Klein heißt nicht, dass es untergeht.
+              en: Small does not mean it sinks.
+          - text:
+              de: Ein großes Stück D mit 2,7 g/cm³
+              en: A large piece D with 2.7 g/cm³
+            correct: true
+            info:
+              de: Seine Dichte ist größer als die von Wasser.
+              en: Its density is higher than that of water.
+        explanation:
+          de: Die Dichte entscheidet, nicht die Größe.
+          en: Density decides, not size.
+        hint:
+          de: Etwas fehlt. Vergleiche jede Zahl ohne Haken mit der Dichte von Wasser.
+          en: Something is missing. Compare each unticked number with the density of water.
+      - type: text
+        text:
+          de: Als Nächstes prüfst du, welche Stoffe Strom leiten.
+          en: Next you test which substances conduct electricity.

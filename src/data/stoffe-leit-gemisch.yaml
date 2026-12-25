@@ -1,0 +1,9 @@
+# Zwei Dinge ohne Salz: Lampe aus.
+- name: { de: "Traubenzucker und weißer Sand", en: "Glucose and white sand" }
+  rang: 2
+- name: { de: "Puderzucker und Glasperlen", en: "Icing sugar and glass beads" }
+  rang: 7
+- name: { de: "Würfelzucker und Speiseöl", en: "Sugar cubes and cooking oil" }
+  rang: 11
+- name: { de: "Kandiszucker und Kunststoffkrümel", en: "Rock candy and plastic crumbs" }
+  rang: 14
